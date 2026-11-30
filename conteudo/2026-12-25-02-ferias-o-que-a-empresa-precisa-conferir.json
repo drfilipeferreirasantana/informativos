@@ -1,0 +1,56 @@
+{
+  "slug": "ferias-o-que-a-empresa-precisa-conferir",
+  "area": "trabalhista",
+  "data": "2026-12-25",
+  "serie": "para-empresas",
+  "ordem": 10,
+  "titulo": "Férias dos empregados: o que a empresa precisa conferir?",
+  "destaque": "Prazo, aviso, pagamento e recibo.",
+  "resumo": "A empresa escolhe a época das férias, mas tem de concedê-las nos 12 meses seguintes ao ano trabalhado, comunicar por escrito com 30 dias e pagar até 2 dias antes. Férias coletivas pedem comunicações próprias.",
+  "pontos": [
+    [
+      "calendario",
+      "Passou de 12 meses do direito adquirido, paga em dobro."
+    ],
+    [
+      "documento",
+      "Comunicação por escrito, 30 dias antes, com recibo."
+    ],
+    [
+      "carteira",
+      "Remuneração com um terço, até 2 dias antes do início."
+    ],
+    [
+      "alerta",
+      "Dividir em até três partes, só se o empregado concordar."
+    ]
+  ],
+  "exemplo": "Uma loja de móveis costumava combinar as férias de boca e pagar no dia do retorno. Um vendedor que tinha ficado dois anos sem parar saiu e cobrou um período em dobro. A loja dizia que ele havia descansado, mas não tinha aviso nem recibo.",
+  "corpo": "<p>Férias atrasadas são um passivo silencioso: ninguém reclama enquanto o contrato dura, e a conta chega inteira na saída do empregado. Um calendário por empregado e quatro documentos em ordem evitam quase todo o problema.</p><h2>Qual é o prazo para conceder?</h2><p>Cada 12 meses de contrato dão direito a férias, e a empresa tem os 12 meses seguintes para concedê-las (CLT, arts. 130 e 134). Fora desse prazo, a remuneração é paga em dobro (art. 137). O tema, pelo lado do empregado, está em <a href=\"ferias-fora-do-prazo-pagas-em-dobro.html\">férias fora do prazo</a>.</p><h2>Quem escolhe a data?</h2><p>A empresa, conforme o seu interesse (art. 136). Há dois limites de convivência familiar e escolar: parentes que trabalham no mesmo local podem sair juntos, se quiserem e se isso não prejudicar o serviço, e o estudante menor de 18 anos pode fazer coincidir com as férias escolares. As férias também não podem começar nos dois dias que antecedem feriado ou repouso semanal (art. 134, § 3º).</p><h2>Como dividir as férias?</h2><p>Em até três períodos, desde que o empregado concorde. Um deles precisa ter pelo menos 14 dias corridos, e os outros, pelo menos 5 dias corridos cada (art. 134, § 1º). Convém guardar a concordância por escrito.</p><h2>As faltas reduzem os dias?</h2><p>Faltas injustificadas, sim, por faixas: até 5 faltas, 30 dias; de 6 a 14, 24 dias; de 15 a 23, 18 dias; de 24 a 32, 12 dias. Não é permitido trocar falta por dia de férias (art. 130 e § 1º).</p><h2>Como calcular e pagar?</h2><ul><li>A remuneração leva o acréscimo de um terço (Constituição, art. 7º, XVII).</li><li>Comissões entram pela média dos 12 meses anteriores à concessão (CLT, art. 142, § 3º).</li><li>Horas extras e adicionais noturno, de insalubridade e de periculosidade entram na conta (art. 142, § 5º).</li><li>O pagamento sai até 2 dias antes do início, com recibo que indique o começo e o fim (art. 145).</li><li>A venda de um terço das férias é escolha do empregado, que deve pedir até 15 dias antes de completar o ano (art. 143, § 1º).</li></ul><h2>E as férias coletivas?</h2><p>Podem alcançar toda a empresa, um estabelecimento ou um setor, em até dois períodos por ano, nenhum com menos de 10 dias corridos. A regra geral é comunicar o órgão local do Ministério do Trabalho e o sindicato com 15 dias de antecedência e afixar aviso no local de trabalho (art. 139). Micro e pequenas empresas devem confirmar antes se têm dispensa dessa comunicação. Quem tem menos de 12 meses de casa tira férias proporcionais e começa a contar um novo ano (art. 140).</p><h2>O erro mais caro</h2><p>Fazer o empregado assinar recibo de férias que ele não tirou. Se a prova mostrar que houve trabalho no período, o documento perde força, e a empresa perde credibilidade em todo o resto do processo.</p><h2>O que conferir na sua empresa</h2><ul><li>Existe um calendário com a data-limite de férias de cada empregado?</li><li>Os avisos de 30 dias estão assinados e arquivados?</li><li>Os comprovantes mostram o pagamento até 2 dias antes?</li><li>Comissões, horas extras e adicionais entraram na média?</li><li>Quem está de férias ficou de fato sem receber tarefas e mensagens de trabalho?</li><li>As férias coletivas foram comunicadas no prazo?</li></ul>",
+  "faq": [
+    [
+      "O empregado pode recusar as férias na data marcada?",
+      "Em regra, a época é a que melhor atenda aos interesses da empresa, respeitados o prazo, o aviso e as proteções da lei (CLT, arts. 134 a 136)."
+    ],
+    [
+      "Posso descontar faltas das férias?",
+      "Não é permitido descontar dia por dia. As faltas injustificadas só reduzem o total de dias conforme as faixas da lei (CLT, art. 130, caput e § 1º)."
+    ],
+    [
+      "A empresa pode obrigar o empregado a vender 10 dias?",
+      "Não. Converter um terço das férias em dinheiro é opção do empregado (CLT, art. 143). Nas férias coletivas, isso depende de acordo coletivo com o sindicato (§ 2º)."
+    ]
+  ],
+  "base": [
+    "Constituição Federal, art. 7º, XVII",
+    "CLT, arts. 130, 134, 135, 136 e 137",
+    "CLT, arts. 139 e 140",
+    "CLT, arts. 142, 143 e 145"
+  ],
+  "fontes": [],
+  "foto": {
+    "fonte": "Pexels",
+    "url": "https://www.pexels.com/photo/6170652/",
+    "licenca": "https://www.pexels.com/license/"
+  }
+}

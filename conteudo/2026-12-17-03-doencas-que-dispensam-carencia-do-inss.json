@@ -1,0 +1,54 @@
+{
+  "slug": "doencas-que-dispensam-carencia-do-inss",
+  "area": "previdenciario",
+  "data": "2026-12-17",
+  "titulo": "Quais doenças dispensam as 12 contribuições do INSS?",
+  "destaque": "Câncer, cardiopatia grave e outras.",
+  "resumo": "Quem já era segurado quando adoeceu pode receber auxílio por incapacidade ou aposentadoria por invalidez sem completar o tempo mínimo de pagamentos, se a doença for das mais graves previstas em lei. Acidente e doença do trabalho também entram.",
+  "pontos": [
+    [
+      "saude",
+      "A lei traz uma lista de doenças graves, como esclerose múltipla e Parkinson."
+    ],
+    [
+      "alerta",
+      "Acidente de qualquer tipo e doença do trabalho também dispensam o mínimo."
+    ],
+    [
+      "calendario",
+      "A doença grave precisa aparecer depois da filiação ao INSS."
+    ],
+    [
+      "documento",
+      "A incapacidade para o trabalho ainda tem de ser comprovada."
+    ]
+  ],
+  "exemplo": "Marlene começou a trabalhar com carteira assinada como atendente. No quinto mês de emprego, recebeu o diagnóstico de câncer e precisou se afastar para o tratamento. O INSS negou o pedido dizendo que faltavam contribuições.",
+  "corpo": "<p>Para receber o auxílio por incapacidade temporária (antigo auxílio-doença) ou a aposentadoria por incapacidade permanente (antiga aposentadoria por invalidez), a regra é ter pago pelo menos 12 contribuições, a chamada carência (Lei 8.213/1991, art. 25, I). Mas há situações em que a lei não espera esse prazo.</p><h2>Quando as 12 contribuições não são exigidas?</h2><ul><li><strong>Acidente de qualquer natureza</strong>, dentro ou fora do trabalho.</li><li><strong>Doença profissional ou do trabalho</strong>, causada pela atividade exercida.</li><li><strong>Doença grave da lista oficial</strong>, que tenha surgido depois que a pessoa se filiou ao INSS.</li></ul><p>As três hipóteses estão no art. 26, II, da Lei 8.213/1991.</p><h2>Quais são as doenças da lei?</h2><p>O art. 151 da mesma lei indica:</p><ul><li>tuberculose ativa e hanseníase;</li><li>alienação mental (transtorno que retira da pessoa o discernimento);</li><li>esclerose múltipla e doença de Parkinson;</li><li>câncer (neoplasia maligna);</li><li>cegueira;</li><li>paralisia irreversível e incapacitante;</li><li>cardiopatia, nefropatia e hepatopatia graves (coração, rins e fígado);</li><li>espondiloartrose anquilosante (doença da coluna);</li><li>estado avançado da doença de Paget;</li><li>aids;</li><li>contaminação por radiação.</li></ul><p>A lei também manda que os Ministérios da Saúde e da Previdência mantenham uma lista própria, com atualização periódica. Por isso, vale conferir a relação em vigor na data do pedido.</p><h2>E se a doença não estiver na lista?</h2><p>A Turma Nacional de Uniformização dos Juizados Especiais Federais decidiu que a lista de doenças admite interpretação mais ampla, desde que fique demonstrado que o caso é específico e grave a ponto de merecer tratamento diferenciado. No mesmo julgamento, reconheceu que a gravidez de alto risco, com recomendação médica de afastamento por mais de 15 dias seguidos, dispensa as 12 contribuições (TNU, Tema 220).</p><h2>O diagnóstico basta?</h2><p>Não. A lista afasta o tempo mínimo de pagamento, mas não a prova da incapacidade. A pessoa precisa mostrar que a doença a impede de trabalhar e que estava protegida pelo INSS, pagando ou dentro do <a href=\"periodo-de-graca-do-inss.html\">período de graça</a>. As demais exigências estão em <a href=\"auxilio-doenca-quem-tem-direito.html\">quem tem direito ao auxílio-doença</a>.</p><h2>O erro que leva à negativa</h2><p>Apresentar laudo com o nome da doença e nada mais. O documento precisa dizer desde quando ela existe, qual é a gravidade e que tarefas o paciente não consegue fazer. Também é preciso contar toda a verdade sobre o início dos sintomas: quem se filia já doente, em regra, só recebe se a incapacidade vier do agravamento, e essa exceção não afasta, sozinha, o tempo mínimo.</p><h2>O que levar à primeira conversa</h2><ul><li>Laudos e exames com a data do diagnóstico.</li><li>Relatório médico que descreva a gravidade e as limitações.</li><li>Extrato do CNIS e carteira de trabalho.</li><li>A carta do INSS com o motivo da negativa, se houver.</li></ul>",
+  "faq": [
+    [
+      "Quem tem câncer precisa de 12 contribuições para o auxílio-doença?",
+      "Não, se o câncer surgiu depois da filiação ao INSS. Continua sendo preciso comprovar a incapacidade e a qualidade de segurado (Lei 8.213/1991, arts. 26, II, e 151)."
+    ],
+    [
+      "Gravidez de alto risco dispensa a carência?",
+      "Para a TNU, sim, quando há recomendação médica de afastamento por mais de 15 dias seguidos (Tema 220)."
+    ],
+    [
+      "Já estava doente quando comecei a pagar o INSS. Tenho direito?",
+      "Em regra, não. A exceção é a incapacidade que surge porque a doença avançou ou se agravou, cumpridos os demais requisitos (Lei 8.213/1991, arts. 42, § 2º, e 59, § 1º)."
+    ]
+  ],
+  "base": [
+    "Lei 8.213/1991, arts. 25, I, 26, II, e 151",
+    "Lei 8.213/1991, arts. 42, § 2º, e 59, § 1º",
+    "Decreto 3.048/1999, art. 30, § 2º",
+    "TNU, Tema 220"
+  ],
+  "fontes": [],
+  "foto": {
+    "fonte": "Pexels",
+    "url": "https://www.pexels.com/photo/39192386/",
+    "licenca": "https://www.pexels.com/license/"
+  }
+}
