@@ -1,0 +1,37 @@
+{
+ "slug": "motorista-certidao-de-objeto-e-pe",
+ "area": "trabalhista",
+ "data": "2026-12-01",
+ "serie": "motoristas",
+ "ordem": 22,
+ "titulo": "O que é a certidão de objeto e pé que pedem ao motorista?",
+ "destaque": "É o resumo oficial do processo.",
+ "resumo": "A certidão de objeto e pé é emitida pela Justiça e diz do que trata um processo e em que fase ele está. A transportadora costuma pedir quando a consulta do motorista mostra algum processo no nome dele.",
+ "pontos": [
+  ["documento", "Objeto é o assunto do processo. Pé é a fase em que ele está."],
+  ["predio", "Quem emite é a vara ou o tribunal onde corre o processo."],
+  ["relogio", "No PJe do TJES, quem tem acesso aos autos emite na hora."],
+  ["alerta", "Ter processo não é o mesmo que ter condenação."]
+ ],
+ "exemplo": "Valdir é caminhoneiro e chegou cedo para carregar. A gerenciadora de risco não liberou o cadastro por causa de um processo de 2019 e a transportadora pediu a certidão de objeto e pé. Ele nunca tinha ouvido esse nome, e o processo já estava arquivado.",
+ "corpo": "<h2>Por que a transportadora pede?</h2><p>Antes de liberar a carga, a transportadora, a seguradora ou a gerenciadora de risco consulta o nome do motorista. Se aparece um processo, a consulta muitas vezes não mostra como ele terminou. A certidão esclarece isso: o assunto, as partes, a fase e, quando houver, o resultado. Ela informa, mas não obriga a empresa a liberar o cadastro.</p><h2>Como pedir, passo a passo</h2><ol><li><strong>Pergunte qual é o processo.</strong> Peça à gerenciadora ou à transportadora o número, o tribunal e a cidade. A lei garante ao motorista o acesso aos próprios dados e a correção do que estiver errado (LGPD, art. 18, II e III).</li><li><strong>Ache a vara.</strong> Com o número, a consulta no site do tribunal mostra onde o processo corre.</li><li><strong>Peça a certidão.</strong> No balcão da vara ou pelo Balcão Virtual, o atendimento por vídeo da Justiça. Tenha em mãos documento com foto, CPF e o número do processo.</li><li><strong>Se o processo é do TJES e está no PJe,</strong> quem tem acesso aos autos, como o advogado, emite na hora pelo botão \"Emitir Certidão de Objeto e Pé\". No atendimento, o servidor também pode gerar.</li><li><strong>Confira antes de enviar.</strong> Veja o nome, o CPF, o número e a fase. Guarde o comprovante do envio.</li></ol><h2>Precisa de advogado? Tem custo?</h2><p>A própria pessoa pode pedir. A secretaria da vara fornece certidão sem precisar de ordem do juiz, respeitado o segredo de justiça (CPC, art. 152, V). A Constituição garante a certidão, sem taxa, para defender direitos e esclarecer situação pessoal (art. 5º, XXXIV, b). Se a vara cobrar, informe por escrito essa finalidade ou peça a gratuidade.</p><p>Se o processo corre em segredo de justiça, como os de divórcio, guarda e pensão, só as partes e os advogados delas conseguem a certidão (CPC, art. 189, § 1º). Nesse caso, veja com cuidado se ela precisa mesmo ser entregue, porque traz assunto da família.</p><h2>A gerenciadora pode barrar por causa de um processo?</h2><p>Depende do processo. A Lei 15.485, de agosto de 2026, encarregou a ANTT, agência que fiscaliza o transporte, de regulamentar as gerenciadoras, com uma proibição: não usar, para impedir a contratação, processo sem decisão final e sem relação com o transporte (Lei 11.442/2007, art. 13-A, parágrafo único). Dívida em cadastro de crédito, como SPC e Serasa, também não pode barrar o transportador autônomo regular (art. 13-A).</p><p>Por outro lado, para a vaga de motorista de carga com carteira assinada, o TST considera legítimo pedir a certidão de antecedentes criminais (Tema 1). São documentos diferentes: a de antecedentes fala da pessoa, e a de objeto e pé fala de um processo.</p><h2>O erro mais frequente</h2><p>Deixar para pedir no dia do carregamento e aceitar a recusa só de boca. Sem a resposta por escrito, fica difícil mostrar o motivo do bloqueio e os fretes perdidos.</p><h2>O que fazer agora</h2><p>Quem já sabe que tem processo pode pedir a certidão antes da próxima viagem. Se o cadastro continuar travado, guarde as mensagens, a certidão e as cargas recusadas e leve tudo à primeira conversa, contando inclusive o que pesa contra. Para outras dúvidas da estrada, veja <a href=\"caminhoneiro-estadia-carga-e-descarga.html\">o que a lei diz sobre a espera na carga e na descarga</a>.</p>",
+ "faq": [
+  ["Certidão de objeto e pé é a mesma coisa que nada consta?", "Não. O nada consta, ou certidão negativa, informa que não há processo nas condições pesquisadas. A de objeto e pé explica um processo que existe: do que trata e em que fase está."],
+  ["O motorista consegue tirar sem advogado?", "Sim. A parte pode pedir na vara onde o processo corre, no balcão ou pelo Balcão Virtual. O advogado com acesso ao PJe do TJES emite na hora."],
+  ["E se o processo for de outra pessoa com o mesmo nome?", "Peça à gerenciadora a correção do cadastro (LGPD, art. 18, III) e mostre que o CPF ou a filiação são diferentes."],
+  ["O processo já acabou. Ainda preciso da certidão?", "Pode precisar. É ela que mostra oficialmente que o processo terminou ou foi arquivado e com qual resultado. Se estiver arquivado, a vara pode levar mais tempo para emitir."],
+  ["A certidão tem validade?", "Ela retrata o processo na data em que foi emitida. Como a fase muda, a empresa costuma pedir uma recente. Pergunte o prazo aceito antes de emitir."]
+ ],
+ "base": [
+  "Constituição Federal, art. 5º, XXXIV, b",
+  "Código de Processo Civil, arts. 152, V, e 189, § 1º",
+  "Lei 11.442/2007, art. 13-A, com o parágrafo único incluído pela Lei 15.485/2026",
+  "Lei 13.709/2018 (LGPD), art. 18, II e III",
+  "TST, Tema 1 de recursos repetitivos (IRR 243000-58.2013.5.13.0023)"
+ ],
+ "fontes": [
+  ["TJES: emissão automática da certidão de objeto e pé no PJe (24/08/2026)", "https://www.tjes.jus.br/nova-funcionalidade-no-pje-emissao-automatica-da-certidao-de-objeto-e-pe/"],
+  ["Planalto: Lei nº 15.485, de 5 de agosto de 2026", "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15485.htm"]
+ ],
+ "foto": {"fonte": "Pexels", "url": "https://www.pexels.com/photo/6169125/", "licenca": "https://www.pexels.com/license/"}
+}
