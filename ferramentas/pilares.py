@@ -321,6 +321,80 @@ PILARES = {
                  "Lei 4.090/1962, art. 3º (13º na rescisão)",
                  "Lei 7.998/1990, art. 3º (seguro-desemprego)"],
     },
+    "fgts": {
+        "pagina": "fgts-e-seguro-desemprego.html",
+        "area": "trabalhista",
+        "foto": "multa-de-40-do-fgts",
+        "titulo": "FGTS e seguro-desemprego na saída: guia completo",
+        "titulo_google": "FGTS e seguro-desemprego na demissão: quem saca, multa de 40%, parcelas e prazo",
+        "descricao": ("Guia do FGTS e do seguro-desemprego na saída do emprego: quando dá para sacar, multa de 40%, "
+                      "saque-aniversário, acordo, rescisão indireta, quem tem direito ao seguro, número de parcelas "
+                      "e FGTS não depositado, com links para cada informativo."),
+        "destaque": "Na demissão sem justa causa, o trabalhador saca o FGTS e recebe a multa de 40% sobre todos os depósitos.",
+        "resumo": ("O que você recebe do FGTS e do seguro-desemprego depende de como o contrato acabou e, no FGTS, "
+                   "de ter optado ou não pelo saque-aniversário."),
+        "atualizado": "2026-12-06",
+        "secoes": [
+            ("Quando posso sacar o FGTS na saída?",
+             ["Na demissão sem justa causa, inclusive na rescisão indireta, e nos casos de culpa recíproca e força "
+              "maior (Lei 8.036/1990, art. 20, I). Também quando a empresa fecha ou encerra o estabelecimento (art. 20, II).",
+              "Na demissão por acordo, o saque fica limitado a 80% do saldo (CLT, art. 484-A, § 1º). Quem pede "
+              "demissão ou sai por justa causa não saca o saldo por esse motivo."],
+             ["demissao-por-acordo-o-que-recebe", "rescisao-indireta-o-que-recebe"]),
+            ("Como funciona a multa de 40%?",
+             ["Na demissão sem justa causa, a empresa deposita 40% sobre tudo o que foi depositado durante o "
+              "contrato, com correção e juros (Lei 8.036/1990, art. 18, § 1º). Não é só sobre o último ano.",
+              "Na culpa recíproca ou força maior reconhecida pela Justiça do Trabalho, a multa é de 20% "
+              "(art. 18, § 2º). No acordo, cai pela metade (CLT, art. 484-A, I, b)."],
+             ["multa-de-40-do-fgts", "o-que-conferir-no-termo-de-rescisao"]),
+            ("Optei pelo saque-aniversário. O que muda na demissão?",
+             ["Quem está no saque-aniversário não saca o saldo da conta quando é demitido (Lei 8.036/1990, "
+              "art. 20-A, § 2º, II), mas recebe a multa de 40% normalmente (art. 20-D, § 7º).",
+              "Dá para voltar ao saque-rescisão, mas a mudança só vale no primeiro dia do 25º mês depois do pedido "
+              "(art. 20-C, § 1º, I). Vale a modalidade em que você estava no dia da demissão (art. 20-C, § 2º)."],
+             []),
+            ("Quem tem direito ao seguro-desemprego?",
+             ["Quem foi dispensado sem justa causa, inclusive na rescisão indireta (Lei 7.998/1990, art. 2º, I), e "
+              "recebeu salário por pelo menos 12 dos últimos 18 meses no primeiro pedido, 9 dos últimos 12 meses no "
+              "segundo e cada um dos últimos 6 meses nos seguintes (art. 3º, I).",
+              "Também é preciso não ter renda própria suficiente para se manter nem receber benefício contínuo da "
+              "Previdência, com exceções como o auxílio-acidente (art. 3º, III e V). Na demissão por acordo, não há "
+              "seguro-desemprego (CLT, art. 484-A, § 2º)."],
+             ["demissao-por-acordo-o-que-recebe"]),
+            ("Quantas parcelas eu recebo e quando posso pedir?",
+             ["De 3 a 5 parcelas, conforme os meses trabalhados nos 36 meses antes da dispensa: 5 parcelas com 24 "
+              "meses ou mais; 4 parcelas de 12 a 23 meses; 3 parcelas a partir do segundo pedido, com menos de 12 "
+              "meses (Lei 7.998/1990, art. 4º). Fração de 15 dias ou mais conta como mês inteiro (art. 4º, § 3º).",
+              "O pedido pode ser feito a partir do 7º dia depois da rescisão (art. 6º) e tem prazo final: não deixe "
+              "para depois. O benefício é suspenso quando você começa em novo emprego (art. 7º, I)."],
+             []),
+            ("E se a empresa não depositou o FGTS?",
+             ["O depósito é obrigatório todo mês, e o extrato mostra cada um. A empresa que atrasa paga correção, "
+              "juros e multa sobre o valor (Lei 8.036/1990, art. 22).",
+              "O próprio trabalhador pode cobrar na Justiça do Trabalho os depósitos que faltam (art. 25). Deixar de "
+              "depositar o FGTS também pode justificar a rescisão indireta."],
+             ["fgts-nao-depositado", "como-cobrar-fgts-atrasado", "salario-atrasado-rescisao-indireta"]),
+        ],
+        "documentos": ["Carteira de trabalho (física ou digital)",
+                       "Termo de rescisão e comprovante do pagamento",
+                       "Extrato do FGTS de todo o contrato",
+                       "Contracheques dos últimos meses",
+                       "Comunicação de dispensa e guias do seguro-desemprego, se a empresa entregou"],
+        "faq": [
+            ("Quem pede demissão saca o FGTS?",
+             "Não pelo pedido de demissão. O saque na saída é previsto para a demissão sem justa causa, a rescisão indireta, a culpa recíproca, a força maior e o acordo (Lei 8.036/1990, art. 20, I e I-A)."),
+            ("Quem está no saque-aniversário perde a multa de 40%?",
+             "Não. A multa é paga normalmente; o que não se saca é o saldo da conta (Lei 8.036/1990, arts. 20-A e 20-D, § 7º)."),
+            ("Na demissão por acordo tenho seguro-desemprego?",
+             "Não. A lei diz que o acordo não dá acesso ao seguro-desemprego (CLT, art. 484-A, § 2º)."),
+            ("Quantas parcelas do seguro-desemprego eu recebo?",
+             "De 3 a 5, conforme os meses trabalhados nos 36 meses antes da dispensa (Lei 7.998/1990, art. 4º)."),
+        ],
+        "base": ["Lei 8.036/1990, arts. 18, §§ 1º e 2º, 20, I, I-A e II, 20-A a 20-D, 22 e 25",
+                 "Lei 13.932/2019 (saque-aniversário)",
+                 "Lei 7.998/1990, arts. 2º, 3º, 4º, 6º e 7º",
+                 "CLT, arts. 483 e 484-A"],
+    },
     "inventario": {
         "pagina": "inventario-e-heranca.html",
         "area": "sucessoes",
