@@ -238,4 +238,72 @@ PILARES = {
                  "Lei 12.318/2010 (alienação parental)",
                  "Estatuto da Criança e do Adolescente, arts. 83 a 85"],
     },
+    "rescisao": {
+        "pagina": "rescisao.html",
+        "area": "trabalhista",
+        "foto": "demissao-por-acordo-o-que-recebe",
+        "titulo": "Rescisão: guia completo",
+        "titulo_google": "Rescisão do contrato de trabalho: o que recebe em cada tipo de demissão",
+        "descricao": ("Guia da rescisão trabalhista: o que recebe quem é demitido sem justa causa, por justa causa, "
+                      "por acordo ou pede rescisão indireta, prazo de pagamento, FGTS, seguro-desemprego e prazo "
+                      "para cobrar, com links para cada informativo."),
+        "destaque": "O que você recebe depende de como o contrato acabou.",
+        "resumo": ("Demissão sem justa causa, justa causa, pedido de demissão, acordo e rescisão indireta pagam "
+                   "verbas diferentes. Saber em qual caso você está é o primeiro passo para conferir o acerto."),
+        "atualizado": "2026-12-05",
+        "secoes": [
+            ("Fui demitido sem justa causa. O que recebo?",
+             ["Saldo de salário, aviso prévio, férias vencidas e proporcionais com um terço, 13º proporcional, "
+              "saque do FGTS com a multa de 40% sobre os depósitos e, cumpridos os requisitos, o seguro-desemprego.",
+              "O aviso prévio é de 30 dias para quem tem até 1 ano na empresa, com mais 3 dias por ano trabalhado, "
+              "até o total de 90 dias (Lei 12.506/2011)."],
+             ["aviso-previo-reducao-de-jornada", "plano-de-saude-depois-da-demissao-posso-continuar",
+              "gestante-pode-ser-demitida", "dispensa-discriminatoria-doenca-grave"]),
+            ("Qual o prazo para a empresa pagar?",
+             ["A empresa tem até 10 dias, contados do fim do contrato, para pagar as verbas e entregar os "
+              "documentos da rescisão (CLT, art. 477, § 6º).",
+              "Se atrasar, deve ao empregado uma multa igual a um salário (CLT, art. 477, § 8º)."],
+             ["como-cobrar-fgts-atrasado"]),
+            ("E se a demissão foi por justa causa?",
+             ["Quem sai por justa causa recebe o saldo de salário e as férias vencidas com um terço. Perde o aviso "
+              "prévio, as férias proporcionais, o 13º proporcional, a multa do FGTS e o seguro-desemprego.",
+              "A justa causa só vale nos casos da lei (CLT, art. 482) e precisa ser provada pela empresa. Quando "
+              "ela não se sustenta, a Justiça pode convertê-la em demissão sem justa causa, com todas as verbas."],
+             ["demitido-por-justa-causa-o-que-recebe", "justa-causa-como-reverter"]),
+            ("Quando a culpa é da empresa: rescisão indireta",
+             ["Se a empresa descumpre o contrato, por exemplo atrasando salário ou não depositando o FGTS, ou trata o "
+              "empregado com rigor excessivo, ele pode pedir a rescisão indireta (CLT, art. 483).",
+              "Reconhecida, ela dá as mesmas verbas da demissão sem justa causa, inclusive o saque do FGTS com a multa (Lei 8.036/1990, art. 20, I). Nos casos de descumprimento do "
+              "contrato, o empregado pode pedir a rescisão continuando ou não no serviço até a decisão (CLT, art. 483, § 3º)."],
+             ["rescisao-indireta-o-que-recebe", "salario-atrasado-rescisao-indireta"]),
+            ("E a demissão por acordo?",
+             ["Desde 2017 a lei permite encerrar o contrato por acordo. Nesse caso o aviso prévio indenizado e a "
+              "multa do FGTS caem pela metade, as demais verbas são pagas por inteiro, o saque do FGTS fica limitado "
+              "a 80% e não há seguro-desemprego (CLT, art. 484-A)."],
+             ["demissao-por-acordo-o-que-recebe", "pdv-plano-de-demissao-voluntaria-quitacao"]),
+            ("Qual o prazo para cobrar na Justiça?",
+             ["Dois anos depois do fim do contrato. Dentro desse prazo, podem ser cobrados os direitos dos últimos "
+              "cinco anos (Constituição Federal, art. 7º, XXIX)."],
+             ["o-que-interrompe-prazo-acao-trabalhista", "como-provar-vinculo-sem-carteira"]),
+        ],
+        "documentos": ["Carteira de trabalho (física ou digital)",
+                       "Termo de rescisão e comprovante do pagamento",
+                       "Contracheques dos últimos meses",
+                       "Extrato do FGTS",
+                       "Carta de demissão ou aviso, e mensagens sobre a saída"],
+        "faq": [
+            ("Na demissão por acordo tenho seguro-desemprego?",
+             "Não. A lei diz que o acordo não dá acesso ao seguro-desemprego (CLT, art. 484-A, § 2º)."),
+            ("A empresa não pagou a rescisão em 10 dias. E agora?",
+             "O atraso dá ao empregado o direito a uma multa igual a um salário, além das verbas (CLT, art. 477, §§ 6º e 8º)."),
+            ("Quanto tempo de aviso prévio eu tenho?",
+             "30 dias até 1 ano de empresa, mais 3 dias por ano trabalhado, até 90 dias no total (Lei 12.506/2011)."),
+        ],
+        "base": ["Constituição Federal, art. 7º, XXIX",
+                 "CLT, arts. 146, 147, 477, 482, 483 e 484-A",
+                 "Lei 12.506/2011 (aviso prévio proporcional)",
+                 "Lei 8.036/1990, art. 18, § 1º, e art. 20, I (multa e saque do FGTS)",
+                 "Lei 4.090/1962, art. 3º (13º na rescisão)",
+                 "Lei 7.998/1990, art. 3º (seguro-desemprego)"],
+    },
 }
