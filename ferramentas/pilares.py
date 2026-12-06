@@ -321,4 +321,102 @@ PILARES = {
                  "Lei 4.090/1962, art. 3º (13º na rescisão)",
                  "Lei 7.998/1990, art. 3º (seguro-desemprego)"],
     },
+    "inventario": {
+        "pagina": "inventario-e-heranca.html",
+        "area": "sucessoes",
+        "foto": "inventario-em-cartorio",
+        "titulo": "Inventário e herança: guia completo",
+        "titulo_google": "Inventário e herança: quem herda, cartório ou Justiça, prazo e inventário on-line",
+        "descricao": ("Guia completo do inventário e da herança: quem herda, cônjuge e companheiro, testamento, "
+                      "inventário em cartório ou na Justiça, inventário on-line, prazo, imposto e dívidas do falecido, "
+                      "com links para cada informativo."),
+        "destaque": "A herança passa aos herdeiros no momento da morte; o inventário formaliza essa passagem.",
+        "resumo": ("O inventário levanta os bens e as dívidas de quem faleceu e divide o que sobra entre os herdeiros. "
+                   "Com todos de acordo, ele pode ser feito em cartório, inclusive por videoconferência."),
+        "atualizado": "2026-12-06",
+        "secoes": [
+            ("Quem herda?",
+             ["Com a morte, a herança passa desde logo aos herdeiros (Código Civil, art. 1.784). A lei segue uma "
+              "ordem: primeiro os filhos e netos; não havendo, os pais e avós; depois o cônjuge; por fim, irmãos, "
+              "sobrinhos e tios (art. 1.829).",
+              "O cônjuge pode herdar junto com os filhos ou com os pais do falecido, conforme o regime de bens. "
+              "Filhos de qualquer relação, de dentro ou de fora do casamento, herdam em igualdade."],
+             ["filho-fora-do-casamento-tem-direito-a-heranca", "separacao-total-de-bens-heranca-do-conjuge"]),
+            ("E quem vivia em união estável?",
+             ["O companheiro tem os mesmos direitos de herança do cônjuge. O Supremo Tribunal Federal decidiu que "
+              "a diferença que o Código Civil fazia entre os dois é inconstitucional e que vale para ambos a mesma "
+              "regra do casamento (Tema 809).",
+              "Para isso, a união precisa estar provada. Quando não há escritura feita em vida e os herdeiros "
+              "discordam, o reconhecimento é pedido na Justiça."],
+             ["uniao-estavel-divisao-de-bens"]),
+            ("Dá para deixar tudo para uma pessoa só por testamento?",
+             ["Não, quando há herdeiros necessários: filhos e netos, pais e avós e o cônjuge (art. 1.845). Metade "
+              "da herança é deles por lei, a chamada legítima (art. 1.846). O testamento decide só sobre a outra metade.",
+              "Doação feita em vida a um filho, em regra, é adiantamento da herança e entra na conta da divisão."],
+             ["testamento-quem-tem-filhos", "doacao-de-pai-para-filho-adiantamento-de-heranca"]),
+            ("Inventário em cartório ou na Justiça?",
+             ["Com todos os herdeiros maiores, capazes e de acordo, o inventário pode ser feito por escritura em "
+              "cartório, sempre com advogado (CPC, art. 610). Costuma ser bem mais rápido que o processo judicial.",
+              "Desde 2024, o cartório também é possível com herdeiro menor ou incapaz, se a parte dele vier em "
+              "fração de cada bem e o Ministério Público concordar (Resolução CNJ 35/2007, art. 12-A). Havendo "
+              "testamento, o cartório depende de autorização prévia do juiz (art. 12-B).",
+              "Sem acordo entre os herdeiros, o caminho é o inventário judicial."],
+             ["inventario-em-cartorio"]),
+            ("Dá para fazer o inventário on-line, com herdeiros em cidades diferentes?",
+             ["Sim. A escritura pode ser feita por videoconferência, com assinatura digital, na plataforma "
+              "e-Notariado dos cartórios (Provimento CNJ 149/2023, art. 287). Os herdeiros não precisam se reunir "
+              "no mesmo lugar, e a lei permite escolher o cartório de notas (Resolução CNJ 35/2007, art. 1º).",
+              "Na Justiça, o processo também é eletrônico, e os atos podem ser acompanhados a distância pelo advogado."],
+             ["inventario-em-cartorio"]),
+            ("Qual o prazo para abrir o inventário?",
+             ["O inventário deve começar em até 2 meses da morte e terminar nos 12 meses seguintes; o juiz pode "
+              "prorrogar esses prazos (CPC, art. 611).",
+              "Enquanto o inventário não termina, os bens ficam em nome do falecido: não dá para vender, transferir "
+              "ou financiar com segurança."],
+             ["prazo-para-abrir-inventario"]),
+            ("E o imposto sobre a herança?",
+             ["O imposto é o ITCMD, cobrado pelos estados. Sobre imóveis, ele é devido ao estado onde o imóvel está; "
+              "sobre dinheiro, aplicações e outros bens móveis, ao estado onde morava o falecido (Constituição, "
+              "art. 155, § 1º). Desde a Emenda Constitucional 132/2023, ele é progressivo: quanto maior a parte "
+              "recebida, maior a alíquota.",
+              "No cartório, a escritura não depende mais do pagamento prévio do imposto: o tabelião informa o fisco "
+              "e os herdeiros declaram que conhecem a obrigação (Resolução CNJ 35/2007, art. 15, com a Resolução "
+              "CNJ 695/2026)."],
+             []),
+            ("O herdeiro paga as dívidas do falecido?",
+             ["Só até o valor da herança (Código Civil, art. 1.792). As dívidas são pagas com os bens deixados; o "
+              "salário e os bens próprios do herdeiro não respondem pelo que passar disso.",
+              "Quem não quer a herança pode renunciar, por escritura pública ou termo no processo (art. 1.806)."],
+             ["herdeiro-nao-paga-dividas-alem-da-heranca"]),
+            ("E o saldo de FGTS e o salário que ficaram para receber?",
+             ["Valores devidos pelo empregador e saldos de FGTS e PIS-PASEP não recebidos em vida são pagos aos "
+              "dependentes habilitados na Previdência e, na falta deles, aos herdeiros por alvará, sem inventário "
+              "(Lei 6.858/1980, art. 1º)."],
+             []),
+        ],
+        "documentos": ["Certidão de óbito",
+                       "Documentos pessoais do falecido, do cônjuge ou companheiro e dos herdeiros",
+                       "Certidão de casamento ou prova da união estável",
+                       "Lista dos bens e das dívidas, com documentos (matrículas, documentos de veículos, extratos)",
+                       "Testamento, se houver"],
+        "faq": [
+            ("Preciso ir ao cartório pessoalmente para fazer o inventário?",
+             "Não necessariamente. A escritura pode ser feita por videoconferência, com assinatura digital, pela plataforma e-Notariado (Provimento CNJ 149/2023, art. 287)."),
+            ("Preciso de advogado para o inventário em cartório?",
+             "Sim. O tabelião só lavra a escritura se todos os herdeiros estiverem assistidos por advogado ou defensor público (CPC, art. 610, § 2º)."),
+            ("Tem herdeiro menor de idade. O inventário precisa ser na Justiça?",
+             "Não necessariamente. Desde 2024, o cartório é possível se a parte do menor vier em fração de cada bem e o Ministério Público concordar (Resolução CNJ 35/2007, art. 12-A)."),
+            ("Quem vivia em união estável herda?",
+             "Sim, com os mesmos direitos do cônjuge, conforme decidiu o Supremo Tribunal Federal (Tema 809)."),
+            ("Herdeiro paga dívida do falecido com o próprio dinheiro?",
+             "Não. As dívidas são pagas até o limite do valor da herança (Código Civil, art. 1.792)."),
+        ],
+        "base": ["Código Civil, arts. 1.784, 1.792, 1.806, 1.829, 1.845 e 1.846",
+                 "Código de Processo Civil, arts. 610 e 611",
+                 "Constituição Federal, art. 155, I e § 1º, I, II e VI (Emenda Constitucional 132/2023)",
+                 "STF, Tema 809 (RE 878.694)",
+                 "Resolução CNJ 35/2007, arts. 1º, 12-A, 12-B e 15 (Resoluções CNJ 571/2024 e 695/2026)",
+                 "Provimento CNJ 149/2023 (Código Nacional de Normas), art. 287 (escritura por videoconferência)",
+                 "Lei 6.858/1980, art. 1º (valores não recebidos em vida)"],
+    },
 }
