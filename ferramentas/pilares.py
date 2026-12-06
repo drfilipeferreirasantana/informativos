@@ -395,6 +395,91 @@ PILARES = {
                  "Lei 7.998/1990, arts. 2º, 3º, 4º, 6º e 7º",
                  "CLT, arts. 483 e 484-A"],
     },
+    "partilha": {
+        "pagina": "partilha-e-regime-de-bens.html",
+        "area": "familia",
+        "foto": "regimes-de-bens-qual-a-diferenca",
+        "titulo": "Partilha e regime de bens: guia completo",
+        "titulo_google": "Regime de bens e partilha: o que entra na divisão no divórcio e na união estável",
+        "descricao": ("Guia do regime de bens e da partilha: comunhão parcial, comunhão universal, separação de bens, "
+                      "participação final nos aquestos, maiores de 70 anos, pacto antenupcial, mudança de regime, "
+                      "o que entra e o que fica fora da divisão, com links para cada informativo."),
+        "destaque": "Quem casa sem pacto antenupcial fica na comunhão parcial: divide-se o que foi comprado durante o casamento.",
+        "resumo": ("O regime de bens decide o que é de cada um e o que é dos dois. É ele que define a partilha no "
+                   "divórcio ou no fim da união estável."),
+        "atualizado": "2026-12-06",
+        "secoes": [
+            ("Quais são os regimes de bens?",
+             ["Comunhão parcial: o que foi comprado durante o casamento é dos dois; o que cada um tinha antes é só "
+              "dele. Comunhão universal: em regra, tudo é dos dois, inclusive o que existia antes e as dívidas "
+              "(Código Civil, art. 1.667).",
+              "Separação de bens: cada um administra e pode vender o que é seu (art. 1.687). Participação final nos "
+              "aquestos: cada um tem patrimônio próprio durante o casamento e, no fim, tem direito à metade do que "
+              "o casal comprou nesse período (art. 1.672)."],
+             ["regimes-de-bens-qual-a-diferenca"]),
+            ("Quem não escolheu regime fica em qual?",
+             ["Na comunhão parcial (art. 1.640). Para qualquer outro regime, é preciso pacto antenupcial por "
+              "escritura pública, feito antes do casamento; sem escritura, o pacto é nulo (art. 1.653).",
+              "Na união estável sem contrato escrito, também vale a comunhão parcial (art. 1.725)."],
+             ["pacto-antenupcial-e-contrato-de-convivencia", "uniao-estavel-divisao-de-bens", "contrato-de-namoro-evita-uniao-estavel"]),
+            ("Na comunhão parcial, o que entra e o que fica fora?",
+             ["Entra o que foi comprado durante o casamento, mesmo que esteja só no nome de um (art. 1.660, I), as "
+              "benfeitorias em bens particulares e os rendimentos, como aluguéis, recebidos nesse período (art. 1.660, IV e V).",
+              "Fica fora o que cada um tinha ao casar, o que recebeu por herança ou doação e o que comprou com esse "
+              "dinheiro no lugar (art. 1.659, I e II), além de bens de uso pessoal e instrumentos de profissão "
+              "(art. 1.659, V). O FGTS depositado durante o casamento entra na partilha, segundo o Superior "
+              "Tribunal de Justiça (REsp 1.399.199)."],
+             ["imovel-no-nome-de-um-so-entra-na-partilha", "heranca-na-partilha-do-divorcio",
+              "alugueis-e-lucros-entram-na-partilha", "fgts-entra-na-partilha-do-divorcio",
+              "imovel-financiado-antes-do-casamento-partilha", "dividas-do-casal-no-divorcio"]),
+            ("E as quotas de empresa?",
+             ["As quotas compradas durante o casamento entram na partilha pelo valor, mesmo que o outro cônjuge não "
+              "vire sócio. Se houver suspeita de bens passados para a empresa ou para terceiros, a Justiça pode "
+              "investigar e trazê-los de volta à divisão."],
+             ["divorcio-socio-de-empresa-quotas-na-partilha", "bens-escondidos-na-empresa-no-divorcio"]),
+            ("Quem casa com mais de 70 anos fica na separação de bens?",
+             ["A lei impõe a separação de bens à pessoa maior de 70 anos (art. 1.641, II). Desde 2024, o Supremo "
+              "Tribunal Federal admite afastar essa regra por escritura pública, no casamento e na união estável (Tema 1.236).",
+              "Mesmo na separação obrigatória, o que foi comprado durante o casamento pode ser dividido (Súmula 377 "
+              "do STF), desde que se prove o esforço comum para a compra, segundo o Superior Tribunal de Justiça "
+              "(EREsp 1.623.858)."],
+             ["separacao-total-de-bens-heranca-do-conjuge"]),
+            ("Dá para mudar o regime depois de casado?",
+             ["Sim, com autorização judicial, a pedido dos dois e com justificativa, sem prejudicar direitos de "
+              "terceiros, como credores (art. 1.639, § 2º)."],
+             ["mudar-regime-de-bens-depois-de-casado"]),
+            ("Quando a separação de fato começa, o que vem depois é dividido?",
+             ["Em regra, não. Para o Superior Tribunal de Justiça, os bens comprados depois da separação de fato não "
+              "entram na partilha do divórcio. Por isso, a data em que o casal se separou de fato importa e deve ser provada."],
+             ["separacao-de-fato-bens-depois"]),
+            ("Como e quando a partilha é feita?",
+             ["Com acordo, a partilha pode ser feita junto com o divórcio, por escritura em cartório com advogado, "
+              "quando não há filhos incapazes nem gravidez (CPC, art. 733), ou por homologação na Justiça (CPC, art. 731).",
+              "O divórcio não depende da partilha (Código Civil, art. 1.581). Sem acordo sobre os bens, a partilha é "
+              "feita depois, na Justiça (CPC, art. 731, parágrafo único)."],
+             ["divorcio-sem-partilha-de-bens", "@divorcio"]),
+        ],
+        "documentos": ["Certidão de casamento atualizada, com o regime de bens (ou prova da união estável)",
+                       "Pacto antenupcial ou contrato de convivência, se houver",
+                       "Matrículas dos imóveis, documentos dos veículos e contratos de financiamento",
+                       "Contrato social e balanços de empresa da qual um dos dois seja sócio",
+                       "Extratos de contas, aplicações e FGTS, e a lista das dívidas"],
+        "faq": [
+            ("Imóvel só no nome de um entra na partilha?",
+             "Na comunhão parcial, sim, se foi comprado durante o casamento: o nome na escritura não decide (Código Civil, art. 1.660, I)."),
+            ("Herança entra na partilha do divórcio?",
+             "Na comunhão parcial, não: o que cada um recebe por herança ou doação fica fora (Código Civil, art. 1.659, I)."),
+            ("Quem tem mais de 70 anos pode escolher o regime?",
+             "Pode, por escritura pública, conforme decidiu o Supremo Tribunal Federal no Tema 1.236; sem ela, vale a separação obrigatória (Código Civil, art. 1.641, II)."),
+            ("Posso me divorciar e dividir os bens depois?",
+             "Sim. O divórcio pode ser concedido sem a partilha, que é feita depois (Código Civil, art. 1.581)."),
+        ],
+        "base": ["Código Civil, arts. 1.581, 1.639, 1.640, 1.641, 1.653, 1.658 a 1.661, 1.667, 1.668, 1.672, 1.687 e 1.725",
+                 "Código de Processo Civil, arts. 731 e 733",
+                 "Súmula 377 do STF", "STF, Tema 1.236 (ARE 1.309.642)",
+                 "STJ, EREsp 1.623.858 (esforço comum na separação obrigatória)",
+                 "STJ, REsp 1.399.199 (FGTS na partilha)"],
+    },
     "inventario": {
         "pagina": "inventario-e-heranca.html",
         "area": "sucessoes",
