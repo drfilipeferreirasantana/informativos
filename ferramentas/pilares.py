@@ -17,7 +17,7 @@ PILARES = {
         "destaque": "Para se divorciar não é preciso motivo, prazo nem a concordância do outro.",
         "resumo": ("O que muda de um caso para outro é o caminho (cartório ou Justiça) e o que precisa ser decidido "
                    "junto: a divisão dos bens, a guarda e a convivência com os filhos e a pensão."),
-        "atualizado": "2026-11-14",
+        "atualizado": "2026-12-06",
         "secoes": [
             ("Quem pode pedir o divórcio?",
              ["Qualquer um dos cônjuges, a qualquer tempo. Desde a Emenda Constitucional 66/2010 não existe prazo "
@@ -32,6 +32,17 @@ PILARES = {
               "Sem acordo, o caminho é a ação de divórcio. O juiz pode decretar o divórcio logo no início e "
               "deixar a partilha e as questões dos filhos para seguir depois."],
              ["divorcio-em-cartorio-com-filhos-menores", "divorcio-sem-partilha-de-bens"]),
+            ("Dá para fazer o divórcio on-line, de outra cidade?",
+             ["Na maioria dos casos, sim. Com o casal de acordo, a escritura de divórcio pode ser feita por "
+              "videoconferência, com assinatura digital, na plataforma e-Notariado dos cartórios (Provimento CNJ "
+              "149/2023, art. 287). A escritura continua exigindo advogado (CPC, art. 733, § 2º).",
+              "Sem acordo, o processo também é eletrônico: as audiências podem ser feitas por videoconferência "
+              "(CPC, art. 236, § 3º, e art. 334, § 7º), e muitos tribunais oferecem o Juízo 100% Digital, em que "
+              "todos os atos são praticados a distância (Resolução CNJ 345/2020).",
+              "A ação corre no domicílio de quem tem a guarda do filho incapaz; sem filho incapaz, no último "
+              "domicílio do casal; e, se nenhum dos dois mora mais lá, no domicílio de quem é processado "
+              "(CPC, art. 53, I). A partilha dos bens pode ficar para depois (Código Civil, art. 1.581)."],
+             ["divorcio-em-cartorio-com-filhos-menores", "divorcio-sem-concordancia-do-outro"]),
             ("Como fica a partilha de bens?",
              ["Depende do regime de bens. Na comunhão parcial, que vale para quem casou sem pacto, divide-se pela "
               "metade o que foi comprado durante o casamento. Ficam de fora os bens de antes do casamento e o que "
@@ -76,6 +87,8 @@ PILARES = {
                        "Lista dos bens e das dívidas, com documentos (matrículas, contratos, extratos)",
                        "Comprovantes de renda, para a discussão da pensão"],
         "faq": [
+            ("Preciso ir ao cartório pessoalmente para me divorciar?",
+             "Não necessariamente. O cartório pode fazer a escritura por videoconferência, com assinatura digital, pela plataforma e-Notariado (Provimento CNJ 149/2023, art. 287)."),
             ("Preciso de advogado para me divorciar?",
              "Sim. No cartório a lei exige a presença de advogado na escritura; na Justiça, o pedido também é feito por advogado."),
             ("Quanto tempo demora um divórcio?",
@@ -88,7 +101,9 @@ PILARES = {
         "base": ["Constituição Federal, art. 226, § 6º (Emenda Constitucional 66/2010)",
                  "Código Civil, arts. 1.571 a 1.582, 1.583 a 1.590, 1.658 a 1.666, 1.694 a 1.710 e 1.725",
                  "Código Civil, art. 1.240-A (usucapião familiar)",
-                 "Código de Processo Civil, arts. 528, 693 a 699 e 733",
+                 "Código de Processo Civil, arts. 53, I, 236, § 3º, 334, § 7º, 528, 693 a 699 e 733",
+                 "Provimento CNJ 149/2023 (Código Nacional de Normas), art. 287 (escritura por videoconferência)",
+                 "Resolução CNJ 345/2020 (Juízo 100% Digital)", "Súmula 197 do STJ",
                  "Lei 12.318/2010 (alienação parental)", "Súmula 358 do STJ"],
     },
     "pensao": {
