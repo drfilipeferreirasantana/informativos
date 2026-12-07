@@ -284,7 +284,7 @@ PILARES = {
               "prévio, as férias proporcionais, o 13º proporcional, a multa do FGTS e o seguro-desemprego.",
               "A justa causa só vale nos casos da lei (CLT, art. 482) e precisa ser provada pela empresa. Quando "
               "ela não se sustenta, a Justiça pode convertê-la em demissão sem justa causa, com todas as verbas."],
-             ["demitido-por-justa-causa-o-que-recebe", "justa-causa-como-reverter"]),
+             ["@justa", "demitido-por-justa-causa-o-que-recebe", "justa-causa-como-reverter"]),
             ("Quando a culpa é da empresa: rescisão indireta",
              ["Se a empresa descumpre o contrato, por exemplo atrasando salário ou não depositando o FGTS, ou trata o "
               "empregado com rigor excessivo, ele pode pedir a rescisão indireta (CLT, art. 483).",
@@ -372,7 +372,7 @@ PILARES = {
               "rescisão indireta, ela é pedida na mesma ação, porque a saída se deu por culpa da empresa.",
               "Reconhecida a rescisão indireta em juízo, também é devida a multa por atraso no pagamento das verbas, "
               "igual a um salário (CLT, art. 477, § 8º; TST, recurso repetitivo, Tema 52)."],
-             ["rescisao-indireta-o-que-recebe", "@rescisao"]),
+             ["rescisao-indireta-o-que-recebe", "@rescisao", "@justa"]),
             ("Como provar e qual o prazo?",
              ["Junte extratos do FGTS, contracheques, cartões de ponto, mensagens e o nome de quem presenciou os fatos. "
               "Quem alega a falta da empresa precisa prová-la.",
@@ -400,6 +400,79 @@ PILARES = {
                  "Lei 7.998/1990, art. 2º, I",
                  "Lei 12.506/2011 (aviso prévio proporcional)",
                  "TST, incidentes de recursos repetitivos, Temas 52, 70 e 85"],
+    },
+    "justa": {
+        "pagina": "justa-causa.html",
+        "area": "trabalhista",
+        "foto": "justa-causa-como-reverter",
+        "titulo": "Justa causa: guia completo",
+        "titulo_google": "Justa causa: quando cabe, o que o trabalhador perde e como reverter",
+        "descricao": ("Guia da justa causa: as faltas da lei (CLT, art. 482), o que o trabalhador perde, quem "
+                      "precisa provar, como a Justiça pode reverter a dispensa e o prazo para pedir."),
+        "destaque": "A justa causa é a punição mais pesada do contrato de trabalho, e só vale nos casos da lei.",
+        "resumo": ("Ela tira do trabalhador o aviso prévio, a multa e o saque do FGTS e o seguro-desemprego. Por "
+                   "isso a empresa precisa provar a falta. Sem prova, a Justiça pode convertê-la em dispensa sem "
+                   "justa causa."),
+        "atualizado": "2026-12-07",
+        "secoes": [
+            ("Quando a empresa pode dar justa causa?",
+             ["Só nos casos da lei. A CLT, art. 482, lista: ato de improbidade (desonestidade); incontinência de "
+              "conduta ou mau procedimento; negociação habitual que concorra com a empresa ou prejudique o serviço; "
+              "condenação criminal definitiva sem suspensão da pena; desídia (desleixo no serviço); embriaguez "
+              "habitual ou em serviço; violação de segredo da empresa; indisciplina ou insubordinação; abandono de "
+              "emprego; ofensa à honra ou agressão física no serviço, salvo legítima defesa; ofensa ou agressão "
+              "contra o empregador e os superiores, salvo legítima defesa; prática constante de jogos de azar; e "
+              "perda da habilitação profissional por conduta dolosa do empregado.",
+              "A recusa sem justificativa de usar o equipamento de proteção fornecido pela empresa, ou de seguir as "
+              "instruções de segurança, também é ato faltoso (CLT, art. 158, parágrafo único)."],
+             ["justa-causa-como-a-empresa-deve-aplicar", "faltas-permitidas-sem-desconto"]),
+            ("O que o trabalhador perde?",
+             ["Quem sai por justa causa recebe o saldo de salário e as férias vencidas com um terço (CLT, art. 146).",
+              "Perde as férias proporcionais (CLT, art. 146, parágrafo único), o aviso prévio, a multa de 40% do FGTS "
+              "(a lei a prevê só na despedida sem justa causa: Lei 8.036/1990, art. 18, § 1º), o saque do FGTS na "
+              "saída (Lei 8.036/1990, art. 20, I) e o seguro-desemprego (Lei 7.998/1990, art. 3º).",
+              "O saldo do FGTS não se perde: fica na conta e pode ser sacado nas outras situações da lei."],
+             ["demitido-por-justa-causa-o-que-recebe", "@fgts"]),
+            ("Quem precisa provar a falta?",
+             ["A empresa. A justa causa impede o pagamento das verbas da dispensa, e cabe a quem é processado provar "
+              "o fato que impede o direito do trabalhador (CLT, art. 818, II).",
+              "Na análise do caso, pesam perguntas como: a punição veio logo depois da falta? Foi proporcional ao que "
+              "aconteceu? O trabalhador já tinha sido advertido ou suspenso antes? O mesmo fato foi punido duas vezes?"],
+             ["justa-causa-como-reverter"]),
+            ("Como reverter a justa causa?",
+             ["Pela ação na Justiça do Trabalho. Quando a justa causa não se sustenta, a dispensa passa a valer como "
+              "sem justa causa, e o trabalhador pode receber as verbas que tinha perdido.",
+              "A prova costuma estar na carta de dispensa, nas advertências, nos cartões de ponto, nas mensagens e "
+              "nos colegas que presenciaram os fatos."],
+             ["justa-causa-como-reverter", "@rescisao"]),
+            ("E se o motivo da saída foi uma falta da empresa?",
+             ["Quando quem descumpre o contrato é o empregador, o caminho é o inverso: a rescisão indireta, prevista "
+              "na CLT, art. 483."],
+             ["@indireta"]),
+            ("Qual o prazo para pedir?",
+             ["Dois anos depois do fim do contrato, cobrando os direitos dos últimos cinco anos (Constituição "
+              "Federal, art. 7º, XXIX)."],
+             ["o-que-interrompe-prazo-acao-trabalhista"]),
+        ],
+        "documentos": ["Carta ou comunicado de dispensa",
+                       "Advertências e suspensões recebidas",
+                       "Termo de rescisão e comprovante do pagamento",
+                       "Cartões de ponto, mensagens e e-mails sobre o fato",
+                       "Nomes de quem presenciou os fatos"],
+        "faq": [
+            ("Um atraso isolado dá justa causa?",
+             "Em regra, não. A justa causa só vale nos casos da CLT, art. 482, e a empresa precisa provar a falta "
+             "(CLT, art. 818, II). Falta leve e isolada costuma ser punida com advertência ou suspensão."),
+            ("Quem foi demitido por justa causa recebe seguro-desemprego?",
+             "Não. A lei dá o seguro-desemprego ao trabalhador dispensado sem justa causa (Lei 7.998/1990, art. 3º)."),
+            ("Perco o FGTS que já está depositado?",
+             "Não. O saque na saída não é permitido, mas o saldo continua na conta e pode ser sacado nas outras "
+             "situações da Lei 8.036/1990, art. 20."),
+        ],
+        "base": ["Constituição Federal, art. 7º, XXIX",
+                 "CLT, arts. 146, 158, parágrafo único, 482 e 818, II",
+                 "Lei 8.036/1990, art. 18, § 1º, e art. 20",
+                 "Lei 7.998/1990, art. 3º"],
     },
     "fgts": {
         "pagina": "fgts-e-seguro-desemprego.html",
