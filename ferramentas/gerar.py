@@ -93,6 +93,15 @@ AREAS = {
 ICONES = {"casa", "filhos", "carteira", "documento", "balanca", "calendario", "alerta", "check", "relogio",
           "carrinho", "escudo", "saude", "maleta", "livro", "predio"}
 SERIES = {
+    # Seção pedida pelo Dr. Filipe em 07/12/2026: notícias do Direito (lei nova, decisão de tribunal),
+    # sempre ligadas a um guia. Só tema jurídico; nada de notícia geral (política de spam do Google e
+    # Provimento 205/2021). Ordem: a mais recente primeiro.
+    "noticias": {
+        "titulo": "Notícias do Direito",
+        "aba": "Notícias",
+        "pagina": "noticias.html",
+        "descricao": "O que mudou na lei e nos tribunais e o que isso significa para você: lei nova, decisão do STF, do STJ e do TST, explicadas em linguagem simples, com a fonte oficial e o guia completo de cada tema.",
+    },
     "motoristas": {
         "titulo": "Direitos do motorista",
         "aba": "Motoristas",
@@ -419,7 +428,7 @@ def cartao(p, base=""):
 def link_topo(p):
     if p.get("serie"):
         s = SERIES[p["serie"]]
-        return f'<a href="../{s["pagina"]}">Série {s["titulo"]}</a>'
+        return f'<a href="../{s["pagina"]}">{"" if p["serie"] == "noticias" else "Série "}{s["titulo"]}</a>'
     pl = pilar_do_post(p["slug"])
     if pl:
         return f'<a href="../{pl["pagina"]}">{pl["titulo"]}</a>'
@@ -586,7 +595,7 @@ def pagina_post(p, posts):
     leia = "".join(cartao(o, "../") for o in relacionados(p, posts))
     # Dados técnicos lidos pelo Google: matéria, perguntas frequentes e trilha (Início › área ou série › matéria)
     dados = [{
-        "@context": "https://schema.org", "@type": "Article", "@id": f"{url}#materia",
+        "@context": "https://schema.org", "@type": "NewsArticle" if p.get("serie") == "noticias" else "Article", "@id": f"{url}#materia",
         "headline": p["titulo"], "description": p["resumo"],
         "datePublished": p["data"], "dateModified": atualizado(p), "inLanguage": "pt-BR", "mainEntityOfPage": url,
         "articleSection": area, "wordCount": palavras(p["corpo"]),
@@ -686,8 +695,8 @@ def destaques_series(posts):
     for k, s in SERIES.items():
         n = sum(1 for p in posts if p.get("serie") == k)
         if n:
-            blocos.append(f'''<a class="serie-destaque" href="{s["pagina"]}"><span class="rotulo">Série · {n} informativos</span>
-    <b>{s["titulo"]}</b><span class="desc">{s["descricao"]}</span><span class="ver">Ver a série</span></a>''')
+            blocos.append(f'''<a class="serie-destaque" href="{s["pagina"]}"><span class="rotulo">{"Notícias · " + str(n) + " publicadas" if k == "noticias" else "Série · " + str(n) + " informativos"}</span>
+    <b>{s["titulo"]}</b><span class="desc">{s["descricao"]}</span><span class="ver">{"Ver as notícias" if k == "noticias" else "Ver a série"}</span></a>''')
     return "".join(blocos)
 
 
@@ -1114,11 +1123,16 @@ def pagina_volumes(posts):
 
 def pagina_serie(chave, posts):
     s = SERIES[chave]
-    da_serie = sorted([p for p in posts if p.get("serie") == chave], key=lambda p: p["ordem"])
+    if chave == "noticias":
+        da_serie = sorted([p for p in posts if p.get("serie") == chave], key=lambda p: p["data"], reverse=True)
+        rotulo = f"<b>Notícias</b> {len(da_serie)} publicadas"
+    else:
+        da_serie = sorted([p for p in posts if p.get("serie") == chave], key=lambda p: p["ordem"])
+        rotulo = f"<b>Série</b> {len(da_serie)} informativos"
     cartoes = "\n".join("  " + cartao(p) for p in da_serie)
     corpo = f"""<section class="abertura"><div class="conteudo">
   <div>
-    <p class="linha-topo"><b>Série</b> {len(da_serie)} informativos</p>
+    <p class="linha-topo">{rotulo}</p>
     <h1>{s["titulo"]}</h1>
     <p class="chamada">{s["descricao"]}</p>
     {assinatura("")}

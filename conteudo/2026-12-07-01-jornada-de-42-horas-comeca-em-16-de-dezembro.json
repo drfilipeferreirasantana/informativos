@@ -1,0 +1,64 @@
+{
+  "slug": "jornada-de-42-horas-comeca-em-16-de-dezembro",
+  "area": "trabalhista",
+  "data": "2026-12-07",
+  "serie": "noticias",
+  "titulo": "Jornada de 42 horas começa em 16 de dezembro: o que muda",
+  "resumo": "A partir de 16/12/2026, a jornada normal passa a ter no máximo 42 horas por semana, com 2 dias de repouso, sem redução de salário. Em 16/12/2027, cai para 40 horas.",
+  "destaque": "42 horas e 2 dias de folga",
+  "pontos": [
+    [
+      "calendario",
+      "Desde 16/12/2026: até 42 horas por semana e 2 dias de repouso."
+    ],
+    [
+      "carteira",
+      "O salário não pode ser reduzido por causa da mudança."
+    ],
+    [
+      "relogio",
+      "Hora extra: o salário-hora passa a ser calculado pelo divisor 210."
+    ],
+    [
+      "alerta",
+      "Em 16/12/2027, o limite cai para 40 horas, com divisor 200."
+    ]
+  ],
+  "exemplo": "",
+  "corpo": "<h2>O que aconteceu</h2><p>A Emenda Constitucional 141, publicada em 16/10/2026, reduziu a duração máxima do trabalho e passou o repouso semanal remunerado para 2 dias, um deles de preferência no domingo (Constituição Federal, art. 7º, XIII e XV). A mudança vem em duas etapas: dois meses depois da publicação, a jornada normal não pode passar de 42 horas semanais; um ano depois disso, de 40 horas (EC 141/2026, art. 6º).</p><p>Na prática: <strong>16/12/2026</strong>, até 42 horas e 2 dias de repouso; <strong>16/12/2027</strong>, até 40 horas.</p><h2>O salário continua o mesmo</h2><p>A redução vale para os contratos em vigor e não pode vir com nenhuma redução de salário, nominal, proporcional ou de outra espécie, inclusive dos pisos salariais (EC 141/2026, art. 2º).</p><h2>Como fica a hora extra</h2><p>O Decreto 13.173/2026 fixou o divisor do salário-hora: 210 com a jornada de 42 horas e 200 com a de 40 horas. Se a lei, a convenção ou o contrato trouxer divisor menor, vale o mais favorável ao empregado (Decreto 13.173/2026, art. 5º). Com o divisor menor, cada hora vale mais, e a hora extra também.</p><p>Para estimar o valor, use a <a href=\"../calculadora-horas-extras.html\">calculadora de horas extras</a>.</p><h2>Convenções e acordos coletivos</h2><p>As cláusulas de convenções e acordos coletivos sobre jornada e repouso que forem incompatíveis com a emenda ficam sem efeito dois meses depois da publicação (EC 141/2026, art. 3º). A convenção ou o acordo pode prever compensação que assegure, na média do mês, 2 dias de repouso por semana, com pelo menos 1 dia de folga a cada semana de trabalho (Constituição Federal, art. 7º, § 2º).</p><h2>Quem fica de fora</h2><p>As regras de duração e controle da jornada não se aplicam ao empregado com diploma de nível superior que ganha pelo menos duas vezes e meia o teto dos benefícios do INSS, salvo se o empregador concordar ou a convenção previr, respeitado o repouso semanal (EC 141/2026, art. 8º).</p><h2>Leia o guia completo</h2><p>O <a href=\"../horas-extras-e-jornada.html\">guia de horas extras e jornada</a> explica como provar as horas trabalhadas e o que fazer quando a empresa não ajusta a escala.</p>",
+  "faq": [
+    [
+      "Quando começa a jornada de 42 horas?",
+      "Em 16/12/2026, dois meses depois da publicação da Emenda Constitucional 141 (EC 141/2026, art. 6º, I)."
+    ],
+    [
+      "A empresa pode reduzir meu salário por causa da nova jornada?",
+      "Não. A emenda proíbe qualquer redução salarial, inclusive dos pisos (EC 141/2026, art. 2º)."
+    ],
+    [
+      "Quando chega a jornada de 40 horas?",
+      "Em 16/12/2027, um ano depois da etapa de 42 horas (EC 141/2026, art. 6º, II)."
+    ]
+  ],
+  "base": [
+    "Constituição Federal, art. 7º, XIII, XV e § 2º (redação da EC 141/2026)",
+    "Emenda Constitucional 141/2026, arts. 2º, 3º, 6º, 8º e 10",
+    "Decreto 13.173/2026, art. 5º"
+  ],
+  "fontes": [
+    [
+      "Planalto: Emenda Constitucional 141, de 16/10/2026",
+      "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm"
+    ],
+    [
+      "Planalto: Decreto 13.173, de 19/11/2026",
+      "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D13173.htm"
+    ]
+  ],
+  "foto": {
+    "fonte": "Pexels",
+    "url": "https://www.pexels.com/photo/calendar-on-a-clipboard-6193313/",
+    "licenca": "https://www.pexels.com/license/"
+  },
+  "atualizado": "2026-12-07"
+}
