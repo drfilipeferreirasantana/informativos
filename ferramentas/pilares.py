@@ -288,9 +288,10 @@ PILARES = {
             ("Quando a culpa é da empresa: rescisão indireta",
              ["Se a empresa descumpre o contrato, por exemplo atrasando salário ou não depositando o FGTS, ou trata o "
               "empregado com rigor excessivo, ele pode pedir a rescisão indireta (CLT, art. 483).",
-              "Reconhecida, ela dá as mesmas verbas da demissão sem justa causa, inclusive o saque do FGTS com a multa (Lei 8.036/1990, art. 20, I). Nos casos de descumprimento do "
+              "Reconhecida, a lei prevê o aviso prévio (CLT, art. 487, § 4º), o saque do FGTS (Lei 8.036/1990, art. 20, I) e o "
+              "seguro-desemprego (Lei 7.998/1990, art. 2º, I). Nos casos de descumprimento do "
               "contrato, o empregado pode pedir a rescisão continuando ou não no serviço até a decisão (CLT, art. 483, § 3º)."],
-             ["rescisao-indireta-o-que-recebe", "salario-atrasado-rescisao-indireta"]),
+             ["@indireta", "rescisao-indireta-o-que-recebe", "salario-atrasado-rescisao-indireta"]),
             ("E a demissão por acordo?",
              ["Desde 2017 a lei permite encerrar o contrato por acordo. Nesse caso o aviso prévio indenizado e a "
               "multa do FGTS caem pela metade, as demais verbas são pagas por inteiro, o saque do FGTS fica limitado "
@@ -320,6 +321,85 @@ PILARES = {
                  "Lei 8.036/1990, art. 18, § 1º, e art. 20, I (multa e saque do FGTS)",
                  "Lei 4.090/1962, art. 3º (13º na rescisão)",
                  "Lei 7.998/1990, art. 3º (seguro-desemprego)"],
+    },
+    "indireta": {
+        "pagina": "rescisao-indireta.html",
+        "area": "trabalhista",
+        "foto": "rescisao-indireta",
+        "titulo": "Rescisão indireta: guia completo",
+        "titulo_google": "Rescisão indireta: quando a empresa dá motivo, o que recebe e como pedir",
+        "descricao": ("Guia da rescisão indireta: os casos da lei (CLT, art. 483), FGTS não depositado, salário "
+                      "atrasado, horas extras não pagas, quando dá para continuar trabalhando, o que recebe e o "
+                      "prazo para pedir na Justiça."),
+        "destaque": "Quando quem descumpre o contrato é a empresa, o empregado pode encerrá-lo sem perder direitos.",
+        "resumo": ("A rescisão indireta é a justa causa do empregador. Ela vale nos casos da CLT, art. 483, e é "
+                   "reconhecida pela Justiça do Trabalho. Saber o motivo, juntar a prova e agir no tempo certo "
+                   "faz a diferença."),
+        "atualizado": "2026-12-07",
+        "secoes": [
+            ("O que é a rescisão indireta?",
+             ["É o fim do contrato por culpa da empresa. A CLT, art. 483, diz que o empregado pode considerar "
+              "rescindido o contrato quando o empregador comete uma falta grave prevista na lei.",
+              "Os casos da lei são: exigir serviço superior às forças do empregado, proibido por lei, contrário aos "
+              "bons costumes ou alheio ao contrato; tratar o empregado com rigor excessivo; expor o empregado a "
+              "perigo manifesto de mal considerável; não cumprir as obrigações do contrato; praticar ato lesivo da "
+              "honra e boa fama do empregado ou da família dele; ofendê-lo fisicamente, salvo em legítima defesa; e "
+              "reduzir o trabalho por peça ou tarefa de modo a diminuir muito o salário (CLT, art. 483, alíneas a a g)."],
+             ["rescisao-indireta", "assedio-no-trabalho-o-que-a-empresa-deve-fazer", "acumulo-de-funcao-dois-cargos"]),
+            ("FGTS não depositado e salário atrasado",
+             ["Deixar de depositar o FGTS ou depositá-lo de forma irregular é descumprimento do contrato (CLT, art. "
+              "483, d). O Tribunal Superior do Trabalho fixou, em julgamento de recurso repetitivo (Tema 70), que essa "
+              "falta autoriza a rescisão indireta, sem exigir que o empregado reaja de imediato.",
+              "Salário atrasado também é descumprimento das obrigações do contrato. Os extratos do FGTS e os "
+              "contracheques são a prova principal."],
+             ["fgts-nao-depositado", "salario-atrasado-rescisao-indireta", "@fgts"]),
+            ("Horas extras e intervalo não pagos",
+             ["O TST também fixou, em recurso repetitivo (Tema 85), que deixar de pagar horas extras e de conceder o "
+              "intervalo de forma habitual autoriza a rescisão indireta."],
+             ["@jornada"]),
+            ("Posso continuar trabalhando enquanto o processo corre?",
+             ["Nos casos de descumprimento do contrato (alínea d) e de redução do trabalho por peça ou tarefa "
+              "(alínea g), o empregado pode pedir a rescisão e continuar no serviço até a decisão final (CLT, art. "
+              "483, § 3º). Nos demais casos, a lei não traz essa opção expressa, e a forma de sair deve ser avaliada "
+              "antes, caso a caso."],
+             []),
+            ("O que recebe na rescisão indireta?",
+             ["A lei prevê expressamente: aviso prévio (CLT, art. 487, § 4º), proporcional ao tempo de casa, de 30 "
+              "até 90 dias (Lei 12.506/2011); saque do FGTS (Lei 8.036/1990, art. 20, I); e seguro-desemprego, "
+              "cumpridos os requisitos (Lei 7.998/1990, art. 2º, I). Entram ainda o saldo de salário, as férias com um "
+              "terço e o 13º proporcional.",
+              "A multa de 40% do FGTS está na lei para a despedida sem justa causa (Lei 8.036/1990, art. 18, § 1º); na "
+              "rescisão indireta, ela é pedida na mesma ação, porque a saída se deu por culpa da empresa.",
+              "Reconhecida a rescisão indireta em juízo, também é devida a multa por atraso no pagamento das verbas, "
+              "igual a um salário (CLT, art. 477, § 8º; TST, recurso repetitivo, Tema 52)."],
+             ["rescisao-indireta-o-que-recebe", "@rescisao"]),
+            ("Como provar e qual o prazo?",
+             ["Junte extratos do FGTS, contracheques, cartões de ponto, mensagens e o nome de quem presenciou os fatos. "
+              "Quem alega a falta da empresa precisa prová-la.",
+              "O prazo para ir à Justiça é de dois anos depois do fim do contrato, cobrando os direitos dos últimos "
+              "cinco anos (Constituição Federal, art. 7º, XXIX)."],
+             ["o-que-interrompe-prazo-acao-trabalhista"]),
+        ],
+        "documentos": ["Carteira de trabalho (física ou digital)",
+                       "Extrato do FGTS (aplicativo FGTS)",
+                       "Contracheques dos últimos meses",
+                       "Cartões de ponto ou registros de jornada",
+                       "Mensagens, e-mails e nomes de testemunhas dos fatos"],
+        "faq": [
+            ("Rescisão indireta é a mesma coisa que pedir demissão?",
+             "Não. No pedido de demissão a iniciativa é do empregado, sem culpa da empresa. Na rescisão indireta, a "
+             "saída se dá por falta grave da empresa (CLT, art. 483)."),
+            ("Tenho direito a seguro-desemprego na rescisão indireta?",
+             "Sim, cumpridos os requisitos: a lei inclui a despedida indireta (Lei 7.998/1990, art. 2º, I)."),
+            ("Posso sacar o FGTS?",
+             "Sim. A lei permite o saque na despedida sem justa causa, inclusive a indireta (Lei 8.036/1990, art. 20, I)."),
+        ],
+        "base": ["Constituição Federal, art. 7º, XXIX",
+                 "CLT, arts. 477, §§ 6º e 8º, 483 e 487, § 4º",
+                 "Lei 8.036/1990, art. 18, § 1º, e art. 20, I",
+                 "Lei 7.998/1990, art. 2º, I",
+                 "Lei 12.506/2011 (aviso prévio proporcional)",
+                 "TST, incidentes de recursos repetitivos, Temas 52, 70 e 85"],
     },
     "fgts": {
         "pagina": "fgts-e-seguro-desemprego.html",
