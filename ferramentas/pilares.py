@@ -395,6 +395,103 @@ PILARES = {
                  "Lei 7.998/1990, arts. 2º, 3º, 4º, 6º e 7º",
                  "CLT, arts. 483 e 484-A"],
     },
+    "acidente": {
+        "pagina": "acidente-de-trabalho-e-doenca-ocupacional.html",
+        "area": "trabalhista",
+        "foto": "acidente-de-trabalho-pensao-da-empresa",
+        "titulo": "Acidente de trabalho e doença ocupacional: guia completo",
+        "titulo_google": "Acidente de trabalho e doença ocupacional: CAT, auxílio do INSS, estabilidade de 12 meses e indenização",
+        "descricao": ("Guia do acidente de trabalho e da doença ocupacional: o que conta como acidente, acidente no "
+                      "trajeto, CAT, auxílio do INSS, estabilidade de 12 meses, indenização da empresa e pensão, com "
+                      "links para cada informativo."),
+        "destaque": "Doença causada pelo trabalho também conta como acidente de trabalho.",
+        "resumo": ("Acidente de trabalho é o que acontece pelo exercício do trabalho e causa lesão, perda ou redução da "
+                   "capacidade de trabalhar. A doença profissional e a doença do trabalho são tratadas como acidente. "
+                   "Além do benefício do INSS, a empresa pode ter de indenizar."),
+        "atualizado": "2026-12-06",
+        "secoes": [
+            ("O que é acidente de trabalho?",
+             ["É o que acontece pelo exercício do trabalho e causa lesão ou perturbação que leve à morte ou à perda ou "
+              "redução, permanente ou temporária, da capacidade para o trabalho (Lei 8.213/1991, art. 19).",
+              "Também contam a agressão sofrida no local e no horário do trabalho, a contaminação acidental na atividade, "
+              "o acidente em viagem a serviço e o acidente no percurso de casa para o trabalho ou do trabalho para casa, "
+              "qualquer que seja o meio de locomoção (art. 21, II, III e IV). Nos intervalos de refeição e descanso no local "
+              "de trabalho, o empregado é considerado no exercício do trabalho (art. 21, § 1º)."],
+             ["acidente-com-maquina-empresa-responde-sem-culpa", "perda-de-dedo-mao-ou-braco-no-trabalho-indenizacao"]),
+            ("Doença causada pelo trabalho conta?",
+             ["Sim. A doença profissional, ligada a uma atividade, e a doença do trabalho, adquirida pelas condições em que "
+              "o trabalho é feito, são consideradas acidente de trabalho (Lei 8.213/1991, art. 20, I e II). Mesmo a doença "
+              "fora da lista oficial pode ser reconhecida, se resultou das condições do trabalho (art. 20, § 2º).",
+              "Não contam como doença do trabalho a degenerativa, a ligada à idade e a que não causa incapacidade (art. 20, "
+              "§ 1º). Quando o trabalho contribuiu para o problema, mesmo sem ser a única causa, também é acidente (art. 21, I). "
+              "O INSS reconhece a natureza acidentária quando há relação estatística entre a atividade da empresa e a "
+              "doença, o chamado nexo técnico epidemiológico (art. 21-A)."],
+             ["burnout-doenca-do-trabalho", "motorista-doenca-de-coluna-e-acidente-de-trabalho"]),
+            ("O que é a CAT e quem pode abrir?",
+             ["A empresa deve comunicar o acidente ao INSS até o primeiro dia útil seguinte, e de imediato em caso de morte, "
+              "pela Comunicação de Acidente de Trabalho (CAT); o empregado tem direito a uma cópia (Lei 8.213/1991, art. 22, "
+              "caput e § 1º).",
+              "Se a empresa não abrir, a CAT pode ser feita pelo próprio trabalhador, por seus dependentes, pelo sindicato, "
+              "pelo médico que o atendeu ou por qualquer autoridade pública, sem prazo (art. 22, § 2º)."],
+             ["seguranca-do-trabalho-o-que-a-empresa-e-obrigada-a-ter"]),
+            ("Quem paga o afastamento?",
+             ["Nos primeiros 15 dias de afastamento, a empresa paga o salário integral (Lei 8.213/1991, art. 60, § 3º). "
+              "A partir do 16º dia, o empregado afastado por incapacidade recebe o auxílio do INSS (arts. 59 e 60).",
+              "Se, depois da recuperação, ficar sequela que reduza a capacidade para o trabalho habitual, o segurado pode "
+              "receber o auxílio-acidente, de 50% do salário de benefício, que é pago junto com o salário (art. 86, caput, "
+              "§§ 1º e 2º)."],
+             ["auxilio-doenca-quem-tem-direito", "atestmed-auxilio-doenca-sem-pericia", "auxilio-acidente-quem-tem-direito",
+              "auxilio-acidente-junto-com-salario"]),
+            ("Tenho estabilidade depois do acidente?",
+             ["Quem sofreu acidente de trabalho tem o emprego mantido por pelo menos 12 meses depois do fim do auxílio "
+              "acidentário do INSS, recebendo ou não o auxílio-acidente (Lei 8.213/1991, art. 118)."],
+             ["estabilidade-depois-de-acidente-de-trabalho", "motorista-acidente-estabilidade-de-12-meses"]),
+            ("A empresa tem de indenizar?",
+             ["O benefício do INSS não impede a indenização da empresa quando ela age com dolo ou culpa (Constituição, "
+              "art. 7º, XXVIII; Lei 8.213/1991, art. 121). Cabe à empresa cumprir as normas de segurança e fornecer o equipamento "
+              "de proteção adequado, sem cobrar do empregado (CLT, arts. 157 e 166).",
+              "Em atividade que expõe o trabalhador a risco especial, a empresa responde mesmo sem culpa (Código Civil, art. 927, "
+              "parágrafo único; STF, Tema 932).",
+              "A indenização pode incluir as despesas de tratamento, o que se deixou de ganhar e, se a capacidade de "
+              "trabalho foi perdida ou reduzida, uma pensão, que pode ser pedida de uma só vez (Código Civil, arts. 949 e "
+              "950). O dano moral pode ser pedido junto (CLT, art. 223-F). Os limites da CLT servem de orientação ao juiz, "
+              "que pode fixar valor maior conforme o caso (STF, ADIs 6.050, 6.069 e 6.082)."],
+             ["acidente-de-trabalho-pensao-da-empresa", "motorista-sequela-pensao-paga-pela-empresa",
+              "dano-moral-no-trabalho", "limite-indenizacao-dano-moral-trabalhista"]),
+            ("E quando o acidente leva à morte?",
+             ["A família pode pedir indenização à empresa, inclusive pelo próprio sofrimento, o chamado dano em ricochete "
+              "(STF, ADIs 6.050, 6.069 e 6.082), além do benefício do INSS aos dependentes."],
+             ["morte-em-acidente-de-trabalho-indenizacao-familia", "morte-no-trabalho-quem-da-familia-pode-pedir-indenizacao",
+              "morte-no-trabalho-como-e-calculada-a-pensao-da-familia", "motorista-pensao-por-morte-para-a-familia"]),
+            ("Como provar e não perder o prazo?",
+             ["Guarde a CAT, atestados, exames, laudos e as decisões do INSS, e anote quem viu o acidente. Na doença, a "
+              "data do acidente é a do início da incapacidade, do afastamento compulsório ou do diagnóstico, o que vier "
+              "primeiro (Lei 8.213/1991, art. 23).",
+              "A cobrança contra a empresa na Justiça do Trabalho tem prazo (Constituição, art. 7º, XXIX). Não espere para "
+              "buscar orientação."],
+             ["inss-negou-beneficio-o-que-fazer", "@rescisao"]),
+        ],
+        "documentos": ["CAT (Comunicação de Acidente de Trabalho), se houver",
+                       "Atestados, exames, laudos e prontuários médicos",
+                       "Decisões e cartas do INSS",
+                       "Contracheques e carteira de trabalho",
+                       "Fotos, mensagens e nomes de quem viu o acidente"],
+        "faq": [
+            ("Acidente no caminho de casa para o trabalho é acidente de trabalho?",
+             "Sim. A lei equipara ao acidente de trabalho o que acontece no percurso de casa para o trabalho ou do trabalho para casa, qualquer que seja o meio de locomoção (Lei 8.213/1991, art. 21, IV, d)."),
+            ("A empresa não abriu a CAT. E agora?",
+             "O próprio trabalhador, os dependentes, o sindicato, o médico ou qualquer autoridade pública podem abrir a CAT (Lei 8.213/1991, art. 22, § 2º)."),
+            ("Quanto tempo de estabilidade tenho depois do acidente?",
+             "Pelo menos 12 meses depois do fim do auxílio acidentário do INSS (Lei 8.213/1991, art. 118)."),
+            ("Recebo do INSS. Ainda posso pedir indenização da empresa?",
+             "Pode, quando a empresa agiu com dolo ou culpa, ou em atividade de risco especial (Constituição, art. 7º, XXVIII; STF, Tema 932)."),
+        ],
+        "base": ["Constituição Federal, art. 7º, XXVIII e XXIX",
+                 "Lei 8.213/1991, arts. 19 a 23, 59, 60, 86, 118 e 121",
+                 "Código Civil, arts. 927, parágrafo único, 949 e 950",
+                 "CLT, arts. 157, 166 e 223-F",
+                 "STF, Tema 932 (RE 828.040) e ADIs 6.050, 6.069 e 6.082"],
+    },
     "jornada": {
         "pagina": "horas-extras-e-jornada.html",
         "area": "trabalhista",
