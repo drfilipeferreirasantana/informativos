@@ -1,0 +1,60 @@
+{
+  "slug": "maior-de-70-mudanca-de-regime-nao-vale-para-tras",
+  "area": "familia",
+  "data": "2026-12-07",
+  "serie": "noticias",
+  "titulo": "Maior de 70 anos: STJ diz que a mudança de regime de bens não vale para o passado",
+  "resumo": "O STJ decidiu que a tese do STF que permite ao maior de 70 anos escolher o regime de bens não muda os efeitos de uma união que já tinha terminado antes do julgamento do STF.",
+  "destaque": "A escolha do regime vale para frente",
+  "pontos": [
+    [
+      "balanca",
+      "O STF permitiu ao maior de 70 anos escolher o regime de bens (Tema 1.236)."
+    ],
+    [
+      "calendario",
+      "Para o STJ, essa tese não vale para trás."
+    ],
+    [
+      "casa",
+      "União encerrada antes do STF, inclusive por morte, segue com separação obrigatória."
+    ],
+    [
+      "documento",
+      "Casal que ainda estava junto pode mudar o regime, com efeito só para o futuro."
+    ]
+  ],
+  "exemplo": "",
+  "corpo": "<h2>O que aconteceu</h2><p>Em notícia publicada em 19/11/2026, o Superior Tribunal de Justiça informou que a Terceira Turma decidiu que a tese do Supremo Tribunal Federal que permite às pessoas maiores de 70 anos escolher o regime de bens no casamento ou na união estável não pode ser aplicada retroativamente para mudar os efeitos patrimoniais de uma relação encerrada antes do julgamento do STF (Tema 1.236 de repercussão geral). A decisão foi unânime (REsp 2.217.405).</p><h2>Por que isso importa</h2><p>Antes da tese do STF, a lei impunha a separação obrigatória de bens a quem casava com mais de 70 anos (Código Civil, art. 1.641, II). O STF passou a permitir a escolha do regime, mas, segundo a notícia do STJ, atribuiu efeitos apenas futuros à decisão, para preservar situações já constituídas.</p><p>No caso julgado, a união estável terminou com a morte do companheiro, antes da tese do STF. O STJ restabeleceu a sentença que tinha afastado a escolha da comunhão universal de bens.</p><h2>O que muda na prática</h2><ul><li>Casais que estavam casados ou em união estável quando a tese foi fixada podem alterar o regime de bens, mas os efeitos da mudança não alcançam o passado.</li><li>Se a união já tinha terminado antes do julgamento do STF, inclusive por falecimento, continua valendo a separação obrigatória.</li></ul><p>É uma decisão de turma, que orienta outros casos, mas não tem efeito vinculante. Cada situação depende das datas e dos documentos.</p><h2>Leia os guias completos</h2><p>O <a href=\"../partilha-e-regime-de-bens.html\">guia de partilha e regime de bens</a> e o <a href=\"../uniao-estavel.html\">guia de união estável</a> explicam cada regime e o que entra na divisão.</p>",
+  "faq": [
+    [
+      "Quem tem mais de 70 anos pode escolher o regime de bens?",
+      "Sim. O STF passou a permitir essa escolha no casamento e na união estável (Tema 1.236 de repercussão geral)."
+    ],
+    [
+      "A escolha vale para uniões que já tinham terminado?",
+      "Não, segundo a Terceira Turma do STJ: a tese não muda os efeitos de relação encerrada antes do julgamento do STF (REsp 2.217.405)."
+    ],
+    [
+      "Quem ainda está casado pode mudar o regime?",
+      "Pode, segundo a notícia do STJ, mas os efeitos da mudança não alcançam o passado."
+    ]
+  ],
+  "base": [
+    "Código Civil, art. 1.641, II",
+    "STF, Tema 1.236 de repercussão geral",
+    "STJ, Terceira Turma, REsp 2.217.405"
+  ],
+  "fontes": [
+    [
+      "STJ: Terceira Turma mantém separação obrigatória em união estável de maior de 70 anos extinta antes de decisão do STF (19/11/2026)",
+      "https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/19112026-terceira-turma-mantem-separacao-obrigatoria-em-uniao-estavel-de-maior-de-70-anos-extinta-antes-de-.aspx"
+    ]
+  ],
+  "foto": {
+    "fonte": "Pexels",
+    "url": "https://www.pexels.com/photo/elderly-couple-holding-hands-8441852/",
+    "licenca": "https://www.pexels.com/license/"
+  },
+  "atualizado": "2026-12-07"
+}

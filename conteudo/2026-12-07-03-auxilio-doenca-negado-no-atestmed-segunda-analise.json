@@ -1,0 +1,58 @@
+{
+  "slug": "auxilio-doenca-negado-no-atestmed-segunda-analise",
+  "area": "previdenciario",
+  "data": "2026-12-07",
+  "serie": "noticias",
+  "titulo": "Auxílio-doença negado no Atestmed: agora há segunda análise em 10 dias",
+  "resumo": "Desde 06/11/2026, quem tem o auxílio-doença negado na análise de documentos do Atestmed pode pedir, em até 10 dias, uma segunda análise por outro perito, com documentos novos ou corrigidos.",
+  "destaque": "Negado no Atestmed? Peça nova análise",
+  "pontos": [
+    [
+      "calendario",
+      "Até 10 dias para pedir a segunda análise."
+    ],
+    [
+      "documento",
+      "Dá para corrigir ou juntar documentos médicos."
+    ],
+    [
+      "saude",
+      "A reavaliação é feita por outro médico perito."
+    ],
+    [
+      "alerta",
+      "Negado duas vezes, o segurado vai para perícia presencial."
+    ]
+  ],
+  "exemplo": "",
+  "corpo": "<h2>O que aconteceu</h2><p>O INSS informou em 06/11/2026 que, a partir daquela data, os segurados que não tiverem a incapacidade reconhecida pela Perícia Médica Federal no Atestmed, a análise feita só pelos documentos, terão até dez dias para pedir uma segunda análise do processo. A regra vale para o Benefício por Incapacidade Temporária, o antigo auxílio-doença, e está na Portaria nº 54/2026, segundo a notícia oficial.</p><h2>O que muda na prática</h2><ul><li>O segurado pode complementar ou corrigir a documentação médica, por exemplo quando houve falha na digitalização.</li><li>A reavaliação é feita por um médico perito diferente do que fez a primeira análise.</li><li>As informações sobre a segunda análise aparecem quando o segurado consulta o resultado da perícia no aplicativo Meu INSS.</li><li>O prazo de 30 dias para o recurso administrativo continua e só começa a contar depois do resultado negativo da reanálise.</li><li>Com duas negativas no Atestmed, o segurado é encaminhado à perícia presencial. Antes, isso só acontecia depois da terceira.</li></ul><h2>O que fazer agora</h2><p>Quem teve o pedido negado deve olhar o resultado no Meu INSS logo, porque o prazo é curto, e separar os laudos e atestados para corrigir ou completar o que faltou.</p><h2>Leia também</h2><p>Veja <a href=\"atestmed-auxilio-doenca-sem-pericia.html\">como funciona o Atestmed</a> e <a href=\"auxilio-doenca-quem-tem-direito.html\">quem tem direito ao auxílio-doença</a>.</p>",
+  "faq": [
+    [
+      "Qual o prazo para pedir a segunda análise?",
+      "Até 10 dias, segundo a notícia oficial do INSS de 06/11/2026."
+    ],
+    [
+      "Quem faz a segunda análise?",
+      "Um médico perito diferente do que fez a primeira, segundo o INSS."
+    ],
+    [
+      "Perco o prazo do recurso se pedir a segunda análise?",
+      "Não. Segundo o INSS, os 30 dias do recurso começam a contar depois do resultado negativo da reanálise."
+    ]
+  ],
+  "base": [
+    "Portaria nº 54/2026 (citada na notícia oficial do INSS)"
+  ],
+  "fontes": [
+    [
+      "INSS: Segurados terão direito a segunda análise quando o benefício for negado por Atestmed (06/11/2026)",
+      "https://www.gov.br/inss/pt-br/assuntos/noticias/segurados-terao-direito-a-segunda-analise-quando-o-beneficio-for-negado-por-atestmed"
+    ]
+  ],
+  "foto": {
+    "fonte": "Pexels",
+    "url": "https://www.pexels.com/photo/hands-doctor-health-anonymous-7089044/",
+    "licenca": "https://www.pexels.com/license/"
+  },
+  "atualizado": "2026-12-07"
+}
