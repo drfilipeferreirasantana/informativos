@@ -1,0 +1,55 @@
+{
+  "slug": "home-office-o-que-a-empresa-precisa-ter-por-escrito",
+  "area": "trabalhista",
+  "data": "2027-01-01",
+  "serie": "para-empresas",
+  "ordem": 11,
+  "titulo": "Home office: o que a empresa precisa ter por escrito?",
+  "destaque": "Contrato, equipamentos e instrução.",
+  "resumo": "O trabalho remoto tem de constar do contrato. Quem compra e mantém computador e internet, e quem reembolsa as despesas, precisa estar escrito. A empresa também deve orientar o empregado sobre saúde e segurança e guardar o termo assinado.",
+  "pontos": [
+    [
+      "documento",
+      "Home office no contrato ou em aditivo assinado."
+    ],
+    [
+      "maleta",
+      "Equipamentos e reembolso de despesas por escrito."
+    ],
+    [
+      "relogio",
+      "Trabalho por jornada continua com controle de horário."
+    ],
+    [
+      "saude",
+      "Instrução de saúde e segurança com termo assinado."
+    ]
+  ],
+  "exemplo": "Uma empresa de contabilidade mandou a equipe para casa por mensagem no grupo e nunca formalizou nada. Dois anos depois, uma analista saiu e cobrou horas extras pelas mensagens respondidas à noite e o gasto com internet e cadeira. A empresa não tinha aditivo, regra de horário nem combinado sobre as despesas.",
+  "corpo": "<p>O home office começou em muitas empresas como solução de emergência e ficou. O problema é que boa parte continua sem papel: o empregado foi para casa, mas o contrato diz que ele trabalha no escritório. Na saída, essa diferença vira discussão sobre horas extras, despesas e até doença ligada ao trabalho.</p><h2>O que a lei chama de teletrabalho?</h2><p>É o serviço prestado fora da empresa, na maior parte do tempo ou não, com uso de computador, internet e outras tecnologias, desde que não seja trabalho externo, como o de vendedor de rua (CLT, art. 75-B). Ir à empresa com frequência para tarefas que exigem presença não desfaz o regime (§ 1º). O modelo híbrido, portanto, também entra nessas regras.</p><h2>Precisa estar no contrato?</h2><p>Sim. O trabalho remoto deve constar expressamente do contrato individual (art. 75-C). Para quem já trabalha presencialmente, a mudança para casa depende de acordo das duas partes, registrado em aditivo (§ 1º). A volta ao presencial pode ser decidida pela empresa, com prazo de transição de pelo menos 15 dias, também registrado em aditivo (§ 2º).</p><h2>Quem paga computador, internet e cadeira?</h2><p>A lei não define quem paga, mas exige que isso esteja em contrato escrito: quem compra, quem mantém e como funciona o reembolso do que o empregado gastar (art. 75-D). O que a empresa fornecer para o trabalho não vira salário (parágrafo único). Sem esse combinado, a conta costuma ser discutida no processo, e a empresa fica sem documento para mostrar o que foi acertado.</p><h2>Home office tem controle de jornada?</h2><p>Depende de como o trabalho foi contratado. O empregado remoto pode trabalhar por jornada ou por produção e tarefa (art. 75-B, § 2º). Só quem trabalha por produção ou tarefa fica fora das regras de duração do trabalho (art. 62, III, e art. 75-B, § 3º). Quem cumpre horário em casa continua com direito a limite de jornada e horas extras. O controle de ponto vale para ele como para quem está na empresa; veja <a href=\"controle-de-ponto-o-que-a-empresa-precisa-saber.html\">controle de ponto</a>.</p><h2>E as mensagens fora do horário?</h2><p>O tempo em que o computador ou o celular de trabalho fica disponível fora da jornada não conta, por si só, como tempo à disposição, prontidão ou sobreaviso, salvo previsão em acordo individual ou coletivo (art. 75-B, § 5º). O acordo individual pode fixar horários e meios de comunicação, desde que respeitados os descansos da lei (§ 9º). Na prática, o que pesa é o que acontece: cobrar resposta à noite e no fim de semana é trabalho.</p><h2>A empresa responde pela saúde de quem trabalha em casa?</h2><p>A empresa deve orientar os empregados, de forma expressa e clara, sobre as precauções para evitar doenças e acidentes de trabalho, e o empregado assina termo de responsabilidade comprometendo-se a seguir essas instruções (art. 75-E). Postura, pausas e uso do computador são os pontos que mais aparecem. As obrigações gerais estão em <a href=\"seguranca-do-trabalho-o-que-a-empresa-e-obrigada-a-ter.html\">segurança do trabalho</a>.</p><h2>Quem tem prioridade nas vagas remotas?</h2><p>Empregados com deficiência e empregados com filhos ou criança sob guarda judicial de até 4 anos (art. 75-F). Estagiários e aprendizes também podem trabalhar remotamente (art. 75-B, § 6º). Vale a convenção coletiva do local do estabelecimento onde o empregado está lotado, e não a da cidade onde ele mora (§ 7º).</p><h2>O erro mais caro</h2><p>Deixar o empregado em casa sem aditivo e sem regra de horário, e depois tratá-lo como se não tivesse jornada. Se ele cumpria horário e respondia mensagens fora dele, a falta de documento joga contra a empresa.</p><h2>O que conferir na sua empresa</h2><ul><li>Cada empregado remoto ou híbrido tem o regime escrito no contrato ou em aditivo assinado?</li><li>Está escrito quem fornece e mantém os equipamentos e como é o reembolso de despesas?</li><li>Ficou definido se o trabalho é por jornada ou por produção, e há controle de horário para quem tem jornada?</li><li>Há regra de horário e de canais de comunicação, com respeito aos descansos?</li><li>A instrução de saúde e segurança foi entregue e o termo foi assinado?</li><li>As voltas ao presencial tiveram aviso de pelo menos 15 dias e aditivo?</li></ul>",
+  "faq": [
+    [
+      "A empresa pode mandar o empregado de volta ao presencial?",
+      "Pode, por decisão própria, desde que dê prazo de transição de pelo menos 15 dias e registre a mudança em aditivo ao contrato (CLT, art. 75-C, § 2º)."
+    ],
+    [
+      "A ajuda de custo para internet entra no salário?",
+      "Os equipamentos e a infraestrutura fornecidos para o trabalho remoto, previstos em contrato escrito, não integram a remuneração (CLT, art. 75-D, parágrafo único)."
+    ],
+    [
+      "Quem trabalha em casa tem direito a horas extras?",
+      "Quem trabalha por jornada, sim. Só fica fora das regras de jornada o empregado remoto contratado por produção ou tarefa (CLT, art. 62, III, e art. 75-B, §§ 2º e 3º)."
+    ]
+  ],
+  "base": [
+    "CLT, art. 62, III",
+    "CLT, art. 75-B, §§ 1º, 2º, 3º, 5º, 6º, 7º e 9º",
+    "CLT, arts. 75-C, 75-D, 75-E e 75-F"
+  ],
+  "fontes": [],
+  "foto": {
+    "fonte": "Pexels",
+    "url": "https://www.pexels.com/photo/12585752/",
+    "licenca": "https://www.pexels.com/license/"
+  }
+}
