@@ -556,6 +556,85 @@ PILARES = {
                  "TST, Súmula 212 e recurso repetitivo, Tema 278",
                  "STF, Temas 1.389 e 1.291 (em julgamento)"],
     },
+    "testamento": {
+        "pagina": "testamento-e-planejamento-da-heranca.html",
+        "area": "sucessoes",
+        "foto": "herdeiro-nao-paga-dividas-alem-da-heranca",
+        "titulo": "Testamento e planejamento da herança: guia completo",
+        "titulo_google": "Testamento: como fazer, quanto se pode deixar e como planejar a herança",
+        "descricao": ("Guia do testamento: quem pode fazer, a parte da herança que é livre e a que é dos herdeiros "
+                      "necessários, os tipos de testamento, doação em vida, como mudar o testamento e o prazo para "
+                      "contestar."),
+        "destaque": "Planejar a herança em vida evita dúvidas e brigas depois.",
+        "resumo": ("Com herdeiros necessários, metade da herança é livre para o testamento e a outra metade é deles "
+                   "por lei. O testamento, a doação em vida e a escolha do regime de bens são as ferramentas que a "
+                   "lei oferece para organizar a sucessão."),
+        "atualizado": "2026-12-07",
+        "secoes": [
+            ("Quem pode fazer testamento?",
+             ["Toda pessoa capaz pode dispor dos seus bens por testamento, para depois da morte (Código Civil, art. "
+              "1.857). Podem testar os maiores de 16 anos; não podem os que, no momento, não tiverem pleno "
+              "discernimento (art. 1.860).",
+              "O testamento também pode trazer disposições que não são de patrimônio, como o reconhecimento de um "
+              "filho ou orientações pessoais (art. 1.857, § 2º)."],
+             []),
+            ("Quanto da herança posso deixar a quem eu quiser?",
+             ["Havendo herdeiros necessários, o testador só pode dispor da metade da herança (art. 1.789). A outra "
+              "metade, chamada legítima, pertence por lei aos herdeiros necessários: descendentes, ascendentes e "
+              "cônjuge (arts. 1.845 e 1.846).",
+              "Sem testamento, a herança segue a ordem da lei: descendentes, em concorrência com o cônjuge conforme o "
+              "regime de bens; depois ascendentes, também com o cônjuge; depois o cônjuge; e por fim os parentes "
+              "colaterais (art. 1.829)."],
+             ["separacao-total-de-bens-heranca-do-conjuge", "@partilha"]),
+            ("Quais são os tipos de testamento?",
+             ["A lei prevê três formas comuns: o público, o cerrado e o particular (art. 1.862).",
+              "O público é escrito pelo tabelião no livro de notas, lido em voz alta ao testador e a duas "
+              "testemunhas e assinado por todos (art. 1.864). O cerrado é escrito pelo testador ou a seu pedido e "
+              "aprovado pelo tabelião, na presença de duas testemunhas (art. 1.868). O particular é escrito pelo "
+              "próprio testador e lido e assinado na presença de pelo menos três testemunhas (art. 1.876).",
+              "Para deixar coisas de pouco valor, como roupas, joias de uso pessoal ou orientações sobre o enterro, "
+              "basta um escrito particular datado e assinado, o codicilo (art. 1.881).",
+              "O testamento feito por duas pessoas no mesmo documento, um em favor do outro, é proibido (art. 1.863)."],
+             []),
+            ("E a doação em vida?",
+             ["A doação de pais para filhos, ou de um cônjuge ao outro, é adiantamento do que cabe a eles na "
+              "herança (art. 544). E é nula a doação na parte que passar do que o doador poderia deixar em testamento "
+              "naquele momento (art. 549).",
+              "Por isso, doar em vida exige conta: o que foi doado volta à conta da legítima no inventário (art. "
+              "1.847)."],
+             ["heranca-na-partilha-do-divorcio"]),
+            ("Posso mudar o testamento?",
+             ["Sim. O testamento é ato pessoal e pode ser mudado a qualquer tempo (art. 1.858). A revogação é feita "
+              "pelo mesmo modo e forma em que o testamento pode ser feito, e pode ser total ou parcial (arts. 1.969 e "
+              "1.970)."],
+             []),
+            ("Depois da morte: inventário e prazo para contestar",
+             ["Com a morte, abre-se o inventário, onde se apuram os bens, as dívidas e a parte de cada herdeiro. O "
+              "herdeiro não responde por dívidas do falecido além do valor da herança (art. 1.792).",
+              "O direito de contestar a validade do testamento termina em cinco anos, contados do registro do "
+              "testamento (art. 1.859)."],
+             ["herdeiro-nao-paga-dividas-alem-da-heranca", "@inventario"]),
+        ],
+        "documentos": ["Documentos pessoais e certidão de casamento ou de união estável",
+                       "Certidões de nascimento dos filhos",
+                       "Matrículas dos imóveis e documentos dos veículos",
+                       "Extratos de investimentos e contratos de empresas",
+                       "Doações já feitas aos filhos ou ao cônjuge"],
+        "faq": [
+            ("Posso deixar tudo para uma pessoa só?",
+             "Só se não houver herdeiros necessários. Havendo descendentes, ascendentes ou cônjuge, o testamento "
+             "alcança apenas a metade da herança (Código Civil, arts. 1.789 e 1.845)."),
+            ("Testamento feito em casa vale?",
+             "O testamento particular vale se for lido e assinado na presença de pelo menos três testemunhas, que "
+             "também assinam (Código Civil, art. 1.876)."),
+            ("Casal pode fazer um testamento só, juntos?",
+             "Não. A lei proíbe o testamento conjuntivo; cada um faz o seu (Código Civil, art. 1.863)."),
+        ],
+        "base": ["Código Civil, arts. 544 e 549 (doação)",
+                 "Código Civil, arts. 1.789, 1.829, 1.845, 1.846 e 1.847 (herdeiros e legítima)",
+                 "Código Civil, arts. 1.857 a 1.864, 1.868, 1.876 e 1.881 (testamento e codicilo)",
+                 "Código Civil, arts. 1.969 e 1.970 (revogação) e 1.792 (dívidas)"],
+    },
     "fgts": {
         "pagina": "fgts-e-seguro-desemprego.html",
         "area": "trabalhista",
@@ -1093,7 +1172,7 @@ PILARES = {
               "sobrinhos e tios (art. 1.829).",
               "O cônjuge pode herdar junto com os filhos ou com os pais do falecido, conforme o regime de bens. "
               "Filhos de qualquer relação, de dentro ou de fora do casamento, herdam em igualdade."],
-             ["filho-fora-do-casamento-tem-direito-a-heranca", "separacao-total-de-bens-heranca-do-conjuge"]),
+             ["@testamento", "filho-fora-do-casamento-tem-direito-a-heranca", "separacao-total-de-bens-heranca-do-conjuge"]),
             ("E quem vivia em união estável?",
              ["O companheiro tem os mesmos direitos de herança do cônjuge. O Supremo Tribunal Federal decidiu que "
               "a diferença que o Código Civil fazia entre os dois é inconstitucional e que vale para ambos a mesma "
