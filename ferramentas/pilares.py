@@ -474,6 +474,88 @@ PILARES = {
                  "Lei 8.036/1990, art. 18, § 1º, e art. 20",
                  "Lei 7.998/1990, art. 3º"],
     },
+    "vinculo": {
+        "pagina": "trabalho-sem-carteira.html",
+        "area": "trabalhista",
+        "foto": "trabalho-sem-carteira-assinada",
+        "titulo": "Trabalho sem carteira e vínculo: guia completo",
+        "titulo_google": "Trabalho sem carteira assinada e contratado como PJ: quando há vínculo de emprego",
+        "descricao": ("Guia do trabalho sem carteira assinada: quando existe vínculo de emprego (CLT, arts. 2º e 3º), "
+                      "o prazo da empresa para registrar, como provar, quem é contratado como PJ, o julgamento no STF, "
+                      "FGTS, INSS e o prazo para pedir."),
+        "destaque": "Quem trabalha como empregado tem os direitos de empregado, com ou sem carteira assinada.",
+        "resumo": ("O que define o emprego é a forma como o trabalho acontece, não o papel assinado. Trabalho pessoal, "
+                   "habitual, pago e sob as ordens de alguém é emprego, e a Justiça do Trabalho pode reconhecê-lo."),
+        "atualizado": "2026-12-07",
+        "secoes": [
+            ("Quando existe vínculo de emprego?",
+             ["Empregado é a pessoa física que presta serviço de natureza não eventual a um empregador, sob a "
+              "dependência dele e mediante salário (CLT, art. 3º). Empregador é quem assume os riscos da atividade e "
+              "admite, assalaria e dirige a prestação pessoal do serviço (CLT, art. 2º).",
+              "Em outras palavras: é você quem trabalha, não manda outra pessoa no seu lugar; o trabalho se repete; "
+              "você recebe por ele; e cumpre ordens, horários e regras da empresa. Presentes esses sinais, há emprego, "
+              "com ou sem carteira assinada."],
+             ["trabalho-sem-carteira-assinada"]),
+            ("A empresa tem prazo para assinar a carteira?",
+             ["Sim. O empregador tem 5 dias úteis para anotar na carteira de trabalho a data de admissão, a "
+              "remuneração e as condições especiais (CLT, art. 29). Hoje a carteira é digital, e o trabalhador deve "
+              "ter acesso às anotações em até 48 horas (CLT, art. 29, § 8º).",
+              "Manter empregado sem registro sujeita a empresa a multa administrativa por empregado (CLT, art. 47)."],
+             []),
+            ("Como provar o vínculo sem carteira?",
+             ["A prova do contrato de trabalho pode ser feita por todos os meios permitidos em direito (CLT, art. "
+              "456): mensagens com ordens e horários, comprovantes de pagamento, crachá, uniforme, fotos no local, "
+              "escalas e testemunhas.",
+              "Se a empresa nega que houve trabalho e dispensa, cabe a ela provar quando o contrato terminou (Súmula "
+              "212 do TST, reafirmada em recurso repetitivo, Tema 278)."],
+             ["como-provar-vinculo-sem-carteira"]),
+            ("E quem foi contratado como PJ ou autônomo?",
+             ["A CLT diz que são nulos os atos feitos para fraudar a aplicação das suas regras (CLT, art. 9º). Ao mesmo "
+              "tempo, a contratação de autônomo que cumpre as formalidades legais afasta a condição de empregado "
+              "(CLT, art. 442-B).",
+              "A validade da contratação como PJ está em julgamento no STF (Tema 1.389). Em abril de 2025, o relator "
+              "suspendeu os processos sobre o tema em todo o país. Em junho de 2026, a suspensão foi retirada na "
+              "primeira e na segunda instância da Justiça do Trabalho; depois do julgamento no Tribunal Regional, os "
+              "processos voltam a ficar suspensos até a decisão final do STF.",
+              "Os casos de motoristas e entregadores de aplicativo ficaram fora dessa suspensão e são discutidos em "
+              "outro processo no STF (Tema 1.291)."],
+             ["contratado-como-pj-vinculo-de-emprego", "pj-e-terceirizado-quando-a-empresa-corre-risco"]),
+            ("O que muda quando o vínculo é reconhecido?",
+             ["A carteira passa a ser anotada com o período real, e o empregador deve depositar o FGTS do período, 8% "
+              "da remuneração de cada mês (Lei 8.036/1990, art. 15). Entram também as verbas do contrato, como 13º e "
+              "férias, e as da saída, conforme o modo como o contrato terminou.",
+              "Para o INSS, o tempo de serviço precisa de início de prova material da época dos fatos; testemunha "
+              "sozinha não basta (Lei 8.213/1991, art. 55, § 3º)."],
+             ["@rescisao", "@fgts"]),
+            ("Qual o prazo para pedir?",
+             ["Dois anos depois do fim do contrato, cobrando os créditos dos últimos cinco anos (Constituição Federal, "
+              "art. 7º, XXIX; CLT, art. 11).",
+              "O pedido só de anotação na carteira para prova junto à Previdência Social não segue esses prazos (CLT, "
+              "art. 11, § 1º)."],
+             ["o-que-interrompe-prazo-acao-trabalhista"]),
+        ],
+        "documentos": ["Mensagens com ordens, horários e cobranças",
+                       "Comprovantes de pagamento (Pix, recibos, extratos)",
+                       "Crachá, uniforme, fotos e escalas",
+                       "Contrato de PJ ou de prestação de serviços, se houver",
+                       "Nomes de colegas que trabalharam com você"],
+        "faq": [
+            ("Trabalho sem carteira tem direito a FGTS?",
+             "Reconhecido o vínculo, o empregador deve depositar o FGTS do período, 8% da remuneração de cada mês "
+             "(Lei 8.036/1990, art. 15)."),
+            ("Quanto tempo a empresa tem para assinar a carteira?",
+             "5 dias úteis a partir da admissão (CLT, art. 29)."),
+            ("O STF já decidiu sobre quem é contratado como PJ?",
+             "Até a última notícia oficial do STF que lemos (18/06/2026), não havia tese fixada no Tema 1.389. Os "
+             "processos andam na primeira e na segunda instância e ficam suspensos depois, até a decisão final."),
+        ],
+        "base": ["Constituição Federal, art. 7º, XXIX",
+                 "CLT, arts. 2º, 3º, 9º, 11, 29, 47, 442-B e 456",
+                 "Lei 8.036/1990, art. 15",
+                 "Lei 8.213/1991, art. 55, § 3º",
+                 "TST, Súmula 212 e recurso repetitivo, Tema 278",
+                 "STF, Temas 1.389 e 1.291 (em julgamento)"],
+    },
     "fgts": {
         "pagina": "fgts-e-seguro-desemprego.html",
         "area": "trabalhista",
