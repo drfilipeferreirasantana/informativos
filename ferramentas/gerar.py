@@ -1201,6 +1201,10 @@ def main():
             (RAIZ / s["pagina"]).unlink(missing_ok=True)
     (RAIZ / AUTOR_PAGINA).write_text(pagina_autor(posts), encoding="utf-8")
     (RAIZ / "busca.json").write_text(indice_busca(posts), encoding="utf-8")
+    # As 3 notícias mais recentes, lidas pelo bloco "Notícias do Direito" do site institucional (07/12/2026)
+    ult = sorted([p for p in posts if p.get("serie") == "noticias"], key=lambda p: p["data"], reverse=True)[:3]
+    (RAIZ / "noticias.json").write_text(json.dumps([{"titulo": p["titulo"], "resumo": p["resumo"], "data": p["data"],
+        "url": f"{BASE}posts/{p['slug']}.html"} for p in ult], ensure_ascii=False, indent=1), encoding="utf-8")
     for chave, pl in pilares.PILARES.items():
         (RAIZ / pl["pagina"]).write_text(pagina_pilar(chave, posts), encoding="utf-8")
     recente = max(atualizado(p) for p in posts)
