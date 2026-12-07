@@ -660,6 +660,97 @@ PILARES = {
                  "Decreto 13.173/2026, art. 5º (divisor 210 e 200)",
                  "CLT, arts. 6º, parágrafo único, 59, 62, 66, 71, 73 e 74, § 2º"],
     },
+    "uniao": {
+        "pagina": "uniao-estavel.html",
+        "area": "familia",
+        "foto": "uniao-estavel-divisao-de-bens",
+        "titulo": "União estável: guia completo",
+        "titulo_google": "União estável: o que é, como registrar, divisão de bens, herança, pensão por morte e separação em cartório",
+        "descricao": ("Guia da união estável: o que a caracteriza, como registrar no cartório, contrato de convivência, "
+                      "divisão de bens, conversão em casamento, separação em cartório ou na Justiça, herança e pensão por "
+                      "morte, com links para cada informativo."),
+        "destaque": "Sem contrato escrito, a união estável segue a comunhão parcial de bens.",
+        "resumo": ("União estável é a convivência pública, contínua e duradoura, com o objetivo de constituir família. "
+                   "Não precisa de papel para existir, mas o registro e o contrato escrito evitam discussão sobre a data "
+                   "de início, os bens e os direitos de cada um."),
+        "atualizado": "2026-12-06",
+        "secoes": [
+            ("O que caracteriza a união estável?",
+             ["É a convivência pública, contínua e duradoura, estabelecida com o objetivo de constituição de família "
+              "(Código Civil, art. 1.723; Constituição, art. 226, § 3º). Vale também para casais do mesmo sexo (STF, "
+              "ADI 4.277 e ADPF 132).",
+              "Pessoa casada pode ter união estável se estiver separada de fato ou judicialmente (art. 1.723, § 1º). A "
+              "relação com quem está impedido de casar, fora dessa hipótese, é concubinato, não união estável (art. 1.727)."],
+             []),
+            ("Preciso registrar a união estável?",
+             ["Não é obrigatório, mas ajuda. O registro no cartório de registro civil dá efeitos perante terceiros "
+              "(Provimento CNJ 149/2023, art. 537, caput e § 1º). Ele pode ser feito por escritura pública, por sentença "
+              "ou por termo declaratório assinado pelo casal no cartório de registro civil de sua escolha (arts. 537, § 3º, "
+              "e 538).",
+              "O documento é útil para provar a data de início da união perante o INSS, o banco, o plano de saúde e, no "
+              "futuro, no inventário."],
+             []),
+            ("Como ficam os bens?",
+             ["Sem contrato escrito, aplica-se a comunhão parcial: o que foi comprado durante a convivência é dos dois "
+              "(Código Civil, art. 1.725). O casal pode escolher outro regime por contrato escrito, e o regime também pode "
+              "ser alterado depois, diretamente no registro civil, valendo a partir da averbação, sem retroagir "
+              "(Provimento CNJ 149/2023, art. 547).",
+              "Para quem tem mais de 70 anos, a lei impõe a separação de bens (art. 1.641, II), mas o Supremo Tribunal "
+              "Federal admite afastar essa regra por escritura pública, também na união estável (Tema 1.236)."],
+             ["uniao-estavel-divisao-de-bens", "pacto-antenupcial-e-contrato-de-convivencia", "@partilha"]),
+            ("Dá para converter a união estável em casamento?",
+             ["Sim. A Constituição manda a lei facilitar a conversão (art. 226, § 3º). Ela pode ser pedida ao juiz (Código "
+              "Civil, art. 1.726) ou feita diretamente no cartório de registro civil (Provimento CNJ 149/2023, arts. 549 a 552), "
+              "que é facultativo: a via judicial continua aberta (art. 551)."],
+             []),
+            ("Como separar? Dá para fazer em cartório?",
+             ["Com acordo, a dissolução pode ser feita por escritura pública em cartório de notas, com advogado (CPC, "
+              "art. 733), ou por termo declaratório no registro civil, também com advogado ou defensor público (Provimento "
+              "CNJ 149/2023, art. 537, § 3º, IV). Não é preciso ter registrado a união antes (art. 544).",
+              "Havendo filhos menores ou incapazes, o cartório só é possível depois que guarda, convivência e alimentos "
+              "estiverem resolvidos na Justiça (Provimento CNJ 149/2023, art. 537, § 6º; Resolução CNJ 35/2007, arts. 34, "
+              "§ 2º, e 46-A). Sem acordo, a dissolução é feita na Justiça, pelas ações de família (CPC, art. 693)."],
+             ["@divorcio", "@guarda", "@pensao"]),
+            ("Companheiro tem direito à herança?",
+             ["Sim, nas mesmas regras do cônjuge: o Supremo Tribunal Federal declarou inconstitucional a diferença entre "
+              "cônjuge e companheiro na sucessão e mandou aplicar o art. 1.829 do Código Civil aos dois (Tema 809).",
+              "O companheiro sobrevivente também tem direito real de habitação no imóvel em que a família morava (Lei "
+              "9.278/1996, art. 7º, parágrafo único). No inventário em cartório, o companheiro é herdeiro quando a união é "
+              "reconhecida pelos demais herdeiros ou já foi reconhecida e registrada (Resolução CNJ 35/2007, art. 18)."],
+             ["separacao-total-de-bens-heranca-do-conjuge", "@inventario"]),
+            ("E a pensão por morte do INSS?",
+             ["O companheiro é dependente do segurado, com dependência econômica presumida (Lei 8.213/1991, art. 16, I e "
+              "§§ 3º e 4º). Para provar a união, o INSS exige início de prova material dos últimos 24 meses antes do óbito; "
+              "testemunha sozinha não basta (art. 16, § 5º).",
+              "Se a união tinha menos de 2 anos ou o segurado tinha menos de 18 contribuições, a pensão dura 4 meses, salvo "
+              "morte por acidente ou doença profissional (art. 77, § 2º, V, b, e § 2º-A). Nos demais casos, a duração "
+              "depende da idade de quem recebe (art. 77, § 2º, V, c)."],
+             ["motorista-pensao-por-morte-para-a-familia", "pensao-por-morte-para-ex-conjuge"]),
+        ],
+        "documentos": ["Escritura, termo declaratório ou sentença da união estável, se houver",
+                       "Contrato de convivência, se houver",
+                       "Provas da convivência: comprovantes de endereço comum, conta conjunta, plano de saúde, fotos",
+                       "Certidões de nascimento dos filhos",
+                       "Documentos dos bens comprados durante a união"],
+        "faq": [
+            ("Quanto tempo de convivência é preciso para ser união estável?",
+             "A lei não fixa prazo mínimo: exige convivência pública, contínua e duradoura, com o objetivo de constituir família (Código Civil, art. 1.723)."),
+            ("Quem vive em união estável sem contrato tem direito à metade dos bens?",
+             "Tem direito à metade do que foi comprado durante a união, pela regra da comunhão parcial (Código Civil, art. 1.725)."),
+            ("Dá para registrar a união estável no cartório?",
+             "Sim, por escritura pública ou por termo declaratório no cartório de registro civil; o registro é facultativo e dá efeitos perante terceiros (Provimento CNJ 149/2023, arts. 537 e 538)."),
+            ("Companheiro herda como cônjuge?",
+             "Sim. O STF mandou aplicar a mesma regra do art. 1.829 do Código Civil a cônjuges e companheiros (Tema 809)."),
+        ],
+        "base": ["Constituição Federal, art. 226, § 3º",
+                 "Código Civil, arts. 1.641, II, 1.723 a 1.727 e 1.829",
+                 "Código de Processo Civil, arts. 693, 732 e 733",
+                 "Provimento CNJ 149/2023 (Código Nacional de Normas), arts. 537 a 553",
+                 "Resolução CNJ 35/2007, arts. 18, 34, § 2º, e 46-A (redação da Resolução CNJ 571/2024)",
+                 "Lei 9.278/1996, art. 7º, parágrafo único",
+                 "Lei 8.213/1991, arts. 16 e 77, § 2º",
+                 "STF, Tema 809 (RE 878.694), Tema 1.236 (ARE 1.309.642), ADI 4.277 e ADPF 132"],
+    },
     "partilha": {
         "pagina": "partilha-e-regime-de-bens.html",
         "area": "familia",
@@ -719,7 +810,9 @@ PILARES = {
              ["separacao-de-fato-bens-depois"]),
             ("Como e quando a partilha é feita?",
              ["Com acordo, a partilha pode ser feita junto com o divórcio, por escritura em cartório com advogado, "
-              "quando não há filhos incapazes nem gravidez (CPC, art. 733), ou por homologação na Justiça (CPC, art. 731).",
+              "sem nascituro nem filhos incapazes (CPC, art. 733) ou, havendo filhos menores, depois que guarda, convivência e "
+              "alimentos forem resolvidos na Justiça (Resolução CNJ 35/2007, art. 34, § 2º), ou por homologação na Justiça "
+              "(CPC, art. 731).",
               "O divórcio não depende da partilha (Código Civil, art. 1.581). Sem acordo sobre os bens, a partilha é "
               "feita depois, na Justiça (CPC, art. 731, parágrafo único)."],
              ["divorcio-sem-partilha-de-bens", "@divorcio"]),
