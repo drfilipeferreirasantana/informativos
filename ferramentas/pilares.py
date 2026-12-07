@@ -31,7 +31,7 @@ PILARES = {
               "já foram resolvidas na Justiça.",
               "Sem acordo, o caminho é a ação de divórcio. O juiz pode decretar o divórcio logo no início e "
               "deixar a partilha e as questões dos filhos para seguir depois."],
-             ["divorcio-em-cartorio-com-filhos-menores", "divorcio-sem-partilha-de-bens"]),
+             ["@cartorio", "divorcio-em-cartorio-com-filhos-menores", "divorcio-sem-partilha-de-bens"]),
             ("Dá para fazer o divórcio on-line, de outra cidade?",
              ["Na maioria dos casos, sim. Com o casal de acordo, a escritura de divórcio pode ser feita por "
               "videoconferência, com assinatura digital, na plataforma e-Notariado dos cartórios (Provimento CNJ "
@@ -42,7 +42,7 @@ PILARES = {
               "A ação corre no domicílio de quem tem a guarda do filho incapaz; sem filho incapaz, no último "
               "domicílio do casal; e, se nenhum dos dois mora mais lá, no domicílio de quem é processado "
               "(CPC, art. 53, I). A partilha dos bens pode ficar para depois (Código Civil, art. 1.581)."],
-             ["divorcio-em-cartorio-com-filhos-menores", "divorcio-sem-concordancia-do-outro"]),
+             ["@cartorio", "divorcio-em-cartorio-com-filhos-menores", "divorcio-sem-concordancia-do-outro"]),
             ("Como fica a partilha de bens?",
              ["Depende do regime de bens. Na comunhão parcial, que vale para quem casou sem pacto, divide-se pela "
               "metade o que foi comprado durante o casamento. Ficam de fora os bens de antes do casamento e o que "
@@ -634,6 +634,93 @@ PILARES = {
                  "Código Civil, arts. 1.789, 1.829, 1.845, 1.846 e 1.847 (herdeiros e legítima)",
                  "Código Civil, arts. 1.857 a 1.864, 1.868, 1.876 e 1.881 (testamento e codicilo)",
                  "Código Civil, arts. 1.969 e 1.970 (revogação) e 1.792 (dívidas)"],
+    },
+    "cartorio": {
+        "pagina": "divorcio-em-cartorio-e-online.html",
+        "area": "familia",
+        "foto": "divorcio-em-cartorio-com-filhos-menores",
+        "titulo": "Divórcio em cartório e on-line: guia completo",
+        "titulo_google": "Divórcio em cartório e divórcio on-line: requisitos, filhos menores, documentos e passo a passo",
+        "descricao": ("Guia do divórcio em cartório: quando pode, como fica com filhos menores, partilha de bens, "
+                      "documentos, divórcio por videoconferência no e-Notariado, procuração para quem mora longe e "
+                      "gratuidade."),
+        "destaque": "Com o casal de acordo, o divórcio pode sair por escritura, sem processo na Justiça.",
+        "resumo": ("O divórcio consensual pode ser feito por escritura pública em cartório, com advogado, sem "
+                   "homologação do juiz. A escritura pode ser feita a distância, por videoconferência, e o cônjuge que "
+                   "mora longe pode ser representado por procuração."),
+        "atualizado": "2026-12-07",
+        "secoes": [
+            ("Quando o divórcio pode ser feito em cartório?",
+             ["Quando o casal está de acordo. O divórcio consensual pode ser feito por escritura pública, não "
+              "havendo nascituro ou filhos incapazes e observados os requisitos legais (CPC, art. 733). Não há prazo "
+              "mínimo de casamento: o casamento civil pode ser dissolvido pelo divórcio (Constituição Federal, art. "
+              "226, § 6º).",
+              "A escritura não depende de homologação judicial e serve para o registro civil, o registro de imóveis, "
+              "o Detran e os bancos (CPC, art. 733, § 1º; Resolução CNJ 35/2007, art. 3º). A mesma regra vale para a "
+              "extinção consensual da união estável (art. 46-A)."],
+             ["@divorcio"]),
+            ("E quando há filhos menores?",
+             ["O cartório também é possível, desde que guarda, convivência e pensão dos filhos menores ou incapazes "
+              "já tenham sido resolvidas antes na Justiça, o que fica escrito na escritura (Resolução CNJ 35/2007, "
+              "art. 34, § 2º). Na dúvida sobre o interesse da criança, o tabelião leva a questão ao juiz (art. 34, § "
+              "3º).",
+              "O casal também declara ao tabelião que não há gravidez, ou que não tem conhecimento dela (art. 34, § "
+              "1º)."],
+             ["divorcio-em-cartorio-com-filhos-menores", "@guarda", "@pensao"]),
+            ("Precisa de advogado?",
+             ["Sim. O tabelião só lavra a escritura se o casal estiver assistido por advogado ou defensor público, "
+              "cujo nome e assinatura constam do ato (CPC, art. 733, § 2º). O mesmo advogado pode atender os dois. O "
+              "tabelião não pode indicar advogado (Resolução CNJ 35/2007, arts. 8º e 9º)."],
+             []),
+            ("Posso escolher o cartório?",
+             ["Sim. A escolha do tabelião de notas é livre, qualquer que seja o domicílio das partes ou o lugar dos "
+              "bens (Lei 8.935/1994, art. 8º; Resolução CNJ 35/2007, art. 1º).",
+              "Quem já tem um processo de divórcio na Justiça pode pedir a suspensão por 30 dias ou desistir dele "
+              "para fazer pelo cartório (art. 2º)."],
+             []),
+            ("Dá para fazer on-line, de outra cidade ou de outro país?",
+             ["O ato notarial eletrônico é feito por videoconferência, com assinatura digital pela plataforma "
+              "e-Notariado, e todos os tabeliães do país devem oferecer esse serviço (Provimento CNJ 149/2023, arts. "
+              "284, 286 e 287). O ato eletrônico vale como instrumento público para os registros e os bancos (art. "
+              "312), e uma parte pode assinar no cartório e a outra a distância (art. 313).",
+              "Outra saída é a procuração: o cônjuge pode ser representado por procurador com procuração pública, "
+              "com poderes especiais, as cláusulas essenciais do divórcio e validade de 30 dias (Resolução CNJ "
+              "35/2007, art. 36).",
+              "Qual cartório pode fazer o ato a distância segue regras de competência próprias do ato eletrônico "
+              "(Provimento CNJ 149/2023, art. 289); por isso, o cartório é escolhido caso a caso."],
+             []),
+            ("Como fica a partilha dos bens?",
+             ["A escritura separa o que é de cada um e o que é do casal, conforme o regime de bens (Resolução CNJ "
+              "35/2007, art. 37). Se um passa ao outro bem próprio, ou se a divisão do patrimônio comum for desigual, "
+              "é preciso comprovar o pagamento do imposto sobre a parte transferida (art. 38).",
+              "A partilha também pode ficar para depois: o divórcio pode ser concedido sem a partilha (Código Civil, "
+              "art. 1.581)."],
+             ["divorcio-sem-partilha-de-bens", "@partilha"]),
+            ("E se não houver acordo?",
+             ["Sem acordo, o caminho é a ação de divórcio na Justiça. O processo é eletrônico e pode ser acompanhado "
+              "a distância."],
+             ["divorcio-sem-concordancia-do-outro", "@divorcio"]),
+        ],
+        "documentos": ["Certidão de casamento atualizada",
+                       "Documento de identidade e CPF dos dois",
+                       "Pacto antenupcial, se houver",
+                       "Certidão de nascimento dos filhos e a decisão judicial sobre guarda e pensão, se houver filhos menores",
+                       "Documentos dos imóveis, veículos e demais bens a partilhar"],
+        "faq": [
+            ("Quanto tempo de casamento é preciso para se divorciar?",
+             "Nenhum. A Constituição permite o divórcio sem prazo (Constituição Federal, art. 226, § 6º)."),
+            ("Quem não pode pagar a escritura tem alguma saída?",
+             "Sim. A gratuidade alcança a escritura de divórcio, bastando declarar que não há condições de pagar os "
+             "emolumentos, mesmo com advogado constituído (Resolução CNJ 35/2007, arts. 6º e 7º)."),
+            ("A escritura de divórcio é sigilosa?",
+             "Não. A Resolução CNJ 35/2007, art. 42, diz que não há sigilo na escritura pública de divórcio consensual."),
+        ],
+        "base": ["Constituição Federal, art. 226, § 6º",
+                 "CPC, art. 733",
+                 "Código Civil, art. 1.581",
+                 "Lei 8.935/1994, art. 8º",
+                 "Resolução CNJ 35/2007, arts. 1º, 2º, 3º, 6º a 9º, 34, 36 a 38, 42 e 46-A (redação da Resolução CNJ 571/2024)",
+                 "Provimento CNJ 149/2023 (Código Nacional de Normas), arts. 284, 286, 287, 289, 312 e 313"],
     },
     "fgts": {
         "pagina": "fgts-e-seguro-desemprego.html",
