@@ -395,6 +395,91 @@ PILARES = {
                  "Lei 7.998/1990, arts. 2º, 3º, 4º, 6º e 7º",
                  "CLT, arts. 483 e 484-A"],
     },
+    "insalubridade": {
+        "pagina": "insalubridade-e-periculosidade.html",
+        "area": "trabalhista",
+        "foto": "adicional-de-insalubridade",
+        "titulo": "Insalubridade e periculosidade: guia completo",
+        "titulo_google": "Insalubridade e periculosidade: adicional de 10%, 20%, 40% e 30%, perícia, motociclista e aposentadoria especial",
+        "descricao": ("Guia da insalubridade e da periculosidade: quem tem direito, quanto vale cada adicional, se dá para "
+                      "receber os dois, o papel do EPI e da perícia, motociclista, gestante e aposentadoria especial, com "
+                      "links para cada informativo."),
+        "destaque": "Insalubridade vale 10%, 20% ou 40% do salário mínimo; periculosidade, 30% do salário-base.",
+        "resumo": ("Insalubre é o trabalho que expõe a agentes nocivos à saúde acima dos limites do Ministério do Trabalho; "
+                   "perigoso é o que expõe a risco acentuado, como inflamáveis, explosivos, eletricidade, violência na "
+                   "segurança e uso de motocicleta. Cada um dá direito a um adicional, e quem tem os dois escolhe um."),
+        "atualizado": "2026-12-06",
+        "secoes": [
+            ("O que é trabalho insalubre?",
+             ["É a atividade que, pela natureza, pelas condições ou pelos métodos de trabalho, expõe o empregado a agentes "
+              "nocivos à saúde acima dos limites de tolerância fixados pelo Ministério do Trabalho (CLT, arts. 189 e 190). "
+              "A lista está na Norma Regulamentadora 15, com anexos sobre ruído, calor, frio, umidade, radiações, vibração, "
+              "agentes químicos, poeiras e agentes biológicos.",
+              "O adicional é de 40%, 20% ou 10% do salário mínimo, conforme o grau seja máximo, médio ou mínimo (CLT, "
+              "art. 192). Com mais de um agente, conta só o de grau mais alto (NR-15, item 15.3)."],
+             ["adicional-de-insalubridade"]),
+            ("O que é trabalho perigoso?",
+             ["É a atividade que expõe o trabalhador, de forma permanente, a risco acentuado por inflamáveis, explosivos ou "
+              "energia elétrica, por roubos ou violência física na segurança pessoal ou patrimonial, ou por acidentes e "
+              "violência na atividade dos agentes de trânsito (CLT, art. 193, I a III). O trabalho em motocicleta também é "
+              "considerado perigoso (art. 193, § 4º).",
+              "O adicional é de 30% sobre o salário, sem gratificações, prêmios ou participação nos lucros (art. 193, § 1º)."],
+             ["seguranca-do-trabalho-o-que-a-empresa-e-obrigada-a-ter"]),
+            ("Motociclista tem direito à periculosidade?",
+             ["Pela Norma Regulamentadora 16, Anexo V, em vigor desde 03/04/2026, é perigosa a atividade com uso de "
+              "motocicleta no deslocamento em vias abertas à circulação pública. Ficam fora, entre outros, o trajeto de casa "
+              "para o trabalho e o uso eventual ou por tempo muito reduzido (NR-16, Anexo V, itens 3.1 e 3.2)."],
+             ["motoboy-adicional-de-periculosidade"]),
+            ("Posso receber insalubridade e periculosidade juntas?",
+             ["Não. Quem tem direito aos dois escolhe o adicional de insalubridade, se for mais vantajoso (CLT, art. 193, "
+              "§ 2º). Na prática, a escolha recai sobre o de maior valor."],
+             []),
+            ("O EPI tira o direito ao adicional?",
+             ["Só se eliminar ou neutralizar de fato o agente, mantendo a exposição dentro dos limites de tolerância (CLT, "
+              "art. 191). O adicional deixa de ser devido quando o risco é eliminado (art. 194).",
+              "A empresa deve fornecer o equipamento adequado e em bom estado (CLT, art. 166), e o laudo que caracteriza a "
+              "insalubridade ou a periculosidade deve ficar à disposição dos trabalhadores e do sindicato (NR-15, item "
+              "15.4.1.3; NR-16, item 16.3.1)."],
+             []),
+            ("Como se prova? A perícia é obrigatória?",
+             ["A caracterização e o grau são definidos por perícia de médico do trabalho ou engenheiro do trabalho. Quando o "
+              "adicional é pedido na Justiça, o juiz nomeia o perito (CLT, art. 195, caput e § 2º).",
+              "A norma coletiva pode tratar do enquadramento do grau de insalubridade (CLT, art. 611-A, XII), mas não pode "
+              "suprimir nem reduzir o adicional nem as normas de saúde e segurança (art. 611-B, XVII e XVIII)."],
+             []),
+            ("Gestante e lactante em local insalubre",
+             ["A empregada gestante deve ser afastada das atividades insalubres de qualquer grau, e a lactante também, sem "
+              "perder a remuneração, incluído o adicional (CLT, art. 394-A; STF, ADI 5.938). Se não houver local salubre na "
+              "empresa, o afastamento é tratado como gravidez de risco, com salário-maternidade (art. 394-A, § 3º)."],
+             ["gestante-pode-ser-demitida"]),
+            ("Insalubridade conta para a aposentadoria?",
+             ["A aposentadoria especial depende da prova de exposição efetiva a agentes nocivos, não do nome da profissão "
+              "(Lei 8.213/1991, art. 57, §§ 3º e 4º; Emenda Constitucional 103/2019, art. 19, § 1º). A prova é feita pelo "
+              "Perfil Profissiográfico Previdenciário (PPP), que a empresa deve manter atualizado e entregar ao trabalhador "
+              "na rescisão (Lei 8.213/1991, art. 58, §§ 1º e 4º)."],
+             ["motorista-aposentadoria-especial", "@acidente"]),
+        ],
+        "documentos": ["Contracheques (para ver se o adicional é pago e sobre qual base)",
+                       "Descrição do cargo e das tarefas",
+                       "PPP (Perfil Profissiográfico Previdenciário)",
+                       "Fichas de entrega de EPI",
+                       "Convenção coletiva da categoria"],
+        "faq": [
+            ("Quanto é o adicional de insalubridade?",
+             "40%, 20% ou 10% do salário mínimo, conforme o grau seja máximo, médio ou mínimo (CLT, art. 192)."),
+            ("Quanto é o adicional de periculosidade?",
+             "30% do salário, sem gratificações, prêmios ou participação nos lucros (CLT, art. 193, § 1º)."),
+            ("Dá para receber os dois adicionais?",
+             "Não. Quem tem direito aos dois escolhe um deles (CLT, art. 193, § 2º)."),
+            ("Quem decide se o trabalho é insalubre?",
+             "A perícia de médico do trabalho ou engenheiro do trabalho, pelas normas do Ministério do Trabalho (CLT, art. 195)."),
+        ],
+        "base": ["Constituição Federal, art. 7º, XXIII",
+                 "CLT, arts. 166, 189 a 195, 394-A, 611-A, XII, e 611-B, XVII e XVIII",
+                 "Normas Regulamentadoras 15 e 16 do Ministério do Trabalho e Emprego (Portaria MTE 2.021/2025)",
+                 "Lei 8.213/1991, arts. 57 e 58; Emenda Constitucional 103/2019, art. 19, § 1º",
+                 "STF, ADI 5.938"],
+    },
     "acidente": {
         "pagina": "acidente-de-trabalho-e-doenca-ocupacional.html",
         "area": "trabalhista",
