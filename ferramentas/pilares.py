@@ -395,6 +395,89 @@ PILARES = {
                  "Lei 7.998/1990, arts. 2º, 3º, 4º, 6º e 7º",
                  "CLT, arts. 483 e 484-A"],
     },
+    "jornada": {
+        "pagina": "horas-extras-e-jornada.html",
+        "area": "trabalhista",
+        "foto": "horas-extras-limite-e-adicional",
+        "titulo": "Horas extras e jornada de trabalho: guia completo",
+        "titulo_google": "Horas extras e jornada: nova jornada de 42 horas, adicional de 50%, banco de horas e intervalo",
+        "descricao": ("Guia da jornada de trabalho e das horas extras: a nova jornada de 42 horas e os 2 dias de repouso, "
+                      "limite e adicional da hora extra, banco de horas, intervalo, adicional noturno, quem fica fora do "
+                      "controle de jornada e como cobrar, com links para cada informativo."),
+        "destaque": "A partir de 16 de dezembro de 2026, a jornada normal passa a ter no máximo 42 horas por semana.",
+        "resumo": ("A Emenda Constitucional 141/2026 reduz a jornada aos poucos, até 40 horas, e garante 2 dias de repouso "
+                   "por semana, sem redução de salário. O que passa do limite é hora extra, paga com pelo menos 50% a mais."),
+        "atualizado": "2026-12-06",
+        "secoes": [
+            ("O que muda na jornada em 16 de dezembro de 2026?",
+             ["A Emenda Constitucional 141, publicada em 16/10/2026, reduz a jornada normal para 40 horas semanais de forma "
+              "progressiva: dois meses depois da publicação, o limite passa a 42 horas por semana; um ano depois disso, "
+              "a 40 horas (EC 141/2026, art. 6º). O limite diário continua de 8 horas (Constituição, art. 7º, XIII).",
+              "O repouso semanal remunerado passa a ser de 2 dias, um deles de preferência aos domingos (art. 7º, XV, na "
+              "redação da EC 141/2026). A mudança vale para os contratos em vigor e não pode reduzir o salário nem o piso "
+              "da categoria (EC 141/2026, art. 2º)."],
+             ["16-de-dezembro-o-que-muda-na-escala-de-trabalho", "fim-da-escala-6x1-jornada-40-horas",
+              "hora-extra-mais-cara-fim-da-escala-6x1"]),
+            ("Quanto vale a hora extra e qual é o limite?",
+             ["A hora extra vale pelo menos 50% a mais que a hora normal (Constituição, art. 7º, XVI; CLT, art. 59, § 1º). "
+              "Em regra, são no máximo 2 horas extras por dia (CLT, art. 59).",
+              "Com a nova jornada, o salário-hora passa a ser calculado pelo divisor 210 (42 horas) e, depois, 200 "
+              "(40 horas), salvo divisor menor mais favorável ao empregado (Decreto 13.173/2026, art. 5º)."],
+             ["horas-extras-limite-e-adicional", "bancario-setima-e-oitava-hora"]),
+            ("Como funciona o banco de horas?",
+             ["As horas a mais de um dia podem ser compensadas com folga em outro, em vez de pagas. Por acordo individual "
+              "escrito, a compensação deve acontecer em até 6 meses; por convenção ou acordo coletivo, em até 1 ano, sem "
+              "passar de 10 horas por dia (CLT, art. 59, §§ 2º e 5º). A compensação no mesmo mês pode ser combinada até "
+              "de forma tácita (art. 59, § 6º).",
+              "Hora que não foi compensada no prazo deve ser paga como extra."],
+             ["banco-de-horas-como-funciona", "banco-de-horas-o-que-a-empresa-precisa-ter"]),
+            ("Intervalo de almoço e descanso entre jornadas",
+             ["Quem trabalha mais de 6 horas tem direito a intervalo de no mínimo 1 hora; de 4 a 6 horas, 15 minutos "
+              "(CLT, art. 71). Pela lei, o intervalo não concedido é pago no período suprimido, com 50% a mais (art. 71, § 4º).",
+              "Entre um dia de trabalho e outro, o descanso mínimo é de 11 horas seguidas (CLT, art. 66)."],
+             ["intervalo-de-almoco", "descanso-de-11-horas-entre-jornadas"]),
+            ("E o trabalho à noite?",
+             ["Trabalho entre 22h e 5h é noturno: vale pelo menos 20% a mais, e cada hora noturna é contada como 52 "
+              "minutos e 30 segundos (CLT, art. 73)."],
+             ["adicional-noturno", "motorista-adicional-noturno"]),
+            ("Quem fica fora do controle de jornada?",
+             ["A lei exclui do controle de jornada quem faz trabalho externo incompatível com horário fixo, os gerentes "
+              "com cargo de gestão e salário pelo menos 40% maior, e quem está em teletrabalho por produção ou tarefa "
+              "(CLT, art. 62). A EC 141/2026 também exclui quem tem diploma de nível superior e ganha 2,5 vezes ou mais o "
+              "teto do INSS, salvo norma coletiva ou liberalidade da empresa (art. 8º).",
+              "O nome do cargo não decide: se, na prática, há horário controlado, a regra da jornada vale."],
+             ["gerente-tem-direito-a-hora-extra", "vendedor-externo-hora-extra", "motorista-jornada-e-horas-extras"]),
+            ("Mensagem do chefe fora do horário conta?",
+             ["O comando por celular e aplicativo vale como o comando pessoal (CLT, art. 6º, parágrafo único). Ficar "
+              "aguardando o chamado no descanso, sob controle da empresa, pode ser sobreaviso; trabalhar fora do horário "
+              "pode ser hora extra."],
+             ["responder-chefe-fora-do-horario", "sobreaviso-celular-fora-do-horario"]),
+            ("Como provar e cobrar as horas extras?",
+             ["Empresa com mais de 20 trabalhadores deve registrar a entrada e a saída (CLT, art. 74, § 2º). Guarde "
+              "mensagens, e-mails e o que mostre o horário real.",
+              "A cobrança na Justiça pode ser feita em até 2 anos depois do fim do contrato e alcança os últimos 5 anos "
+              "(Constituição, art. 7º, XXIX)."],
+             ["controle-de-ponto-o-que-a-empresa-precisa-saber", "motorista-controle-de-jornada", "@rescisao"]),
+        ],
+        "documentos": ["Contracheques (holerites) de todo o período",
+                       "Espelhos ou cartões de ponto",
+                       "Acordo de banco de horas ou de compensação, se houver",
+                       "Mensagens, e-mails e registros que mostrem o horário real",
+                       "Convenção coletiva da categoria"],
+        "faq": [
+            ("Quando a jornada passa a ser de 42 horas?",
+             "Dois meses depois da publicação da Emenda Constitucional 141, de 16/10/2026, ou seja, a partir de 16 de dezembro de 2026; as 40 horas vêm um ano depois (EC 141/2026, art. 6º)."),
+            ("A redução da jornada pode diminuir o salário?",
+             "Não. A emenda proíbe qualquer redução salarial, inclusive dos pisos (EC 141/2026, art. 2º)."),
+            ("Quanto vale a hora extra?",
+             "Pelo menos 50% a mais que a hora normal (Constituição, art. 7º, XVI)."),
+            ("Gerente tem direito a hora extra?",
+             "Depende: só fica fora do controle de jornada quem tem cargo de gestão de verdade e salário pelo menos 40% maior (CLT, art. 62, II e parágrafo único)."),
+        ],
+        "base": ["Constituição Federal, art. 7º, XIII, XV, XVI e XXIX (Emenda Constitucional 141/2026, arts. 2º, 6º, 8º e 10)",
+                 "Decreto 13.173/2026, art. 5º (divisor 210 e 200)",
+                 "CLT, arts. 6º, parágrafo único, 59, 62, 66, 71, 73 e 74, § 2º"],
+    },
     "partilha": {
         "pagina": "partilha-e-regime-de-bens.html",
         "area": "familia",
