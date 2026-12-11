@@ -984,6 +984,18 @@ def rodape_imagem(img, d, m, y, l, foto_lado, f_nome, f_sub, assinatura_alt):
     img.paste(ass, (l - m - ass.width, y + 26), ass)
 
 
+def resposta_da_arte(p):
+    """Destaque + resumo, sem repetir a resposta (11/12/2026: "O dono ou quem estava com o
+    animal. Paga o dono ou quem estava com o animal.")."""
+    dest = str(p.get("destaque", "")).strip()
+    res = str(p.get("resumo", "")).strip()
+    nucleo = re.sub(r"[\W_]+", " ", dest.lower()).strip()
+    primeira = re.sub(r"[\W_]+", " ", re.split(r"(?<=[.!?])\s", res, maxsplit=1)[0].lower())
+    if nucleo and nucleo in primeira:
+        return res
+    return f"{dest} {res}".strip()
+
+
 def imagem(p, l, a, destino, instagram):
     from PIL import Image, ImageDraw, ImageOps
     img = Image.new("RGB", (l, a), PAPEL)
@@ -998,7 +1010,7 @@ def imagem(p, l, a, destino, instagram):
         d.text((l - m - d.textlength(serie, font=serifa(34, "Text Semibold")), 110), serie, font=serifa(34, "Text Semibold"), fill=TINTA)
         y_rod = a - 175
         f_resp = condensada(36)
-        resp = quebrar(d, f"{p['destaque']} {p['resumo']}", f_resp, l - 2 * m)
+        resp = quebrar(d, resposta_da_arte(p), f_resp, l - 2 * m)
         alt_resp = len(resp) * int(f_resp.size * 1.32)
         y_resp = y_rod - 44 - alt_resp
         f_tit, linhas = titulo_que_cabe(d, p["titulo"], l - 2 * m, 330, [80, 74, 68, 62, 56, 52, 48])

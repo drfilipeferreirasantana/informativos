@@ -71,13 +71,17 @@ def recentes():
 
 def gerar(arte, musica, destino):
     quadros = DURACAO * 30
-    filtro = (f"[0:v]scale=1080:1350,zoompan=z='min(zoom+0.0006,1.08)':d={quadros}:"
+    # 11/12/2026: o zoom antigo (zoom+0.0006 ate 1.08) parava aos 4,4 s e o video ficava congelado
+    # ate o fim, aos trancos. Agora o zoom vai de 1 a 1,05 ao longo dos 10 s inteiros, sobre a arte
+    # ampliada 2x (movimento liso) e com zoom menor (a foto e a estrela nao encostam na borda).
+    # A arte sobe para y=180: a resposta e a OAB saem de baixo da legenda e dos botoes do Reels.
+    filtro = (f"[0:v]scale=2160:2700:flags=lanczos,zoompan=z='1+0.05*on/{quadros - 1}':d={quadros}:"
               f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1350:fps=30,"
-              f"pad=1080:1920:0:285:color=0x13233f,format=yuv420p[v];"
+              f"pad=1080:1920:0:180:color=0x13233f,format=yuv420p[v];"
               f"[1:a]afade=t=in:d=1,afade=t=out:st={DURACAO - 1.5}:d=1.5,volume=0.8[a]")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(arte), "-i", str(musica),
            "-filter_complex", filtro, "-map", "[v]", "-map", "[a]", "-t", str(DURACAO),
-           "-c:v", "libx264", "-preset", "veryfast", "-crf", "30", "-c:a", "aac", "-b:a", "128k",
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-c:a", "aac", "-b:a", "128k",
            "-movflags", "+faststart", str(destino)]
     subprocess.run(cmd, check=True)
 
