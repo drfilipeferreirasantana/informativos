@@ -4,7 +4,7 @@
   "data": "2026-11-20",
   "titulo": "Cirurgia autorizada pelo plano e horas de espera no hospital: quais os direitos do paciente?",
   "resumo": "O paciente e a família têm direito de saber por que a cirurgia atrasou. Uma espera longa, sem explicação e que cause dano ao paciente pode gerar responsabilidade do hospital e, conforme o caso, do plano de saúde.",
-  "destaque": "Sim: explicação, cuidado e reparação.",
+  "destaque": "Explicação, cuidado e reparação.",
   "pontos": [
     [
       "saude",
@@ -62,5 +62,6 @@
     "fonte": "Pexels",
     "url": "https://www.pexels.com/photo/19921278/",
     "licenca": "https://www.pexels.com/license/"
-  }
+  },
+  "atualizado": "2026-12-12"
 }

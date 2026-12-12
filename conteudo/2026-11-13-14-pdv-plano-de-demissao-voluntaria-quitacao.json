@@ -5,7 +5,7 @@
   "serie": "grandes-causas",
   "ordem": 28,
   "titulo": "Aderi ao PDV. Ainda posso cobrar direitos trabalhistas?",
-  "destaque": "Só se previsto em norma coletiva.",
+  "destaque": "Sim, salvo PDV em norma coletiva.",
   "resumo": "O PDV previsto em convenção ou acordo coletivo encerra a cobrança de todos os direitos do contrato, salvo o que for ressalvado. PDV que existe só no regulamento da empresa não tem esse efeito: a quitação vale só para o que foi pago.",
   "pontos": [
     [
@@ -54,5 +54,5 @@
     "url": "https://www.pexels.com/photo/39204869/",
     "licenca": "https://www.pexels.com/license/"
   },
-  "atualizado": "2026-11-15"
+  "atualizado": "2026-12-12"
 }

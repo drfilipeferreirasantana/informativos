@@ -4,7 +4,7 @@
   "data": "2026-11-08",
   "titulo": "Qual é o descanso mínimo entre um dia de trabalho e outro?",
   "resumo": "Entre o fim de um dia de trabalho e o início do próximo, a lei garante pelo menos 11 horas seguidas de descanso. Sair tarde e voltar cedo pode desrespeitar essa regra.",
-  "destaque": "Sim: 11 horas seguidas, no mínimo.",
+  "destaque": "11 horas seguidas, no mínimo.",
   "pontos": [
     [
       "relogio",
@@ -44,5 +44,5 @@
     "url": "https://www.pexels.com/photo/1028741/",
     "licenca": "https://www.pexels.com/license/"
   },
-  "atualizado": "2026-11-15"
+  "atualizado": "2026-12-12"
 }

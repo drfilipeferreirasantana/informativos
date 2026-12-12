@@ -5,7 +5,7 @@
   "google": 3,
   "titulo": "Quem tem direito ao auxílio-doença do INSS?",
   "resumo": "Quem fica sem condições de trabalhar por mais de 15 dias seguidos, por doença ou acidente, pode receber o auxílio-doença do INSS, hoje chamado auxílio por incapacidade temporária. A incapacidade é confirmada em perícia.",
-  "destaque": "Sim, se incapaz por mais de 15 dias.",
+  "destaque": "Quem fica incapaz por mais de 15 dias.",
   "pontos": [
     [
       "saude",
@@ -51,5 +51,5 @@
     "url": "https://www.pexels.com/photo/7579823/",
     "licenca": "https://www.pexels.com/license/"
   },
-  "atualizado": "2026-11-15"
+  "atualizado": "2026-12-12"
 }

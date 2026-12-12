@@ -5,7 +5,7 @@
   "google": 72,
   "titulo": "Faço o serviço de dois cargos. Recebo a mais por isso?",
   "resumo": "Fazer uma tarefa a mais nem sempre dá direito a aumento. Mas quando a empresa passa a exigir, todo dia, o serviço de outro cargo, sem ligação com o que foi contratado, o trabalhador pode ter direito a um acréscimo no salário.",
-  "destaque": "Sim, se faz o serviço de outro cargo.",
+  "destaque": "Sim, se for mesmo outro cargo.",
   "pontos": [
     [
       "maleta",
@@ -48,5 +48,6 @@
     "fonte": "Pexels",
     "url": "https://www.pexels.com/photo/6837648/",
     "licenca": "https://www.pexels.com/license/"
-  }
+  },
+  "atualizado": "2026-12-12"
 }

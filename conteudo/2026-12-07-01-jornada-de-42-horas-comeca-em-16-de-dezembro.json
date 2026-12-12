@@ -5,7 +5,7 @@
   "serie": "noticias",
   "titulo": "Jornada de 42 horas começa em 16 de dezembro: o que muda",
   "resumo": "A partir de 16/12/2026, a jornada normal passa a ter no máximo 42 horas por semana, com 2 dias de repouso, sem redução de salário. Em 16/12/2027, cai para 40 horas.",
-  "destaque": "42 horas e 2 dias de folga",
+  "destaque": "42 horas e 2 dias de folga.",
   "pontos": [
     [
       "calendario",
@@ -60,5 +60,5 @@
     "url": "https://www.pexels.com/photo/calendar-on-a-clipboard-6193313/",
     "licenca": "https://www.pexels.com/license/"
   },
-  "atualizado": "2026-12-07"
+  "atualizado": "2026-12-12"
 }

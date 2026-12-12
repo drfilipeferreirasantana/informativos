@@ -4,7 +4,7 @@
   "data": "2026-11-08",
   "titulo": "O intervalo de almoço não concedido deve ser pago?",
   "resumo": "Quem trabalha mais de 6 horas por dia tem direito a pelo menos 1 hora de pausa para comer e descansar. O tempo de pausa que a empresa corta deve ser pago com 50% a mais.",
-  "destaque": "Sim: 1 hora, ou paga com 50% a mais.",
+  "destaque": "Sim, o tempo cortado, com 50% a mais.",
   "pontos": [
     [
       "relogio",
@@ -48,5 +48,5 @@
     "url": "https://www.pexels.com/photo/8691845/",
     "licenca": "https://www.pexels.com/license/"
   },
-  "atualizado": "2026-11-15"
+  "atualizado": "2026-12-12"
 }

@@ -5,7 +5,7 @@
   "google": 65,
   "titulo": "Grávida pode pedir pensão antes do bebê nascer?",
   "resumo": "A gestante pode pedir ao futuro pai que divida as despesas da gravidez, como consultas, exames, parto e alimentação especial, sem esperar o bebê nascer. São os chamados alimentos gravídicos.",
-  "destaque": "Sim, desde a gravidez, sem exame de DNA",
+  "destaque": "Sim, desde a gravidez, sem exame de DNA.",
   "pontos": [
     [
       "documento",
@@ -49,5 +49,5 @@
     "url": "https://www.pexels.com/photo/7089337/",
     "licenca": "https://www.pexels.com/license/"
   },
-  "atualizado": "2026-11-15"
+  "atualizado": "2026-12-12"
 }

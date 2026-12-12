@@ -6,7 +6,7 @@
   "ordem": 12,
   "titulo": "Dormir no caminhão junto com a carga dá direito a indenização?",
   "resumo": "Dormir na cabine, sozinho, não gera indenização. Mas dormir em cima da carga, sem lugar decente para descansar, gera: foi o que o TST confirmou para um motorista do Espírito Santo.",
-  "destaque": "Sim, se sem lugar decente para dormir.",
+  "destaque": "Sim, se faltar lugar decente.",
   "pontos": [
     [
       "alerta",
@@ -52,5 +52,5 @@
     "url": "https://www.pexels.com/photo/4489417/",
     "licenca": "https://www.pexels.com/license/"
   },
-  "atualizado": "2026-11-15"
+  "atualizado": "2026-12-12"
 }

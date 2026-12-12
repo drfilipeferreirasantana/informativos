@@ -4,7 +4,7 @@
   "data": "2026-11-08",
   "titulo": "Quanto vale a hora de trabalho à noite?",
   "resumo": "Quem trabalha entre 22h e 5h na cidade recebe pelo menos 20% a mais por hora. E a hora da noite é mais curta: 52 minutos e 30 segundos.",
-  "destaque": "Sim: 20% a mais, entre 22h e 5h.",
+  "destaque": "20% a mais, entre 22h e 5h.",
   "pontos": [
     [
       "relogio",
@@ -48,5 +48,5 @@
     "url": "https://www.pexels.com/photo/17507234/",
     "licenca": "https://www.pexels.com/license/"
   },
-  "atualizado": "2026-11-15"
+  "atualizado": "2026-12-12"
 }

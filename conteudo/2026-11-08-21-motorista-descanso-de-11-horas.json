@@ -6,7 +6,7 @@
   "ordem": 6,
   "titulo": "Quantas horas de descanso o motorista deve ter entre um dia e outro?",
   "resumo": "Dentro de cada 24 horas, o motorista com carteira assinada tem direito a 11 horas de descanso. O STF derrubou a regra que permitia dividir esse descanso em partes.",
-  "destaque": "Sim: 11 horas seguidas, sem dividir.",
+  "destaque": "11 horas seguidas, sem dividir.",
   "pontos": [
     [
       "relogio",
@@ -53,5 +53,5 @@
     "url": "https://www.pexels.com/photo/11911883/",
     "licenca": "https://www.pexels.com/license/"
   },
-  "atualizado": "2026-11-15"
+  "atualizado": "2026-12-12"
 }

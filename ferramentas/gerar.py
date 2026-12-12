@@ -255,6 +255,23 @@ def pagina_autor(posts):
             + corpo + rodape("") + "</body>\n</html>\n")
 
 
+# Pergunta que pede um dado (quanto, qual, como...) não se responde com "Sim" ou "Não"
+PEDE_DADO = re.compile(
+    r"(?:^|[:.?!,] )(?:e |em |de |por )?(?:quanto|quantos|quantas|qual|quais|como|o que|quem tem direito)\b", re.I)
+
+
+def erro_de_texto(p):
+    """Trava de 12/12/2026: erros que saíram na arte e no status sem ninguém ver."""
+    for campo in ("destaque", "resumo"):
+        if str(p[campo]).strip()[-1] not in ".?!":
+            return f"'{campo}' sem ponto final (na arte, ele emenda na frase seguinte)"
+    # só acusa quando nenhuma das perguntas do título admite Sim ou Não
+    perguntas = [x.strip() for x in p["titulo"].split("?") if x.strip()]
+    if re.match(r"(sim|não)\b", p["destaque"].strip(), re.I) and all(PEDE_DADO.search(x) for x in perguntas):
+        return f"o título pergunta um dado e o 'destaque' responde Sim ou Não: \"{p['titulo']}\" / \"{p['destaque']}\""
+    return ""
+
+
 def carregar():
     posts = []
     for arq in sorted((RAIZ / "conteudo").glob("*.json")):
@@ -269,6 +286,9 @@ def carregar():
             sys.exit(f"{arq.name}: 'pontos' precisa de 2 a 4 itens com ícones de: {', '.join(sorted(ICONES))}")
         if len(p["destaque"]) > 40:
             sys.exit(f"{arq.name}: 'destaque' passa de 40 caracteres")
+        problema = erro_de_texto(p)
+        if problema:
+            sys.exit(f"{arq.name}: {problema}")
         texto = json.dumps(p, ensure_ascii=False)
         if "—" in texto or "–" in texto:
             sys.exit(f"{arq.name}: o texto tem travessão; troque por vírgula, ponto ou dois-pontos")
@@ -1016,7 +1036,7 @@ def imagem(p, l, a, destino, instagram):
         f_tit, linhas = titulo_que_cabe(d, p["titulo"], l - 2 * m, 330, [80, 74, 68, 62, 56, 52, 48])
         alt_tit = len(linhas) * int(f_tit.size * 1.08)
         y_tit = y_resp - 60 - alt_tit          # título e resposta presos ao rodapé
-        alt_foto = max(360, y_tit - 40 - 172)  # a foto ocupa o espaço que sobra
+        alt_foto = max(240, y_tit - 40 - 172)  # a foto ocupa o espaço que sobra, sem encostar no título
         img.paste(ImageOps.fit(foto, (l - 2 * m, alt_foto)), (m, 172))
         y = escrever(d, m, y_tit, linhas, f_tit, TINTA, 1.08)
         y += 22
