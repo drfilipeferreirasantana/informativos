@@ -744,13 +744,16 @@
   "veredito": "anterior"
  },
  "imovel-no-nome-de-um-so-entra-na-partilha": {
-  "diz": "",
+  "diz": "A divisão depende do regime; na comunhão parcial entra o comprado no casamento, ainda que em nome de um só (arts. 1.658 e 1.660, I), menos os bens próprios (art. 1.659); a venda sem autorização é anulável em até dois anos do fim da sociedade conjugal, salvo na separação absoluta (arts. 1.647, I, e 1.649).",
   "em": "2026-12-12",
   "erros": [],
-  "fontes": [],
-  "impressao": "2fe622fad73302a84cca11badcdb34618e334fd27097fc1fadb885cabfdd0f7e",
+  "fontes": [
+   "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "Biblioteca do Escritório: STJ 3ª Turma 2025 (AgInt no AREsp 2721433 e REsp 2161606)"
+  ],
+  "impressao": "a480f5845d3a25d44a769b37bd8d1f79e40413435a19d8c9e060aa68b07b061f",
   "no_ar": true,
-  "veredito": "anterior"
+  "veredito": "aprovado"
  },
  "inss-demora-na-analise-do-pedido": {
   "diz": "",
