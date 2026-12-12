@@ -180,20 +180,16 @@
   "veredito": "anterior"
  },
  "auxilio-reclusao-quem-tem-direito": {
-  "diz": "",
+  "diz": "O auxílio é dos dependentes do segurado de baixa renda preso em regime fechado, com 24 contribuições, sem salário da empresa nem benefício que impeça. Vai até um salário mínimo e conta da prisão se pedido em 90 dias (180 para filhos menores de 16).",
   "em": "2026-12-12",
-  "erros": [
-   "Resposta curta sugere que a família de qualquer preso tem direito",
-   "'nem outro benefício' é amplo demais: a lei traz lista fechada",
-   "Falta a condição de segurado na data da prisão"
-  ],
+  "erros": [],
   "fontes": [
    "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
    "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm"
   ],
-  "impressao": "faf4752553a985b0050d6ed420336babf2e427b15c354193e27e8995e6180261",
+  "impressao": "bb148de2d0b18c04cd8f4a8eb5ffbc172cc663abf67ecfa879b01f377d632f9b",
   "no_ar": false,
-  "veredito": "reprovado"
+  "veredito": "aprovado"
  },
  "aviso-previo-proporcional": {
   "diz": "",
@@ -520,19 +516,18 @@
   "veredito": "anterior"
  },
  "empresa-nao-emitiu-a-cat-o-que-fazer": {
-  "diz": "",
+  "diz": "A empresa comunica até o primeiro dia útil seguinte, ou de imediato em caso de morte. Se não o fizer, o acidentado, os dependentes, o sindicato, o médico ou a autoridade pública podem emitir a CAT, sem esse prazo.",
   "em": "2026-12-12",
-  "erros": [
-   "FAQ diz que a CAT garante benefício, FGTS e estabilidade; ela só comunica",
-   "Prazo sem a exceção da morte no ponto 1",
-   "Foto é formulário de aconselhamento psicológico em inglês"
-  ],
+  "erros": [],
   "fontes": [
-   "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+   "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm",
+   "https://www.gov.br/pt-br/servicos/registrar-comunicacao-de-acidente-de-trabalho-cat",
+   "https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025"
   ],
-  "impressao": "3893f34c22ae826c8201706999f835684f7b8a62023d85fda9853dcd9579a155",
+  "impressao": "7bfad48cfd8e4d4b22d83cf092002293d3188a97920cc82ec96fd23592ba6d5d",
   "no_ar": false,
-  "veredito": "reprovado"
+  "veredito": "aprovado"
  },
  "equiparacao-salarial-colega-ganha-mais": {
   "diz": "",
@@ -616,18 +611,18 @@
   "veredito": "anterior"
  },
  "filho-fora-do-casamento-tem-direito-a-heranca": {
-  "diz": "",
+  "diz": "Todos os filhos têm os mesmos direitos. O reconhecimento pode ser pedido enquanto o filho viver, mas o prazo para cobrar a herança conta da morte e não para com a ação de paternidade.",
   "em": "2026-12-12",
-  "erros": [
-   "Não diz que o prazo é de 10 anos nem a exceção do menor de 16",
-   "DNA em parentes sem a fonte (Lei 8.560/1992, art. 2º-A, § 2º)"
-  ],
+  "erros": [],
   "fontes": [
-   "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+   "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+   "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "https://www.planalto.gov.br/ccivil_03/leis/l8560.htm",
+   "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2024/20062024-Prescricao-da-peticao-de-heranca-conta-da-abertura-da-sucessao-e-nao-e-interrompida-por-investigacao.aspx"
   ],
-  "impressao": "e62aa48ea6d8aa25e58331cfe156d10ef345f2e2e65284d10da5697777aa1cb5",
+  "impressao": "af9aaedd4e34c2309568121892dcdd74eb533eaf8724ae15fdfec8599a56e7cf",
   "no_ar": false,
-  "veredito": "reprovado"
+  "veredito": "aprovado"
  },
  "fim-da-escala-6x1-jornada-40-horas": {
   "diz": "",
