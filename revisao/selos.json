@@ -1495,19 +1495,18 @@
   "veredito": "anterior"
  },
  "trabalhador-rural-na-safra-quais-sao-os-direitos": {
-  "diz": "",
+  "diz": "O rural tem os direitos do urbano e carteira mesmo em trabalho temporário. No fim normal do contrato de safra, recebe 1/12 do salário por mês ou fração superior a 14 dias. Divergência sobre somar a indenização ao FGTS: decidida pelo Dr. Filipe em 12/12/2026, publicar como está.",
   "em": "2026-12-12",
-  "erros": [
-   "Carteira assinada atribuída ao art. 7º da Constituição; a fonte é a CLT, art. 13",
-   "'desde o primeiro dia': a CLT, art. 29, dá 5 dias úteis",
-   "Indenização de 1/12 sem a condição: só quando o contrato chega ao fim normalmente"
-  ],
+  "erros": [],
   "fontes": [
-   "https://www.planalto.gov.br/ccivil_03/leis/l5889.htm"
+   "https://www.planalto.gov.br/ccivil_03/leis/l5889.htm",
+   "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+   "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "https://www.tst.jus.br/en/-/direito-garantido-contrato-por-safra"
   ],
-  "impressao": "1a69dc34ff7124b67aea6281b0ec539b473ed69a99b2062b66516cc29ffb1709",
+  "impressao": "b4ac2c03b2924436f3f486709266c0a88291c17e6c438eef4c71174052fb1e89",
   "no_ar": false,
-  "veredito": "reprovado"
+  "veredito": "aprovado"
  },
  "trabalho-no-exterior-qual-lei-vale": {
   "diz": "",
