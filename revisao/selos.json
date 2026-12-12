@@ -1174,13 +1174,18 @@
   "veredito": "anterior"
  },
  "pedi-demissao-preciso-cumprir-aviso-previo": {
-  "diz": "",
+  "diz": "Quem pede demissão deve dar 30 dias de aviso e, se não der, a empresa pode descontar os salários desse prazo. A redução de 2 horas diárias só existe quando a dispensa parte da empresa. Aviso mínimo de 30 dias para todos: decisão do Dr. Filipe em 12/12/2026.",
   "em": "2026-12-12",
   "erros": [],
-  "fontes": [],
-  "impressao": "548ef53d5912737d58f6368788ac8bcc242d76adb06c25d84c483d44def5bc77",
+  "fontes": [
+   "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm",
+   "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+   "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12506.htm",
+   "https://www.tst.jus.br/-/pedido-de-demissao-quais-verbas-rescisorias-sao-devidas-"
+  ],
+  "impressao": "0570a69dc48a2159042452aa3300a7b69a992ee2f20453587c06deee865278d9",
   "no_ar": true,
-  "veredito": "anterior"
+  "veredito": "aprovado"
  },
  "pedido-de-demissao-ferias-e-13": {
   "diz": "",

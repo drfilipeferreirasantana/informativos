@@ -4,12 +4,12 @@
   "data": "2026-11-09",
   "google": 1,
   "titulo": "Pedi demissão: preciso cumprir o aviso prévio?",
-  "resumo": "Em regra, sim. Quem pede demissão deve avisar a empresa com antecedência. Sem o aviso, a empresa pode descontar os salários do período no acerto final.",
+  "resumo": "Quem pede demissão deve avisar a empresa com 30 dias de antecedência. Sem o aviso, os salários desse prazo podem ser descontados no acerto final.",
   "destaque": "Sim, ou a empresa pode descontar.",
   "pontos": [
     [
       "calendario",
-      "Quem recebe por mês ou por quinzena deve avisar com 30 dias."
+      "Quem pede demissão deve avisar a empresa com 30 dias de antecedência."
     ],
     [
       "carteira",
@@ -21,11 +21,11 @@
     ]
   ],
   "exemplo": "Juliana trabalha há três anos como recepcionista em uma clínica e recebeu uma proposta de outro emprego para começar em uma semana. Ela ainda não sabe como fica o aviso prévio se pedir demissão agora.",
-  "corpo": "<p>Quem decide sair do emprego costuma ter pressa, principalmente com outra vaga em vista. Mas o aviso prévio é dever das duas partes: vale para a empresa que dispensa e para o empregado que pede para sair.</p><h2>O que a lei garante</h2><p>Quem quer encerrar um contrato sem prazo definido, sem motivo grave, deve avisar a outra parte com antecedência mínima de:</p><ul><li>8 dias, se o pagamento for semanal ou por período menor;</li><li>30 dias, para quem recebe por quinzena ou por mês, ou tem mais de 12 meses de empresa.</li></ul><p>Se o empregado não der o aviso, a empresa pode descontar os salários desse prazo.</p><p>Durante o aviso, o contrato continua normal. A redução de 2 horas por dia, ou a troca por dias de folga, está prevista para quando a empresa dispensa. Quem pede demissão cumpre o aviso no horário de sempre.</p><h2>O erro que pesa no acerto</h2><p>Entregar a carta de demissão sem planejar a data de saída e sem guardar comprovante. O prazo conta a partir do recebimento do aviso, e sem prova dessa data a discussão fica difícil.</p><ul><li>Dê o aviso por escrito e guarde uma cópia com a data de recebimento.</li><li>É possível voltar atrás antes do fim do prazo. A empresa pode aceitar ou não; se aceitar, o contrato segue como se o aviso não tivesse existido.</li><li>As regras continuam valendo no período: quem comete falta grave durante o aviso perde o restante do prazo.</li></ul><h2>O que fazer agora</h2><p>Antes de pedir demissão, confira quantos dias de aviso cabem no seu caso e combine a data de saída. Se a nova vaga não puder esperar, leve a carteira e o contrato a um advogado para calcular o acerto.</p>",
+  "corpo": "<p>Quem decide sair do emprego costuma ter pressa, principalmente com outra vaga em vista. Mas o aviso prévio é dever das duas partes: vale para a empresa que dispensa e para o empregado que pede para sair.</p><h2>O que a lei garante</h2><p>Quem quer encerrar um contrato sem prazo definido, sem motivo grave, deve avisar a outra parte com antecedência mínima de 30 dias, seja o pagamento por mês, por quinzena ou por semana.</p><p>Se o empregado não der o aviso, a empresa pode descontar os salários desse prazo.</p><p>Durante o aviso, o contrato continua normal. A redução de 2 horas por dia, ou a troca por dias de folga, está prevista para quando a empresa dispensa. Quem pede demissão cumpre o aviso no horário de sempre.</p><h2>O erro que pesa no acerto</h2><p>Entregar a carta de demissão sem planejar a data de saída e sem guardar comprovante. O prazo conta a partir do recebimento do aviso, e sem prova dessa data a discussão fica difícil.</p><ul><li>Dê o aviso por escrito e guarde uma cópia com a data de recebimento.</li><li>É possível voltar atrás antes do fim do prazo. A empresa pode aceitar ou não; se aceitar, o contrato segue como se o aviso não tivesse existido.</li><li>As regras continuam valendo no período: quem comete falta grave durante o aviso perde o restante do prazo.</li></ul><h2>O que fazer agora</h2><p>Antes de pedir demissão, conte os 30 dias de aviso e combine a data de saída com a empresa. Se a nova vaga não puder esperar, leve a carteira e o contrato a um advogado para calcular o acerto.</p>",
   "faq": [
     [
       "Quantos dias de aviso deve cumprir quem pede demissão?",
-      "Trinta dias para quem recebe por quinzena ou por mês, ou tem mais de 12 meses de empresa. Oito dias para quem recebe por semana ou período menor (CLT, art. 487, I e II)."
+      "Trinta dias (Constituição Federal, art. 7º, XXI; CLT, art. 487)."
     ],
     [
       "E se eu não cumprir o aviso?",
@@ -41,7 +41,8 @@
     ]
   ],
   "base": [
-    "CLT, art. 487, caput, I e II, e § 2º",
+    "Constituição Federal, art. 7º, XXI",
+    "CLT, art. 487, caput e § 2º",
     "CLT, art. 488",
     "CLT, art. 489",
     "CLT, art. 491"
@@ -52,5 +53,5 @@
     "url": "https://www.pexels.com/photo/7581040/",
     "licenca": "https://www.pexels.com/license/"
   },
-  "atualizado": "2026-11-15"
+  "atualizado": "2026-12-12"
 }
