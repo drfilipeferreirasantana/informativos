@@ -4,12 +4,12 @@
   "data": "2026-12-03",
   "google": 25,
   "titulo": "No aviso prévio, tenho direito a sair 2 horas mais cedo?",
-  "resumo": "Sim, quando quem demite é a empresa. O trabalhador escolhe entre sair 2 horas mais cedo todos os dias ou folgar 7 dias corridos, sem desconto no salário.",
-  "destaque": "Sim, ou 7 dias corridos de folga.",
+  "resumo": "Quem é dispensado pela empresa escolhe entre sair 2 horas mais cedo todos os dias ou folgar 7 dias corridos, sem desconto no salário.",
+  "destaque": "Sim, se foi a empresa que demitiu.",
   "pontos": [
     [
       "relogio",
-      "A jornada cai 2 horas por dia, com salário integral."
+      "Na dispensa pela empresa, a jornada cai 2 horas por dia, com salário integral."
     ],
     [
       "calendario",
@@ -21,7 +21,7 @@
     ]
   ],
   "exemplo": "Cláudio, conferente em um supermercado, foi avisado da dispensa e vai cumprir 30 dias de aviso. O encarregado disse que ele deve continuar no horário normal até o último dia.",
-  "corpo": "<p>O aviso prévio trabalhado serve para o empregado dispensado se organizar e procurar outro emprego. Por isso, a CLT garante menos horas de trabalho nesse período, sem perda de salário.</p><h2>O que a lei garante</h2><p>Quando é a empresa que demite, o horário de trabalho no aviso diminui 2 horas por dia, com salário integral.</p><ul><li>A escolha é do empregado: ele pode trabalhar o horário cheio e, em troca, folgar 7 dias corridos no aviso de 30 dias, sem desconto.</li><li>No aviso de 8 dias, para quem recebe por semana ou período menor, a troca é por 1 dia de folga.</li><li>Se a empresa não der o aviso, paga os salários do período, que também conta como tempo de serviço.</li></ul><p>Pedir demissão muda a regra: a lei prevê a redução só para a dispensa feita pela empresa, e o aviso é cumprido no horário normal.</p><h2>O erro mais frequente</h2><p>Aceitar que a empresa pague as 2 horas como extras em vez de reduzir a jornada. A Súmula 230 do Tribunal Superior do Trabalho considera ilegal essa troca. Se a empresa exigiu o horário cheio, sem a redução e sem a folga, a situação merece análise.</p><h2>O que fazer agora</h2><ul><li>Informe à empresa, de preferência por escrito, qual opção escolheu.</li><li>Anote os horários cumpridos no aviso e guarde a comunicação da dispensa.</li><li>Confira no termo de rescisão se o aviso foi pago corretamente.</li></ul>",
+  "corpo": "<p>O aviso prévio trabalhado serve para o empregado dispensado se organizar e procurar outro emprego. Por isso, a CLT garante menos horas de trabalho nesse período, sem perda de salário.</p><h2>O que a lei garante</h2><p>Quando é a empresa que demite, o horário de trabalho no aviso diminui 2 horas por dia, com salário integral.</p><ul><li>A escolha é do empregado: ele pode trabalhar o horário cheio e, em troca, folgar 7 dias corridos no aviso de 30 dias, sem desconto.</li><li>Se a empresa não der o aviso, paga os salários do período, que também conta como tempo de serviço.</li></ul><p>Para o trabalhador rural, a regra é outra: um dia de folga por semana durante o aviso (Lei 5.889/1973, art. 15).</p><p>Pedir demissão também muda a regra: a lei prevê a redução só para a dispensa feita pela empresa, e o aviso é cumprido no horário normal.</p><h2>O erro mais frequente</h2><p>Aceitar que a empresa pague as 2 horas como extras em vez de reduzir a jornada. A Súmula 230 do Tribunal Superior do Trabalho considera ilegal essa troca. Se a empresa exigiu o horário cheio, sem a redução e sem a folga, a situação merece análise.</p><h2>O que fazer agora</h2><ul><li>Informe à empresa, de preferência por escrito, qual opção escolheu.</li><li>Anote os horários cumpridos no aviso e guarde a comunicação da dispensa.</li><li>Confira no termo de rescisão se o aviso foi pago corretamente.</li></ul>",
   "faq": [
     [
       "Posso escolher entre as 2 horas e os 7 dias?",
@@ -42,14 +42,16 @@
   ],
   "base": [
     "Constituição Federal, art. 7º, XXI",
-    "CLT, art. 487, I e II, e § 1º",
+    "CLT, art. 487, § 1º",
     "CLT, art. 488, caput e parágrafo único",
-    "Súmula 230 do TST"
+    "Súmula 230 do TST",
+    "Lei 5.889/1973, art. 15"
   ],
   "fontes": [],
   "foto": {
     "fonte": "Pexels",
     "url": "https://www.pexels.com/photo/7792841/",
     "licenca": "https://www.pexels.com/license/"
-  }
+  },
+  "atualizado": "2026-12-12"
 }
