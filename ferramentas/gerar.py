@@ -43,6 +43,7 @@ from urllib.parse import quote
 import calculadora  # página da Calculadora de rescisão (ferramentas/calculadora.py)
 import calc_horas  # página da Calculadora de horas extras (ferramentas/calc_horas.py)
 import calc_fgts  # página da Calculadora de FGTS e multa (ferramentas/calc_fgts.py)
+import revisao  # selo do Revisor Editorial (ferramentas/revisao.py)
 import pilares  # guias completos por tema (ferramentas/pilares.py)
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -1194,6 +1195,24 @@ def main():
     dia = hoje()
     posts = [p for p in todos if p["data"] <= dia]
     programados = [p for p in todos if p["data"] > dia]
+    # Selo do Revisor Editorial: sem ele, o post não entra no ar (a prévia com --ate mostra todos)
+    previa = "--ate" in sys.argv
+    if not previa:
+        selos = revisao.ler_selos()
+        sem_selo = [p for p in posts if not revisao.pode_ir_ao_ar(p, selos)]
+        # já no ar e reprovado sem mudança: continua até a correção, para não parar o site inteiro
+        corrigir = [p for p in sem_selo if selos.get(p["slug"], {}).get("no_ar") and revisao.situacao(p, selos) == "reprovado"]
+        for p in corrigir:
+            print(f"NO AR COM ERRO, CORRIGIR: {p['slug']}")
+        sem_selo = [p for p in sem_selo if p not in corrigir]
+        mudou = [p["slug"] for p in sem_selo if selos.get(p["slug"], {}).get("no_ar")]
+        if mudou:
+            sys.exit("Informativo que está no ar foi alterado e ainda não passou pelo revisor: " + ", ".join(mudou) +
+                     ". Revise (ferramentas/revisao.py) antes de gerar.")
+        for p in sem_selo:
+            print(f"SEGURADO, sem o selo do revisor: {p['slug']} ({p['data']})")
+        posts = [p for p in posts if p not in sem_selo]
+        programados = sem_selo + programados
     if not posts:
         sys.exit("Nenhum post com data até hoje. Nada foi alterado.")
     (RAIZ / "posts").mkdir(exist_ok=True)
@@ -1232,6 +1251,12 @@ def main():
             # série só com programados: a página só entra no ar com o primeiro post publicado
             (RAIZ / s["pagina"]).unlink(missing_ok=True)
     (RAIZ / AUTOR_PAGINA).write_text(pagina_autor(posts), encoding="utf-8")
+    if not previa:
+        for p in posts:
+            selos[p["slug"]]["no_ar"] = True
+        revisao.gravar_selos(selos)
+        # lido pelo sistema do escritório: só vai por e-mail ao cliente o que foi revisado
+        (RAIZ / "revisados.json").write_text(json.dumps(sorted(p["slug"] for p in posts if selos[p["slug"]]["veredito"] == "aprovado")), encoding="utf-8")
     (RAIZ / "busca.json").write_text(indice_busca(posts), encoding="utf-8")
     # As 3 notícias mais recentes, lidas pelo bloco "Notícias do Direito" do site institucional (07/12/2026)
     ult = sorted([p for p in posts if p.get("serie") == "noticias"], key=lambda p: p["data"], reverse=True)[:3]
@@ -1260,7 +1285,7 @@ def main():
     (RAIZ / "404.html").write_text(nao, encoding="utf-8")
     print(f"{len(posts)} posts publicados até {dia}.")
     if programados:
-        print(f"{len(programados)} programados; o próximo entra em {min(p['data'] for p in programados)}.")
+        print(f"{len(programados)} programados ou segurados; o próximo tem data de {min(p['data'] for p in programados)}.")
     print("Mais recente:", f"{BASE}posts/{posts[0]['slug']}.html")
 
 
