@@ -179,6 +179,22 @@
   "no_ar": true,
   "veredito": "anterior"
  },
+ "auxilio-reclusao-quem-tem-direito": {
+  "diz": "",
+  "em": "2026-12-12",
+  "erros": [
+   "Resposta curta sugere que a família de qualquer preso tem direito",
+   "'nem outro benefício' é amplo demais: a lei traz lista fechada",
+   "Falta a condição de segurado na data da prisão"
+  ],
+  "fontes": [
+   "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm",
+   "https://www.planalto.gov.br/ccivil_03/decreto/d3048.htm"
+  ],
+  "impressao": "faf4752553a985b0050d6ed420336babf2e427b15c354193e27e8995e6180261",
+  "no_ar": false,
+  "veredito": "reprovado"
+ },
  "aviso-previo-proporcional": {
   "diz": "",
   "em": "2026-12-12",
@@ -503,6 +519,21 @@
   "no_ar": true,
   "veredito": "anterior"
  },
+ "empresa-nao-emitiu-a-cat-o-que-fazer": {
+  "diz": "",
+  "em": "2026-12-12",
+  "erros": [
+   "FAQ diz que a CAT garante benefício, FGTS e estabilidade; ela só comunica",
+   "Prazo sem a exceção da morte no ponto 1",
+   "Foto é formulário de aconselhamento psicológico em inglês"
+  ],
+  "fontes": [
+   "https://www.planalto.gov.br/ccivil_03/leis/l8213cons.htm"
+  ],
+  "impressao": "3893f34c22ae826c8201706999f835684f7b8a62023d85fda9853dcd9579a155",
+  "no_ar": false,
+  "veredito": "reprovado"
+ },
  "equiparacao-salarial-colega-ganha-mais": {
   "diz": "",
   "em": "2026-12-12",
@@ -583,6 +614,20 @@
   "impressao": "582563173ba488fc7eb5c9c76f6cd1fc327d323bfd5d0983a35390d1c7f2fbe2",
   "no_ar": true,
   "veredito": "anterior"
+ },
+ "filho-fora-do-casamento-tem-direito-a-heranca": {
+  "diz": "",
+  "em": "2026-12-12",
+  "erros": [
+   "Não diz que o prazo é de 10 anos nem a exceção do menor de 16",
+   "DNA em parentes sem a fonte (Lei 8.560/1992, art. 2º-A, § 2º)"
+  ],
+  "fontes": [
+   "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+  ],
+  "impressao": "e62aa48ea6d8aa25e58331cfe156d10ef345f2e2e65284d10da5697777aa1cb5",
+  "no_ar": false,
+  "veredito": "reprovado"
  },
  "fim-da-escala-6x1-jornada-40-horas": {
   "diz": "",
@@ -1097,6 +1142,21 @@
   "no_ar": true,
   "veredito": "anterior"
  },
+ "objeto-caiu-do-predio-quem-responde": {
+  "diz": "",
+  "em": "2026-12-12",
+  "erros": [
+   "Não diz que, sem identificar o apartamento, o STJ responsabiliza o condomínio (REsp 64.682/RJ)",
+   "'reparo que era evidente': evidente é a necessidade do reparo",
+   "DIVERGÊNCIA: Paulo Lôbo sustenta que responde o titular da unidade, não o condomínio. Espera o Dr. Filipe"
+  ],
+  "fontes": [
+   "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+  ],
+  "impressao": "54804f17760d1e59c6c99deefc39d7e020ab97abd1b2489bbbddcbcfe8d9536f",
+  "no_ar": false,
+  "veredito": "reprovado"
+ },
  "pacto-antenupcial-e-contrato-de-convivencia": {
   "diz": "",
   "em": "2026-12-12",
@@ -1438,6 +1498,21 @@
   "impressao": "9b57533e45600670f88609966d1a51cd515f994d0fb07c02244f43a0e6abeaf3",
   "no_ar": true,
   "veredito": "anterior"
+ },
+ "trabalhador-rural-na-safra-quais-sao-os-direitos": {
+  "diz": "",
+  "em": "2026-12-12",
+  "erros": [
+   "Carteira assinada atribuída ao art. 7º da Constituição; a fonte é a CLT, art. 13",
+   "'desde o primeiro dia': a CLT, art. 29, dá 5 dias úteis",
+   "Indenização de 1/12 sem a condição: só quando o contrato chega ao fim normalmente"
+  ],
+  "fontes": [
+   "https://www.planalto.gov.br/ccivil_03/leis/l5889.htm"
+  ],
+  "impressao": "1a69dc34ff7124b67aea6281b0ec539b473ed69a99b2062b66516cc29ffb1709",
+  "no_ar": false,
+  "veredito": "reprovado"
  },
  "trabalho-no-exterior-qual-lei-vale": {
   "diz": "",
