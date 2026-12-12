@@ -1138,19 +1138,17 @@
   "veredito": "anterior"
  },
  "objeto-caiu-do-predio-quem-responde": {
-  "diz": "",
+  "diz": "Quem habita o prédio responde pelo que dali cair em lugar indevido. Sem identificar a unidade, o STJ atribuiu a reparação ao condomínio, com direito de regresso (Enunciado 557). Pela ruína por falta de reparo necessário, responde o dono. O REsp foi conferido pela ementa publicada pelo CJF, não pelo inteiro teor. Divergência de autores: o Dr. Filipe decidiu seguir o STJ em 12/12/2026.",
   "em": "2026-12-12",
-  "erros": [
-   "Não diz que, sem identificar o apartamento, o STJ responsabiliza o condomínio (REsp 64.682/RJ)",
-   "'reparo que era evidente': evidente é a necessidade do reparo",
-   "DIVERGÊNCIA: Paulo Lôbo sustenta que responde o titular da unidade, não o condomínio. Espera o Dr. Filipe"
-  ],
+  "erros": [],
   "fontes": [
-   "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+   "https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+   "https://www.cjf.jus.br/enunciados/enunciado/628",
+   "Biblioteca: CJF, VI Jornada de Direito Civil, p. 104 e 105 (ementa do REsp 64.682/RJ)"
   ],
-  "impressao": "54804f17760d1e59c6c99deefc39d7e020ab97abd1b2489bbbddcbcfe8d9536f",
+  "impressao": "0846bc89dad977b06f2126f2ab5eec036f37926afa53bb297fc990ff6a3c392e",
   "no_ar": false,
-  "veredito": "reprovado"
+  "veredito": "aprovado"
  },
  "pacto-antenupcial-e-contrato-de-convivencia": {
   "diz": "",
