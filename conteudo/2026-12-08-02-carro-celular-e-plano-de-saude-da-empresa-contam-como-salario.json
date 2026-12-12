@@ -5,8 +5,8 @@
   "serie": "grandes-causas",
   "ordem": 37,
   "titulo": "Carro, celular e plano de saúde da empresa contam como salário?",
-  "destaque": "Não, se forem necessários ao trabalho.",
-  "resumo": "Plano de saúde e seguro de vida nunca contam. Carro e celular só contam quando são dados como vantagem, sem ligação com a função, e aí entram no cálculo de férias, 13º, FGTS e rescisão.",
+  "destaque": "Plano de saúde, não. Carro, depende.",
+  "resumo": "Carro e celular só contam quando são dados como vantagem, sem ligação com a função, e aí entram no cálculo de férias, 13º, FGTS e rescisão. Plano de saúde e seguro de vida não são salário.",
   "pontos": [
     [
       "carteira",
@@ -39,7 +39,8 @@
   ],
   "base": [
     "CLT, art. 458, caput e § 2º",
-    "TST, Súmula 367, I"
+    "TST, Súmula 367, I",
+    "Constituição, art. 7º, XXIX"
   ],
   "fontes": [],
   "foto": {

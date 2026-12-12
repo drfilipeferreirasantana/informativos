@@ -314,13 +314,19 @@
   "veredito": "anterior"
  },
  "carro-celular-e-plano-de-saude-da-empresa-contam-como-salario": {
-  "diz": "",
+  "diz": "A prestação habitual in natura integra o salário (CLT, art. 458), menos as do § 2º; o veículo indispensável ao trabalho não integra, mesmo com uso particular (Súmula 367, I); cobra-se em até 2 anos da saída, com alcance de 5 anos (Constituição, art. 7º, XXIX).",
   "em": "2026-12-12",
   "erros": [],
-  "fontes": [],
-  "impressao": "0c1aea49fce4c3a4b24548d10e3ea23403d6fe84b14de0a1da491f6391182e6b",
+  "fontes": [
+   "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm",
+   "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+   "https://www.tst.jus.br/documents/10157/63003/Livro-Internet.pdf",
+   "https://juslaboris.tst.jus.br/bitstream/handle/20.500.12178/251919/2025_res0225.pdf",
+   "https://www.tst.jus.br/-/celular-ve%C3%ADculo-e-notebook-fornecidos-pela-empresa-n%C3%A3o-integram-sal%C3%A1rio-de-economista"
+  ],
+  "impressao": "5722ae0a08e8f68aef5a7ed45ed5d27c0070ce710d998258cc3c543e699a618f",
   "no_ar": true,
-  "veredito": "anterior"
+  "veredito": "aprovado"
  },
  "cirurgia-autorizada-espera-no-hospital": {
   "diz": "",
