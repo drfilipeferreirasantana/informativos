@@ -1,0 +1,57 @@
+{
+  "slug": "comprei-uma-empresa-assumo-as-dividas-trabalhistas",
+  "area": "trabalhista",
+  "data": "2027-01-08",
+  "serie": "para-empresas",
+  "ordem": 12,
+  "titulo": "Comprei uma empresa: assumo as dívidas trabalhistas do antigo dono?",
+  "destaque": "Em regra, sim: a dívida segue o negócio.",
+  "resumo": "Quem compra e continua o negócio responde pelas obrigações com os empregados, inclusive as de antes da compra. O contrato pode prever que o vendedor devolva o que o comprador pagar, mas isso não impede o empregado de cobrar do novo dono.",
+  "pontos": [
+    [
+      "predio",
+      "Comprar a empresa, uma filial ou o ponto em funcionamento traz a dívida junto."
+    ],
+    [
+      "documento",
+      "Cláusula que deixa a dívida com o vendedor só vale entre as partes."
+    ],
+    [
+      "alerta",
+      "Vendedor e comprador respondem juntos se houver fraude na venda."
+    ],
+    [
+      "balanca",
+      "Compra feita em falência ou recuperação judicial tem regra própria."
+    ]
+  ],
+  "exemplo": "Marcelo comprou uma padaria em funcionamento, com os mesmos empregados, fornos e clientela. O contrato dizia que as dívidas anteriores ficavam com o antigo dono. Meses depois, uma balconista cobrou na Justiça horas extras de três anos, quase todas da época do vendedor, e a ação veio contra a padaria.",
+  "corpo": "<p>Quem compra um negócio costuma olhar faturamento, aluguel e estoque. A dívida trabalhista quase nunca aparece na conversa, porque muitas vezes ainda nem virou processo. Ela existe mesmo assim, e a lei a entrega a quem assume a empresa.</p><h2>Por que o comprador responde?</h2><p>Porque o contrato de trabalho acompanha a empresa, e não a pessoa do dono. A mudança na propriedade não afeta os contratos nem os direitos já adquiridos pelos empregados (CLT, arts. 10 e 448). Desde a reforma de 2017, a lei diz com todas as letras: as obrigações trabalhistas, inclusive as do tempo do antigo dono, são de responsabilidade de quem sucede (art. 448-A).</p><h2>Em que situações isso acontece?</h2><ul><li><strong>Compra da empresa ou do ponto em funcionamento:</strong> o caso mais claro, com equipe, clientela e estrutura mantidas.</li><li><strong>Compra de uma filial ou unidade:</strong> a regra vale para a parte transferida.</li><li><strong>Arrendamento do negócio:</strong> quem passa a explorar o estabelecimento também pode responder.</li><li><strong>Compra de cotas:</strong> a empresa continua a mesma e segue devendo. Muda o sócio, não o devedor.</li></ul><p>Comprar só máquinas ou móveis avulsos, sem assumir o negócio, em princípio não transfere a dívida.</p><h2>A cláusula do contrato protege o comprador?</h2><p>Protege em parte. A frase \"dívidas anteriores ficam com o vendedor\" não vale contra o empregado, que pode cobrar do novo dono. Entre comprador e vendedor, ela tem muita utilidade: é o que permite pedir de volta o que foi pago. Por isso o contrato precisa dizer como e em que prazo o vendedor devolve o dinheiro, e com qual garantia.</p><h2>E se o processo já estava em andamento?</h2><p>A cobrança pode alcançar o comprador mesmo que ele não tenha participado do processo desde o começo. Ao julgar o Tema 1.232, o STF manteve essa possibilidade para a sucessão de empresas, com direito de defesa em procedimento próprio. Para as empresas do mesmo grupo, a regra é outra, explicada em <a href=\"grupo-economico-empresas-respondem.html\">grupo econômico</a>.</p><h2>O vendedor fica livre?</h2><p>Se ficar comprovada fraude na transferência, a empresa vendida e a compradora respondem juntas, cada uma pela dívida inteira (art. 448-A, parágrafo único). Já o sócio que vende as cotas e sai responde pelo período em que foi sócio, mas só depois da empresa e dos sócios atuais, e apenas em ações propostas até dois anos após o registro da saída (art. 10-A). Há decisões que também cobram do antigo dono, sem fraude, quando a venda enfraqueceu a garantia dos empregados.</p><h2>E a compra em falência ou recuperação judicial?</h2><p>É a principal exceção. A lei permite vender bens e unidades da empresa dentro desses processos sem passar a dívida trabalhista ao comprador, desde que cumpridos os requisitos legais (Lei 11.101/2005, arts. 60, parágrafo único, e 141, II). O STF considerou essas regras válidas (ADI 3.934).</p><h2>O erro mais caro</h2><p>Pesquisar apenas os processos já abertos. Depois da saída, o empregado ainda tem dois anos para entrar com a ação e pode cobrar os últimos cinco anos (Constituição, art. 7º, XXIX). Uma certidão limpa hoje não mostra a hora extra que nunca foi paga nem o empregado sem registro. Essa parte só aparece nos documentos: ponto, recibos, FGTS e contratos de prestadores. Os informativos sobre <a href=\"controle-de-ponto-o-que-a-empresa-precisa-saber.html\">controle de ponto</a> e <a href=\"pj-e-terceirizado-quando-a-empresa-corre-risco.html\">PJ e terceirizados</a> mostram o que procurar.</p><h2>O que conferir na sua empresa</h2><ul><li>Antes de assinar, foram pedidas a certidão de débitos trabalhistas e a lista de processos em andamento?</li><li>Há relação dos empregados atuais e dos que saíram nos últimos dois anos, com recibos e termos de rescisão?</li><li>Os depósitos do FGTS e os registros de ponto foram conferidos por amostra?</li><li>Existem prestadores PJ ou pessoas trabalhando sem registro?</li><li>O contrato prevê devolução pelo vendedor, com prazo e garantia, como parte do preço retida?</li><li>A saída dos antigos sócios foi registrada na Junta Comercial, com data certa?</li></ul>",
+  "faq": [
+    [
+      "Posso demitir todos e recontratar para zerar o passado?",
+      "Isso não apaga a dívida. O que ficou sem pagar antes da compra continua podendo ser cobrado, e a manobra pode ser tratada como fraude (CLT, arts. 9º e 448-A)."
+    ],
+    [
+      "O empregado pode recusar o novo dono?",
+      "Em princípio, não. A troca de dono não encerra nem muda o contrato de trabalho, que segue com o mesmo salário e tempo de casa (CLT, art. 448)."
+    ],
+    [
+      "Comprei só os equipamentos de uma empresa que fechou. Respondo pelas dívidas?",
+      "Em princípio, não. A responsabilidade acompanha a transferência do negócio ou de parte significativa dele. Se o ponto, a clientela e a equipe também foram assumidos, a conclusão pode mudar."
+    ]
+  ],
+  "base": [
+    "Constituição Federal, art. 7º, XXIX",
+    "CLT, arts. 9º, 10 e 10-A",
+    "CLT, arts. 448 e 448-A",
+    "Lei 11.101/2005, art. 60, parágrafo único, e art. 141, II",
+    "STF, Tema 1.232 (RE 1.387.795) e ADI 3.934"
+  ],
+  "fontes": [],
+  "foto": {
+    "fonte": "Pexels",
+    "url": "https://www.pexels.com/photo/6684765/",
+    "licenca": "https://www.pexels.com/license/"
+  }
+}
