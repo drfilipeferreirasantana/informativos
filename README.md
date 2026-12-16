@@ -1,29 +1,18 @@
 # Informativos "Você sabia?" da Ferreira Advogados
 
-Site separado do site institucional, em HTML puro, publicado pelo GitHub Pages.
+Site separado do site institucional, em HTML puro, publicado na Cloudflare Pages (projeto `informativos`) desde 15/12/2026.
 Cada post é um arquivo de conteúdo em `conteudo/`; o `ferramentas/gerar.py` monta as páginas no padrão definido em `docs/padrao-dos-posts.md` (estrutura, cores, imagens, contato pelo WhatsApp).
 
-Endereço: https://informativos.escritorioferreiraadv.com.br/ (o arquivo `CNAME` informa esse domínio ao GitHub Pages).
+Endereço: https://informativos.escritorioferreiraadv.com.br/ (DNS na Cloudflare: CNAME `informativos` para `informativos-ehj.pages.dev`, com proxy ligado). O arquivo `CNAME` ficou da época do GitHub Pages.
 O site institucional (https://escritorioferreiraadv.com.br/, repositório `site-ferreira-advogados`) mostra uma faixa curta "Você sabia?" com o link para cá.
 
-## Como publicar pela primeira vez
+## Como é publicado
 
-1. No GitHub, crie o repositório **informativos** (público) na conta `drfilipeferreirasantana`.
-2. Nesta pasta, rode:
+O robô `.github/workflows/publicar-cloudflare.yml` envia o site para a Cloudflare Pages a cada envio (push) e depois da publicação programada da manhã (`publicar-programados.yml`, 6h05). Ele deixa de fora `.github`, `.claude` e `ferramentas`.
 
-```bash
-git remote add origin https://github.com/drfilipeferreirasantana/informativos.git
-```
+O `ferramentas/cloudflare_worker.js` vai junto como `_worker.js`: sem ele a Cloudflare redireciona `/pagina.html` para `/pagina`, e todos os endereços do sitemap e do Google usam `.html`.
 
-```bash
-git push -u origin main
-```
-
-3. No GitHub, abra **Settings > Pages**, escolha **Deploy from a branch**, branch `main`, pasta `/ (root)` e salve.
-   Em **Custom domain** deve aparecer `informativos.escritorioferreiraadv.com.br` (vem do arquivo `CNAME`).
-4. No painel da Cloudflare, domínio `escritorioferreiraadv.com.br`, aba **DNS**, crie o registro:
-   - Tipo `CNAME`, nome `informativos`, destino `drfilipeferreirasantana.github.io`, proxy **desligado** (nuvem cinza, "DNS only").
-5. Volte em **Settings > Pages**, espere o certificado ficar pronto e marque **Enforce HTTPS**.
+Para voltar ao GitHub Pages (reserva até 22/12/2026): no painel da Cloudflare, DNS do domínio, trocar o destino do registro `informativos` para `drfilipeferreirasantana.github.io` e desligar o proxy.
 
 ## Artes para as redes
 
@@ -37,7 +26,7 @@ A tarefa agendada **informativo-voce-sabia** (app Claude, seção "Agendadas") r
 
 1. Copie um arquivo de `conteudo/` para `conteudo/AAAA-MM-DD-nome-do-post.json` e troque os campos (o formato está no topo de `ferramentas/gerar.py`).
 2. Rode `python ferramentas/gerar.py`. Ele cria a página em `posts/`, a capa de compartilhamento e a arte do Instagram em `imagens/`, e refaz a página inicial e o `sitemap.xml`.
-3. Faça o commit e o push. O GitHub Pages publica sozinho.
+3. Faça o commit e o push. O robô publica sozinho na Cloudflare.
 
 Áreas aceitas: `familia`, `sucessoes`, `trabalhista`, `civil`, `consumidor`, `previdenciario`. O gerador recusa texto com travessão.
 
