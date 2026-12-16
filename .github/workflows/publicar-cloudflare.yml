@@ -27,6 +27,7 @@ jobs:
         run: |
           mkdir -p _site
           git ls-files -z | grep -zv -E '^(\.github|\.claude|ferramentas)/' | tar --null -T - -cf - | tar -xf - -C _site
+          cp ferramentas/cloudflare_worker.js _site/_worker.js
       - name: Enviar para a Cloudflare
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
