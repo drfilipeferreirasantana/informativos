@@ -549,6 +549,21 @@
   "no_ar": true,
   "veredito": "anterior"
  },
+ "es/derechos-laborales-de-migrantes-en-brasil": {
+  "diz": "Direitos trabalhistas de migrantes no Brasil, em espanhol; 2 rodadas (1ª negou pelo ponto do prazo sem os 5 anos).",
+  "em": "2026-12-16",
+  "erros": [],
+  "fontes": [
+   "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm",
+   "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+   "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13445.htm",
+   "Biblioteca do Escritório: TST_Livro_Sumulas_OJs_PNs.pdf, p. 91 (Súmula 308, I)",
+   "https://www.oab.org.br/leisnormas/legislacao/provimentos/205-2021"
+  ],
+  "impressao": "3de30c2b6c3d0688341b9a560b7d3e782adb898cc37eed7ca89e05972589d6bb",
+  "no_ar": true,
+  "veredito": "aprovado"
+ },
  "esgoto-retornando-para-dentro-de-casa": {
   "diz": "",
   "em": "2026-12-12",

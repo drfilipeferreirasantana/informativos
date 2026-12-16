@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://informativos.escritorioferreiraadv.com.br/sitemap.xml
+Sitemap: https://informativos.escritorioferreiraadv.com.br/sitemap-es.xml

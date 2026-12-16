@@ -1,0 +1,33 @@
+{
+  "slug": "derechos-laborales-de-migrantes-en-brasil",
+  "data": "2026-12-16",
+  "titulo": "¿Vino de otro país a trabajar en Brasil? Estos son sus derechos laborales",
+  "destaque": "La ley también lo protege a usted.",
+  "resumo": "La ley brasileña garantiza los derechos laborales de quien vino de otro país, sin discriminación por nacionalidad ni por situación migratoria.",
+  "pontos": [
+    "Quien trabaja como empleado tiene derecho a la carteira de trabajo (CTPS) registrada.",
+    "Horas extras, vacaciones, décimo tercer salario y FGTS (fondo de garantía).",
+    "Hay plazo para cobrar: hasta dos años después de salir del empleo, y solo se cobran los cinco años anteriores a la demanda."
+  ],
+  "exemplo": "Carlos vino de Venezuela y trabaja hace dos años en una obra, más de diez horas por día, sin la carteira de trabajo registrada. Piensa que, por ser extranjero, es mejor no reclamar.",
+  "corpo": "<h2>Lo que dice la ley</h2><p>La Ley de Migración garantiza a quien vino de otro país el cumplimiento de las obligaciones laborales y la aplicación de las normas de protección del trabajador, sin discriminación por nacionalidad ni por situación migratoria (Ley 13.445/2017, art. 4º, XI). Esa garantía vale independientemente de la situación migratoria (art. 4º, § 1º).</p><p>Es empleado quien trabaja de forma habitual para alguien, recibiendo órdenes y salario (CLT, art. 3º). En ese caso, el empleador tiene cinco días hábiles para registrar la carteira de trabajo (CLT, art. 29).</p><h2>Derechos de quien trabaja como empleado</h2><ul><li>Pago de horas extras, con un adicional de al menos 50% (Constitución, art. 7º, XVI).</li><li>Vacaciones anuales pagadas, con un tercio adicional (art. 7º, XVII).</li><li>Décimo tercer salario, también llamado aguinaldo (art. 7º, VIII).</li><li>Depósitos del FGTS, el fondo de garantía del tiempo de servicio (art. 7º, III).</li></ul><h2>El plazo</h2><p>Para cobrar sus derechos en la Justicia, la demanda debe presentarse hasta dos años después de salir del empleo, y solo se cobran los cinco años anteriores a la demanda (Constitución, art. 7º, XXIX; TST, Súmula 308, I).</p><h2>Qué hacer ahora</h2><p>Guarde mensajes, fotos, comprobantes de pago y el nombre de compañeros que conocen su rutina de trabajo. No firme ningún documento que no haya entendido.</p>",
+  "faq": [
+    ["¿Necesito tener los documentos migratorios al día para tener derechos laborales?", "No. La Ley de Migración protege los derechos laborales independientemente de la situación migratoria (Ley 13.445/2017, art. 4º, XI y § 1º)."],
+    ["¿En cuánto tiempo deben registrar mi carteira de trabajo?", "En hasta cinco días hábiles desde la admisión (CLT, art. 29)."],
+    ["¿Hasta cuándo puedo cobrar en la Justicia?", "Hasta dos años después de salir del empleo, y solo se cobran los cinco años anteriores a la demanda (Constitución, art. 7º, XXIX; TST, Súmula 308, I)."],
+    ["¿Puedo escribirles en español?", "Sí. El contacto por WhatsApp puede ser en español."]
+  ],
+  "base": [
+    "Ley 13.445/2017 (Ley de Migración), art. 4º, XI y § 1º",
+    "Constitución Federal, art. 7º, III, VIII, XVI, XVII y XXIX",
+    "CLT, arts. 3º y 29",
+    "TST, Súmula 308, I"
+  ],
+  "fontes": [
+    ["Planalto: Ley 13.445/2017 (Ley de Migración)", "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13445.htm"],
+    ["Planalto: Constitución Federal", "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"],
+    ["Planalto: Consolidación de las Leyes del Trabajo (CLT)", "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm"]
+  ],
+  "video": "https://youtube.com/shorts/_E8opf9NT_E",
+  "foto": {"fonte": "Pexels", "url": "https://www.pexels.com/photo/10039969/", "licenca": "https://www.pexels.com/license/"}
+}

@@ -1275,7 +1275,9 @@ def main():
     (RAIZ / "sitemap.xml").write_text(
         f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{linhas}\n</urlset>\n',
         encoding="utf-8")
-    (RAIZ / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n", encoding="utf-8")
+    (RAIZ / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\nSitemap: {BASE}sitemap-es.xml\n", encoding="utf-8")
+    import espanol  # seção em espanhol, separada (ferramentas/espanol.py)
+    espanol.main()
     nao = cabeca(f"Página não encontrada | {TITULO}", "Página não encontrada.", BASE, "/") + """<section class="conteudo coluna nao-encontrada">
   <p class="linha-topo"><b>Erro 404</b> Página não encontrada</p>
   <h1>Este endereço não existe ou mudou de lugar.</h1>
